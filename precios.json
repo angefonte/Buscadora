@@ -3066,7 +3066,7 @@
  },
  "falabella-152870188": {
   "nombre": "Refrigerador Side By Side No Frost 553 lts MDRS710FGEDXW",
-  "precio": 459990,
+  "precio": 449990,
   "avisado": null
  },
  "falabella-110007604": {
@@ -3251,7 +3251,7 @@
  },
  "falabella-154994708": {
   "nombre": "Refrigerador Side By Side No Frost 461 lts MDRS629FGE50",
-  "precio": 419990,
+  "precio": 389990,
   "avisado": null
  },
  "falabella-110006970": {
@@ -3351,7 +3351,7 @@
  },
  "falabella-146696930": {
   "nombre": "Refrigerador Side By Side No Frost 592 Litros Silver MDRS791FGEDX",
-  "precio": 499990,
+  "precio": 479990,
   "avisado": null
  },
  "falabella-157921058": {
@@ -3541,12 +3541,12 @@
  },
  "falabella-154994706": {
   "nombre": "Refrigerador Bottom No Frost 330 lts MDRB457FGE50",
-  "precio": 359990,
+  "precio": 339990,
   "avisado": null
  },
  "falabella-143844167": {
   "nombre": "REFRIGERADOR TOP FREEZER FROST 204 L ROJO MDRT294FGE13",
-  "precio": 179990,
+  "precio": 199990,
   "avisado": null
  },
  "falabella-152766521": {
@@ -3581,7 +3581,7 @@
  },
  "falabella-151178938": {
   "nombre": "Refrigerador MultiDoor No Frost 396 lts MDRM554MTE50",
-  "precio": 549990,
+  "precio": 529990,
   "avisado": null
  },
  "falabella-152733146": {
@@ -3956,7 +3956,7 @@
  },
  "falabella-152523292": {
   "nombre": "Lavadora Carga Frontal 12 KG HealthGuard Care Inverter",
-  "precio": 349990,
+  "precio": 329990,
   "avisado": null
  },
  "falabella-149088260": {
@@ -3986,7 +3986,7 @@
  },
  "falabella-146691251": {
   "nombre": "Lavadora Carga Superior 19 KG Ultra Cube 3G Gris",
-  "precio": 289990,
+  "precio": 279990,
   "avisado": null
  },
  "falabella-80875230": {
@@ -4011,7 +4011,7 @@
  },
  "falabella-143848328": {
   "nombre": "Lavadora Carga Superior 9 KG Ultra Cube 3G Blanco",
-  "precio": 169990,
+  "precio": 159990,
   "avisado": null
  },
  "falabella-143768084": {
@@ -4381,7 +4381,7 @@
  },
  "falabella-143848163": {
   "nombre": "Lavadora Carga Superior 15.5 KG Ultra Cube 3G Gris",
-  "precio": 249990,
+  "precio": 239990,
   "avisado": null
  },
  "falabella-17132079": {
@@ -6587,6 +6587,41 @@
  "falabella-152069815": {
   "nombre": "Galaxy Watch 5 40mm Bluetooth Reacondicionado SemiNuevo",
   "precio": 111990,
+  "avisado": null
+ },
+ "falabella-146581560": {
+  "nombre": "Smart TV 50\" FULL HD QLED 50S5K",
+  "precio": 259990,
+  "avisado": null
+ },
+ "falabella-154848732": {
+  "nombre": "Notebook Vivobook Go 15 AMD Ryzen 5 16GB RAM 512GB SSD 15.6\"",
+  "precio": 629990,
+  "avisado": null
+ },
+ "falabella-132812936": {
+  "nombre": "THINKPAD T14 I5-10210U 16GB 256GB NO TACTIL REACONDICIONADO GRADO A",
+  "precio": 319990,
+  "avisado": null
+ },
+ "falabella-143650032": {
+  "nombre": "Iphone 15 Pro 128GB Reacondicionado eSim",
+  "precio": 699990,
+  "avisado": null
+ },
+ "falabella-155738582": {
+  "nombre": "Celular Redmi Note 14S 8+128GB 2502FRA65G.",
+  "precio": 244990,
+  "avisado": null
+ },
+ "falabella-159527570": {
+  "nombre": "Celular moto G100 Pro 12GB RAM + 512GB",
+  "precio": 379990,
+  "avisado": null
+ },
+ "falabella-151021723": {
+  "nombre": "Lavadora Carga Superior 16Kg con Smart Motion WT16MVTB",
+  "precio": 309990,
   "avisado": null
  }
 }
