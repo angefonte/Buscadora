@@ -151,7 +151,7 @@
  },
  "falabella-153522198": {
   "nombre": "QLED Q5F Full HD Smart TV 2025 Negro 40.",
-  "precio": 209990,
+  "precio": 199990,
   "avisado": null
  },
  "falabella-80799605": {
@@ -2406,7 +2406,7 @@
  },
  "falabella-145648707": {
   "nombre": "Audifonos Bluetooth Wave Buds 2 Rosa",
-  "precio": 59990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-prod132080896": {
@@ -2611,7 +2611,7 @@
  },
  "falabella-145649008": {
   "nombre": "Audifonos Bluetooth JBLWave Beam 2 Azul",
-  "precio": 69990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-152081609": {
@@ -2646,7 +2646,7 @@
  },
  "falabella-149690064": {
   "nombre": "Audifonos bluetooth Endurance Pace IP68 violeta",
-  "precio": 79990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-151416075": {
@@ -2676,7 +2676,7 @@
  },
  "falabella-145646611": {
   "nombre": "Audifonos Bluetooth Wave Buds 2 Azul",
-  "precio": 59990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-80717748": {
@@ -2716,7 +2716,7 @@
  },
  "falabella-153840349": {
   "nombre": "Audifonos bluetooth TUNE 530 C Negro",
-  "precio": 34990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-156133077": {
@@ -2736,7 +2736,7 @@
  },
  "falabella-149691867": {
   "nombre": "Audifonos Bluetooth Endurance Run 3 Negro",
-  "precio": 44990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-80704487": {
@@ -2871,7 +2871,7 @@
  },
  "falabella-145646615": {
   "nombre": "Audifonos Bluetooth tune flex 2 Ghost",
-  "precio": 99990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-80697838": {
@@ -6517,6 +6517,61 @@
  "falabella-157330527": {
   "nombre": "Reloj inteligente soporte deportivo, compatible con Android e iOS, incluye 2 correas, para hombre y",
   "precio": 18990,
+  "avisado": null
+ },
+ "falabella-160038469": {
+  "nombre": "Notebook ThinkPad T470 i5 256GB SSD 8GB RAM 14\" Reacondicionado.",
+  "precio": 289990,
+  "avisado": null
+ },
+ "falabella-151457229": {
+  "nombre": "Notebook 14\" AMD Athlon 7120 4GB 128GB UFS WIN 11 Moonlight Blue.",
+  "precio": 364990,
+  "avisado": null
+ },
+ "falabella-155079637": {
+  "nombre": "Notebook 470 I5 6th 16GB 256GB - Win11 Office - Reacondicionado Profesional",
+  "precio": 379000,
+  "avisado": null
+ },
+ "falabella-153552226": {
+  "nombre": "Moto G17 4+128GB",
+  "precio": 149990,
+  "avisado": null
+ },
+ "falabella-17794106": {
+  "nombre": "Celular Play 20A Negro 128Gb + Earbuds X10 Play",
+  "precio": 179990,
+  "avisado": null
+ },
+ "falabella-151342474": {
+  "nombre": "Celular moto G100 Pro 12GB RAM + 512GB ROM - Verde",
+  "precio": 374990,
+  "avisado": null
+ },
+ "falabella-17654069": {
+  "nombre": "Celular Redmi Note 15 Pro 5G 256GB",
+  "precio": 349990,
+  "avisado": null
+ },
+ "falabella-152640774": {
+  "nombre": "Galaxy A37 128 GB Awesome Lavender.",
+  "precio": 399990,
+  "avisado": null
+ },
+ "falabella-159622950": {
+  "nombre": "Refrigerador Side By Side 529 Litros con SpaceMax™",
+  "precio": 559990,
+  "avisado": null
+ },
+ "falabella-131934435": {
+  "nombre": "Refrigerador Bottom Freezer Con Dispensador 513 lt",
+  "precio": 699990,
+  "avisado": null
+ },
+ "falabella-149467980": {
+  "nombre": "Smartwatch Redmi Active 5 - AMOLED, 5ATM, 15d Batería",
+  "precio": 99990,
   "avisado": null
  }
 }
