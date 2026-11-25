@@ -985,7 +985,7 @@
   "avisado": null
  },
  "falabella-159691102": {
-  "nombre": "Notebook Aspire Lite AL15-21P-R5L8-CL -1 | AMD Ryzen 3 | 8GB RAM | 256GB SSD | 15.6\" FHD",
+  "nombre": "Notebook Aspire Lite AL15-21P-R5L8-CL-1 AMD Ryzen 3 8GB RAM 256GB SSD 15.6\" FHD",
   "precio": 469990,
   "avisado": null
  },
@@ -3256,7 +3256,7 @@
  },
  "falabella-110006970": {
   "nombre": "Refrigerador Bottom Freezer No Frost 304 Litros Inox RD39WC",
-  "precio": 355790,
+  "precio": 299990,
   "avisado": null
  },
  "falabella-148217000": {
@@ -3476,7 +3476,7 @@
  },
  "falabella-140829975": {
   "nombre": "Refrigerador RF27CG5410B1 French Door 719L No Frost",
-  "precio": 1399990,
+  "precio": 1329990,
   "avisado": null
  },
  "falabella-80747728": {
@@ -6316,7 +6316,7 @@
  },
  "falabella-139914569": {
   "nombre": "G F710 Gamepad Inalámbrico 2,4 Ghz Con Receptor Usb",
-  "precio": 48290,
+  "precio": 54690,
   "avisado": null
  },
  "falabella-17632413": {
@@ -6622,6 +6622,31 @@
  "falabella-151021723": {
   "nombre": "Lavadora Carga Superior 16Kg con Smart Motion WT16MVTB",
   "precio": 309990,
+  "avisado": null
+ },
+ "falabella-158264636": {
+  "nombre": "MacBook Air 2020 8GB RAM 256GB SSD - Plata",
+  "precio": 419990,
+  "avisado": null
+ },
+ "falabella-157701827": {
+  "nombre": "Galaxy A36 5G 8+256GB",
+  "precio": 399990,
+  "avisado": null
+ },
+ "falabella-151342464": {
+  "nombre": "Celular moto G100 Pro 12GB RAM + 256GB ROM - Azul",
+  "precio": 320990,
+  "avisado": null
+ },
+ "falabella-80578702": {
+  "nombre": "Refrigerador Gemelo 362 Litros Fs Rsl 75640 Ss Eu",
+  "precio": 559990,
+  "avisado": null
+ },
+ "falabella-123539248": {
+  "nombre": "Refrigerador Deluxe Prestige Chef 355 Lts",
+  "precio": 569990,
   "avisado": null
  }
 }
