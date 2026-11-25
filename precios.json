@@ -371,7 +371,7 @@
  },
  "falabella-153969063": {
   "nombre": "55\" Crystal UHD U8500H 4K Vision AI Smart TV (2026) + Control por Voz",
-  "precio": 349990,
+  "precio": 319990,
   "avisado": null
  },
  "falabella-80748815": {
@@ -511,7 +511,7 @@
  },
  "falabella-153969114": {
   "nombre": "43\" Crystal UHD U8500H 4K Vision AI Smart TV (2026) + Control por Voz",
-  "precio": 279990,
+  "precio": 259990,
   "avisado": null
  },
  "falabella-80748818": {
@@ -636,7 +636,7 @@
  },
  "falabella-153969047": {
   "nombre": "43 Mini LED M75H 4K Vision AI Smart TV 2026.",
-  "precio": 309990,
+  "precio": 299990,
   "avisado": null
  },
  "falabella-158512737": {
@@ -681,7 +681,7 @@
  },
  "falabella-153969109": {
   "nombre": "43\" Crystal UHD U8000H 4K Vision AI Smart TV (2026)",
-  "precio": 269990,
+  "precio": 249990,
   "avisado": null
  },
  "falabella-80768190": {
@@ -691,7 +691,7 @@
  },
  "falabella-153969159": {
   "nombre": "75\" Crystal UHD U8000H 4K Vision AI Smart TV (2026)",
-  "precio": 649990,
+  "precio": 599990,
   "avisado": null
  },
  "falabella-80655119": {
@@ -711,7 +711,7 @@
  },
  "falabella-153969051": {
   "nombre": "50 Mini LED M70H 4K Vision AI Smart TV 2026.",
-  "precio": 329990,
+  "precio": 319990,
   "avisado": null
  },
  "falabella-155219772": {
@@ -3446,7 +3446,7 @@
  },
  "falabella-150878357": {
   "nombre": "Refrigerador Bottom Mount Frío Directo 262 lts",
-  "precio": 239990,
+  "precio": 229990,
   "avisado": null
  },
  "falabella-151281555": {
@@ -4156,7 +4156,7 @@
  },
  "falabella-143848334": {
   "nombre": "Lavadora Carga Frontal 15 KG WiFi HealthGuard Care Inverter",
-  "precio": 429990,
+  "precio": 409990,
   "avisado": null
  },
  "falabella-152805183": {
@@ -6572,6 +6572,21 @@
  "falabella-149467980": {
   "nombre": "Smartwatch Redmi Active 5 - AMOLED, 5ATM, 15d Batería",
   "precio": 99990,
+  "avisado": null
+ },
+ "falabella-159488928": {
+  "nombre": "Notebook Latitude 7410 Core i7 10° Gen 8GB SSD 256GB WiFi",
+  "precio": 360000,
+  "avisado": null
+ },
+ "falabella-154047360": {
+  "nombre": "Notebook 300e Chromebook Gen 2 11.6\" HD Touch AMD 4GB RAM 32GB Reacondicionado",
+  "precio": 179990,
+  "avisado": null
+ },
+ "falabella-152069815": {
+  "nombre": "Galaxy Watch 5 40mm Bluetooth Reacondicionado SemiNuevo",
+  "precio": 111990,
   "avisado": null
  }
 }
