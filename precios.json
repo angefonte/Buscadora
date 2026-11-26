@@ -971,7 +971,7 @@
  },
  "falabella-158464544": {
   "nombre": "MacBook Air 13, M5 w 10C CPU, 8C GPU, 16GB, 512GB SSD Midnight",
-  "precio": 1389990,
+  "precio": 1349990,
   "avisado": null
  },
  "falabella-80726510": {
@@ -3091,7 +3091,7 @@
  },
  "falabella-110019918": {
   "nombre": "Refrigerador Bottom Freezer Frío Directo 175 Litros Inox RD-22DC",
-  "precio": 161690,
+  "precio": 159990,
   "avisado": null
  },
  "falabella-138221473": {
@@ -4016,7 +4016,7 @@
  },
  "falabella-143768084": {
   "nombre": "Lavadora Carga Superior 13 kg Inox WT3K1323UT",
-  "precio": 209990,
+  "precio": 199990,
   "avisado": null
  },
  "falabella-137173840": {
@@ -7791,7 +7791,7 @@
  },
  "falabella-153854584": {
   "nombre": "Lavadora-Secadora 14/9 kg Inox WD3S1443BT2",
-  "precio": 389990,
+  "precio": 379990,
   "avisado": null
  },
  "falabella-131935337": {
@@ -8402,6 +8402,21 @@
  "falabella-155451549": {
   "nombre": "Mesa Auxiliar Consola Estilo Campestre Con Cajones",
   "precio": 51990,
+  "avisado": null
+ },
+ "falabella-80754230": {
+  "nombre": "Smart TV 98\" QD-Mini LED 4K P8L Google TV Gamer",
+  "precio": 1399990,
+  "avisado": null
+ },
+ "falabella-153998597": {
+  "nombre": "Notebook Intel Core i9-13900H, 16GB RAM, 512GB SSD, 15.6\" FHD Screen, Win11.",
+  "precio": 1062990,
+  "avisado": null
+ },
+ "falabella-127348421": {
+  "nombre": "Hub Adaptador de Consolas para Teclado-Mouse Multiplataforma",
+  "precio": 19900,
   "avisado": null
  }
 }
