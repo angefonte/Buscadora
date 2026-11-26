@@ -141,7 +141,7 @@
  },
  "falabella-124575973": {
   "nombre": "Smart TV LED Roku TV 50 UHD 4K C50V1UR",
-  "precio": 249990,
+  "precio": 234990,
   "avisado": null
  },
  "falabella-80758772": {
@@ -191,7 +191,7 @@
  },
  "falabella-156788098": {
   "nombre": "Led Smart TV Google TV 43\" FHD C43K1FG",
-  "precio": 249990,
+  "precio": 219990,
   "avisado": null
  },
  "falabella-80874632": {
@@ -211,8 +211,8 @@
  },
  "falabella-156372030": {
   "nombre": "Smart TV 75 UHD 4K Google TV C75K1UG",
-  "precio": 899990,
-  "avisado": null
+  "precio": 529990,
+  "avisado": 529990
  },
  "falabella-153969153": {
   "nombre": "50\" Crystal UHD U8000H 4K Vision AI Smart TV (2026)",
@@ -236,7 +236,7 @@
  },
  "falabella-153070437": {
   "nombre": "Smart Tv 32 Hd Wifi Sistema Roku Tv",
-  "precio": 134990,
+  "precio": 119990,
   "avisado": null
  },
  "falabella-150774800": {
@@ -361,7 +361,7 @@
  },
  "falabella-153265536": {
   "nombre": "Smart Tv 43 Fhd Wifi Sistema Roku Tv",
-  "precio": 199990,
+  "precio": 189990,
   "avisado": null
  },
  "falabella-151256067": {
@@ -761,7 +761,7 @@
  },
  "falabella-158643498": {
   "nombre": "Notebook Intel N150 4GB 128GB 14 HD W11 Rosa",
-  "precio": 329990,
+  "precio": 324990,
   "avisado": null
  },
  "falabella-80725439": {
@@ -881,7 +881,7 @@
  },
  "falabella-159314429": {
   "nombre": "Notebook Intel N150 4GB 128GB 14\" HD W11 Azul",
-  "precio": 329990,
+  "precio": 328990,
   "avisado": null
  },
  "falabella-80800276": {
@@ -1021,7 +1021,7 @@
  },
  "falabella-145438210": {
   "nombre": "Notebook Aspire AL14-31P-3591-2 Intel Core i3 8GB RAM 512GB SSD 14\" WUXGA",
-  "precio": 529990,
+  "precio": 519990,
   "avisado": null
  },
  "falabella-113891907": {
@@ -1301,7 +1301,7 @@
  },
  "falabella-153997406": {
   "nombre": "Notebook IA Aspire Lite AL16-53P-578Y-3 Intel Core Ultra 5 8GB RAM 512GB SSD 16\" WUXGA",
-  "precio": 679990,
+  "precio": 649990,
   "avisado": null
  },
  "falabella-144447065": {
@@ -1426,7 +1426,7 @@
  },
  "falabella-156999061": {
   "nombre": "Notebook Gamer Nitro ANV15-A31-R88H-1 AMD Ryzen 7 RTX 5050 24GB RAM 512GB SSD 15.6\" FHD 165Hz",
-  "precio": 1699990,
+  "precio": 1649990,
   "avisado": null
  },
  "falabella-150861504": {
@@ -2541,7 +2541,7 @@
  },
  "falabella-146400635": {
   "nombre": "Audifonos Bluetooth Air950 Cancelación de ruido 40 hrs",
-  "precio": 19980,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-80149798": {
@@ -2901,7 +2901,7 @@
  },
  "falabella-80550715": {
   "nombre": "Audífonos Bluetooth Pulse ANC 2Gen",
-  "precio": 22990,
+  "precio": 21990,
   "avisado": null
  },
  "falabella-80697837": {
@@ -4806,7 +4806,7 @@
  },
  "falabella-158122443": {
   "nombre": "Consola Series S 1TB SSD Robot White Blanco",
-  "precio": 739990,
+  "precio": 799990,
   "avisado": null
  },
  "falabella-143699363": {
@@ -5166,7 +5166,7 @@
  },
  "falabella-160222205": {
   "nombre": "Watch S5 41mm AMOLED de 1,32\"",
-  "precio": 219990,
+  "precio": 189990,
   "avisado": null
  },
  "falabella-156030388": {
@@ -5221,7 +5221,7 @@
  },
  "falabella-17748939": {
   "nombre": "Galaxy Watch9 44mm Black",
-  "precio": 399990,
+  "precio": 299990,
   "avisado": null
  },
  "falabella-17710965": {
@@ -5276,7 +5276,7 @@
  },
  "falabella-160218238": {
   "nombre": "Smart Band 11 Pulsera Inteligente",
-  "precio": 49990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-17284713": {
@@ -5936,7 +5936,7 @@
  },
  "falabella-155273301": {
   "nombre": "Galaxy A27 5G 128 GB Awesome Light Pink.",
-  "precio": 329990,
+  "precio": 409990,
   "avisado": null
  },
  "falabella-153267891": {
@@ -5966,7 +5966,7 @@
  },
  "falabella-154968432": {
   "nombre": "Watch Series 7 41mm GPS Reacondicionado Grado A",
-  "precio": 174990,
+  "precio": 179990,
   "avisado": null
  },
  "falabella-155509458": {
@@ -7047,6 +7047,41 @@
  "falabella-147389163": {
   "nombre": "Reloj Inteligente GT4 Mini Mujer Estilo Salud con Doble Correa Silicona y Metálica Compatible IP68",
   "precio": 58990,
+  "avisado": null
+ },
+ "falabella-147536178": {
+  "nombre": "MacBook Air M2 2022 Pantalla Retina de 13.6 8GB RAM 256GB SSD - Midnight - Reacondicionado",
+  "precio": 899990,
+  "avisado": null
+ },
+ "falabella-151525171": {
+  "nombre": "Notebook 840 G3 .i5 Sexta Generación,Disco ssd 512 Gb y Memoria Ram 16 Gb",
+  "precio": 400000,
+  "avisado": null
+ },
+ "falabella-160340021": {
+  "nombre": "NOTEBOOK EXPERTBOOK AMD RYZEN 3 3250U 12 GB RAM/ 256 GB SSD (REACONDICIONADO)",
+  "precio": 369990,
+  "avisado": null
+ },
+ "falabella-154537098": {
+  "nombre": "Razr 70 Ultra azul 16GB + 1TB",
+  "precio": 899990,
+  "avisado": null
+ },
+ "falabella-153190411": {
+  "nombre": "Galaxy Buds Core Negro",
+  "precio": 43990,
+  "avisado": null
+ },
+ "falabella-17584353": {
+  "nombre": "Watch SE 3 40mm (GPS, Aluminio)",
+  "precio": 269990,
+  "avisado": null
+ },
+ "falabella-146973476": {
+  "nombre": "Reloj Inteligente Aiwatch AWSR13BB",
+  "precio": 54000,
   "avisado": null
  }
 }
