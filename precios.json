@@ -1170,7 +1170,7 @@
   "avisado": null
  },
  "falabella-156295830": {
-  "nombre": "Notebook Gamer Nitro V15 ANV15-52-51Z7-1 Intel Core 5 RTX 3050 16GB RAM 512GB SSD 15.6\" FHD 165Hz.",
+  "nombre": "Notebook Gamer Nitro V15 ANV15-52-51Z7-1 Intel Core 5 RTX 3050 16GB RAM 512GB SSD 15.6\" FHD 165Hz",
   "precio": 899990,
   "avisado": null
  },
@@ -2021,7 +2021,7 @@
  },
  "falabella-147733918": {
   "nombre": "Galaxy A07 LTE 128GB Violeta",
-  "precio": 189990,
+  "precio": 239990,
   "avisado": null
  },
  "falabella-155136060": {
@@ -3256,7 +3256,7 @@
  },
  "falabella-110006970": {
   "nombre": "Refrigerador Bottom Freezer No Frost 304 Litros Inox RD39WC",
-  "precio": 299990,
+  "precio": 355790,
   "avisado": null
  },
  "falabella-148217000": {
@@ -4196,7 +4196,7 @@
  },
  "falabella-147869618": {
   "nombre": "Lavadora Secadora Serie 6 WNG244A0ES Ecosilence De 6 kg",
-  "precio": 1409990,
+  "precio": 1399990,
   "avisado": null
  },
  "falabella-151418739": {
@@ -6647,6 +6647,41 @@
  "falabella-123539248": {
   "nombre": "Refrigerador Deluxe Prestige Chef 355 Lts",
   "precio": 569990,
+  "avisado": null
+ },
+ "falabella-135733740": {
+  "nombre": "Telefono Celular Senior 4G Adulto Mayor TL487 Rojo",
+  "precio": 40290,
+  "avisado": null
+ },
+ "falabella-158157056": {
+  "nombre": "Redmi Note 17 5G Sky Blue 6gb Ram 256gb Rom Azul.",
+  "precio": 279990,
+  "avisado": null
+ },
+ "falabella-157578067": {
+  "nombre": "Celular Redmi Note 17 5G 256GB (8GB RAM) 26081RA18G",
+  "precio": 349990,
+  "avisado": null
+ },
+ "falabella-156139867": {
+  "nombre": "Celular POCO C81 Pro 4 GB + 128GB Pantalla inmersiva de 6,9\" Batería enorme de 6000 mAh",
+  "precio": 164990,
+  "avisado": null
+ },
+ "falabella-138783425": {
+  "nombre": "Soundcore Sport X20 Inalámbricos con Drivers de 11mm, BassUp, ANC 43dB, Hi-Res",
+  "precio": 61990,
+  "avisado": null
+ },
+ "falabella-142402492": {
+  "nombre": "Audifonos Inalámbrico Tune 520BT Y Toumi Audífono Estuche",
+  "precio": 43990,
+  "avisado": null
+ },
+ "falabella-126681019": {
+  "nombre": "Refrigerador Top Freezer Frio Directo 205 LT High Cooling DF2-285",
+  "precio": 189990,
   "avisado": null
  }
 }
