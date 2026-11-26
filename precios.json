@@ -1156,7 +1156,7 @@
  },
  "falabella-160119118": {
   "nombre": "NOTEBOOK RYZEN 5 16 GB DE RAM Y 1 TB DISCO SOLIDO",
-  "precio": 499990,
+  "precio": 539990,
   "avisado": null
  },
  "falabella-155488090": {
@@ -3906,7 +3906,7 @@
  },
  "falabella-156690298": {
   "nombre": "Lavadora Dosificación Automática Serie 6 WGG244Z0ES De 9 kg",
-  "precio": 869990,
+  "precio": 799990,
   "avisado": null
  },
  "falabella-152765549": {
@@ -6201,7 +6201,7 @@
  },
  "falabella-146625186": {
   "nombre": "Refrigerador Top Mount No Frost 236 lts MDRT346MTF50IN",
-  "precio": 269990,
+  "precio": 279990,
   "avisado": null
  },
  "falabella-149088316": {
@@ -6682,6 +6682,41 @@
  "falabella-126681019": {
   "nombre": "Refrigerador Top Freezer Frio Directo 205 LT High Cooling DF2-285",
   "precio": 189990,
+  "avisado": null
+ },
+ "falabella-159770666": {
+  "nombre": "Ideapad 530s-14ikb I5-8250u 8gb 256gb Grado A",
+  "precio": 239990,
+  "avisado": null
+ },
+ "falabella-156769167": {
+  "nombre": "Galaxy A56 5G 12+256GB",
+  "precio": 549990,
+  "avisado": null
+ },
+ "falabella-153853321": {
+  "nombre": "Celular Kingkong Es Dual Sim 128 Gb ROM 6 Gb Ram",
+  "precio": 159990,
+  "avisado": null
+ },
+ "falabella-151342454": {
+  "nombre": "Celular moto G100 Pro 8GB RAM + 256GB ROM - Púrpura",
+  "precio": 299990,
+  "avisado": null
+ },
+ "falabella-153853303": {
+  "nombre": "Celular Kingkong X 5g Dual Sim 256 Gb ROM 16 Gb Ram Android 14",
+  "precio": 329990,
+  "avisado": null
+ },
+ "falabella-151021707": {
+  "nombre": "Refrigerador Side by Side 664 Litros con Motor Smart Inverter GS66BPM",
+  "precio": 959990,
+  "avisado": null
+ },
+ "falabella-151178960": {
+  "nombre": "Refrigerador Perfect Fit French Door No Frost 435 lts MDRF601FGE70",
+  "precio": 849990,
   "avisado": null
  }
 }
