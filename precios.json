@@ -212,7 +212,7 @@
  "falabella-156372030": {
   "nombre": "Smart TV 75 UHD 4K Google TV C75K1UG",
   "precio": 529990,
-  "avisado": 529990
+  "avisado": null
  },
  "falabella-153969153": {
   "nombre": "50\" Crystal UHD U8000H 4K Vision AI Smart TV (2026)",
@@ -801,7 +801,7 @@
  },
  "falabella-157265645": {
   "nombre": "Notebook Slim Intel N100 4GB 128GB 15.6' FHD Win11",
-  "precio": 269990,
+  "precio": 249990,
   "avisado": null
  },
  "falabella-16894286": {
@@ -896,7 +896,7 @@
  },
  "falabella-158199641": {
   "nombre": "Notebook L410 Celeron 4GB 128GB 14 FHD Win11",
-  "precio": 234990,
+  "precio": 229990,
   "avisado": null
  },
  "falabella-80835904": {
@@ -1006,7 +1006,7 @@
  },
  "falabella-155435764": {
   "nombre": "Notebook 15 AMD Ryzen 7 64GB RAM 1TB SSD",
-  "precio": 1489990,
+  "precio": 1399990,
   "avisado": null
  },
  "falabella-152973176": {
@@ -1036,7 +1036,7 @@
  },
  "falabella-147213267": {
   "nombre": "NOTEBOOK THINKPAD INTEL CORE I5 DISCO SOLIDO",
-  "precio": 439990,
+  "precio": 429990,
   "avisado": null
  },
  "falabella-156036105": {
@@ -1266,7 +1266,7 @@
  },
  "falabella-155970818": {
   "nombre": "Notebook Vivobook 15 Intel Core 7 16GB RAM 512GB SSD 15.6\".",
-  "precio": 849990,
+  "precio": 899990,
   "avisado": null
  },
  "falabella-158666167": {
@@ -1281,7 +1281,7 @@
  },
  "falabella-154823699": {
   "nombre": "Notebook Vivobook Go 15 AMD Ryzen 5 8GB RAM 512GB SSD 15.6\".",
-  "precio": 499990,
+  "precio": 529990,
   "avisado": null
  },
  "falabella-143436011": {
@@ -1346,7 +1346,7 @@
  },
  "falabella-156788201": {
   "nombre": "Notebook Aspire Go 15 Intel Core i9 48GB RAM 512GB SSD",
-  "precio": 1319990,
+  "precio": 1259990,
   "avisado": null
  },
  "falabella-159472013": {
@@ -2016,7 +2016,7 @@
  },
  "falabella-143212515": {
   "nombre": "IPhone 15 128GB Reacondicionado eSim",
-  "precio": 529990,
+  "precio": 449990,
   "avisado": null
  },
  "falabella-147733918": {
@@ -3391,7 +3391,7 @@
  },
  "falabella-119652904": {
   "nombre": "Visi-Cooler LG-260LED 1 Puerta 260 Lts",
-  "precio": 299990,
+  "precio": 269990,
   "avisado": null
  },
  "falabella-131934451": {
@@ -3901,7 +3901,7 @@
  },
  "falabella-141059902": {
   "nombre": "Lavadora Carga Superior 9 Blanco MLS-090BE04N",
-  "precio": 159990,
+  "precio": 154890,
   "avisado": null
  },
  "falabella-156690298": {
@@ -3911,7 +3911,7 @@
  },
  "falabella-152765549": {
   "nombre": "Lavadora Carga Superior 23Kg WT3I2323UT",
-  "precio": 309990,
+  "precio": 319990,
   "avisado": null
  },
  "falabella-153348148": {
@@ -4431,7 +4431,7 @@
  },
  "falabella-126614389": {
   "nombre": "Consola PS5 PlayStation 5 Slim (Edición Digital)",
-  "precio": 699990,
+  "precio": 689990,
   "avisado": null
  },
  "falabella-80648266": {
@@ -4456,7 +4456,7 @@
  },
  "falabella-129777104": {
   "nombre": "Reproductor remoto PlayStation Portal para consola PS5 Blanco",
-  "precio": 299990,
+  "precio": 289990,
   "avisado": null
  },
  "falabella-17305144": {
@@ -4511,12 +4511,12 @@
  },
  "falabella-124239995": {
   "nombre": "Consola Series S 512GB SSD - Blanco",
-  "precio": 649990,
+  "precio": 629990,
   "avisado": null
  },
  "falabella-141433244": {
   "nombre": "Reproductor remoto PlayStation Portal para consola PS5 Negro",
-  "precio": 299990,
+  "precio": 289990,
   "avisado": null
  },
  "falabella-143556429": {
@@ -4526,7 +4526,7 @@
  },
  "falabella-146236192": {
   "nombre": "Consola Switch 2",
-  "precio": 629990,
+  "precio": 599990,
   "avisado": null
  },
  "falabella-110407925": {
@@ -4606,7 +4606,7 @@
  },
  "falabella-158242538": {
   "nombre": "Consola XBOX Series S 1 TB SSD Blanco",
-  "precio": 799990,
+  "precio": 779990,
   "avisado": null
  },
  "falabella-142487698": {
@@ -4631,7 +4631,7 @@
  },
  "falabella-145450662": {
   "nombre": "Quest 3S Lentes de realidad virtual 128GB + 3 meses Horizon",
-  "precio": 479990,
+  "precio": 449990,
   "avisado": null
  },
  "falabella-142487732": {
@@ -4701,7 +4701,7 @@
  },
  "falabella-140072506": {
   "nombre": "Oculus Quest 3 - Lentes de realidad virtual - 512 GB",
-  "precio": 799990,
+  "precio": 779990,
   "avisado": null
  },
  "falabella-142963122": {
@@ -4836,7 +4836,7 @@
  },
  "falabella-153401413": {
   "nombre": "Consola Switch - Modelo Super Mario Bros. Wonder Bundle",
-  "precio": 319990,
+  "precio": 309990,
   "avisado": null
  },
  "falabella-158991688": {
@@ -5541,7 +5541,7 @@
  },
  "falabella-136611587": {
   "nombre": "Redmi Watch 5 Active Reloj Inteligente - Negro Medianoche",
-  "precio": 66990,
+  "precio": 60990,
   "avisado": null
  },
  "falabella-17758591": {
@@ -5656,7 +5656,7 @@
  },
  "falabella-160275487": {
   "nombre": "Watch SE 3 40mm (GPS) S/M",
-  "precio": 279990,
+  "precio": 259990,
   "avisado": null
  },
  "falabella-153450378": {
@@ -6236,7 +6236,7 @@
  },
  "falabella-15079936": {
   "nombre": "Refrigerador Top Mount Freezer 256 Litros All Around Cooling",
-  "precio": 319990,
+  "precio": 359990,
   "avisado": null
  },
  "falabella-80526700": {
@@ -7082,6 +7082,41 @@
  "falabella-146973476": {
   "nombre": "Reloj Inteligente Aiwatch AWSR13BB",
   "precio": 54000,
+  "avisado": null
+ },
+ "falabella-142900156": {
+  "nombre": "MacBook Pro 2019 16\" Intel Core i7 Gris Espacial 16GB RAM 512GB SSD Reacondicionado",
+  "precio": 629990,
+  "avisado": null
+ },
+ "falabella-159778485": {
+  "nombre": "Notebook Gamer Predator 14 / Intel Ultra 9 / RTX 5070 / 2TB SSD / 32GB RAM / 14.5\" Touch WQXGA 120Hz",
+  "precio": 2749990,
+  "avisado": null
+ },
+ "falabella-159465507": {
+  "nombre": "Notebook Gamer Pr 14 IA PHN14-71-906J-1 / IntelCore Ultra 9 285H / 1TB SSD / 32G RAM / RTX 5070 /14'",
+  "precio": 2699990,
+  "avisado": null
+ },
+ "falabella-132928511": {
+  "nombre": "Iphone 11 128GB - Negro - Reacondicionado",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-156026313": {
+  "nombre": "Watch Series 6 GPS 44mm Reacondicionado Smartwatch S6",
+  "precio": 145990,
+  "avisado": null
+ },
+ "falabella-155996351": {
+  "nombre": "Watch Series 8 GPS 45mm Reacondicionado Smartwatch S8",
+  "precio": 231990,
+  "avisado": null
+ },
+ "falabella-157690919": {
+  "nombre": "Watch Series 4 40mm GPS Blanco Reacondicionado Smartwatch S4",
+  "precio": 111990,
   "avisado": null
  }
 }
