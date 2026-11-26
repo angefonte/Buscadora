@@ -5166,7 +5166,7 @@
  },
  "falabella-160222205": {
   "nombre": "Watch S5 41mm AMOLED de 1,32\"",
-  "precio": 219990,
+  "precio": 189990,
   "avisado": null
  },
  "falabella-156030388": {
@@ -6146,7 +6146,7 @@
  },
  "falabella-155774222": {
   "nombre": "Notebook Zenbook Duo Intel Core Ultra 9 32GB RAM 1TB SSD 14\" OLED Touch",
-  "precio": 2699990,
+  "precio": 2329990,
   "avisado": null
  },
  "falabella-80835900": {
@@ -6817,6 +6817,31 @@
  "falabella-16812562": {
   "nombre": "Refrigerador Top Mount Top Freezer 509 Litros No Frost GT51SGD",
   "precio": 899990,
+  "avisado": null
+ },
+ "falabella-155738590": {
+  "nombre": "Celular Redmi Note 14 5G con NFC 6+128GB 24094RAD4G.",
+  "precio": 229990,
+  "avisado": null
+ },
+ "falabella-150147708": {
+  "nombre": "400 Smart 256GB 8GB RAM Pantalla 6.8″ Cámara 108MP Batería 5000mAh Liberado",
+  "precio": 349990,
+  "avisado": null
+ },
+ "falabella-149683086": {
+  "nombre": "Moto G06 4GB RAM 128GB Pantalla 66″ 90Hz Cámara 16MP Batería 5000mAh Liberado",
+  "precio": 189990,
+  "avisado": null
+ },
+ "falabella-80837520": {
+  "nombre": "Refrigerador Side By Side 526 Litros con SpaceMax™",
+  "precio": 669990,
+  "avisado": null
+ },
+ "falabella-80837521": {
+  "nombre": "Refrigerador Side By Side 529 Litros con SpaceMax™",
+  "precio": 659990,
   "avisado": null
  }
 }
