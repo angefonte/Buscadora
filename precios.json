@@ -4446,7 +4446,7 @@
  },
  "falabella-159555264": {
   "nombre": "Consola Switch 2 256GB The Legend of Zelda 40 . Versión Global Original",
-  "precio": 829990,
+  "precio": 749990,
   "avisado": null
  },
  "falabella-143211060": {
@@ -4661,7 +4661,7 @@
  },
  "falabella-159820121": {
   "nombre": "Consola Switch 2 256GB Zelda 40 Aniversario + Juego Ocarina of Time - Verde",
-  "precio": 929990,
+  "precio": 839990,
   "avisado": null
  },
  "falabella-142963206": {
@@ -5166,7 +5166,7 @@
  },
  "falabella-160222205": {
   "nombre": "Watch S5 41mm AMOLED de 1,32\"",
-  "precio": 189990,
+  "precio": 219990,
   "avisado": null
  },
  "falabella-156030388": {
@@ -5431,7 +5431,7 @@
  },
  "falabella-17584377": {
   "nombre": "Watch Ultra 3 (49mm, GPS + Cellular, Titanio)",
-  "precio": 999990,
+  "precio": 849990,
   "avisado": null
  },
  "falabella-17551357": {
@@ -5871,7 +5871,7 @@
  },
  "falabella-80756963": {
   "nombre": "Watch Choice 2 Epic",
-  "precio": 69990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-145289132": {
@@ -6216,7 +6216,7 @@
  },
  "falabella-157937282": {
   "nombre": "Refrigerador Top Freezer No Frost 190 Litros Inox Altus 1200IS",
-  "precio": 269990,
+  "precio": 249990,
   "avisado": null
  },
  "falabella-144883803": {
@@ -6271,7 +6271,7 @@
  },
  "falabella-157970496": {
   "nombre": "Lavadora Carga Superior 6 kg Blanco MWMSAT6W",
-  "precio": 99990,
+  "precio": 109990,
   "avisado": null
  },
  "falabella-136303467": {
@@ -6842,6 +6842,211 @@
  "falabella-80837521": {
   "nombre": "Refrigerador Side By Side 529 Litros con SpaceMax™",
   "precio": 659990,
+  "avisado": null
+ },
+ "falabella-80874645": {
+  "nombre": "Smart TV 70\" NanoCell 4K UHD AI NU850",
+  "precio": 549990,
+  "avisado": null
+ },
+ "falabella-80752904": {
+  "nombre": "Notebook Gamer LOQ Intel Core i7-13645HX 16GB RAM 512GB SSD RTX 5050 8GB 15,6\" FHD 144Hz",
+  "precio": 1149990,
+  "avisado": null
+ },
+ "falabella-160464342": {
+  "nombre": "Notebook Intel N150 4GB 128GB 14\" HD W11 Verde",
+  "precio": 329990,
+  "avisado": null
+ },
+ "falabella-160339862": {
+  "nombre": "NOTEBOOK EXPERTBOOK L1500 AMD RYZEN 3 3250U 8 GB RAM/ 256 GB SSD (REACONDICIONADO)",
+  "precio": 339990,
+  "avisado": null
+ },
+ "falabella-158695396": {
+  "nombre": "NOTEBOOK PROBOOK 440 G4/ i7-7500U / 8GB RAM / 480GB SSD/ REACONDICIONADO",
+  "precio": 359990,
+  "avisado": null
+ },
+ "falabella-160275831": {
+  "nombre": "NOTEBOOK ELITEBOOK 840 G6 INTEL CORE I7 - 8565U 16GB RAM 512GB SSD (REACONDICIONADO)",
+  "precio": 379990,
+  "avisado": null
+ },
+ "falabella-160258835": {
+  "nombre": "Notebook 15-FC0070LA 15,6 FHD Ryzen 5 7520U 16GB 512GB Reacondicionado",
+  "precio": 569990,
+  "avisado": null
+ },
+ "falabella-159772063": {
+  "nombre": "NOTEBOOK PROBOOK 440 G4/ i7-7500U / 8GB RAM / 240GB SSD/ REACONDICIONADO",
+  "precio": 329990,
+  "avisado": null
+ },
+ "falabella-155969804": {
+  "nombre": "Notebook Ideapad Slim 3i Intel Core i3 8GB RAM 256GB SSD",
+  "precio": 499990,
+  "avisado": null
+ },
+ "falabella-159352210": {
+  "nombre": "NOTEBOOK ELITEBOOK FOLIO 1040 G3 INTEL CORE I7 3,4GHZ 8GB RAM 256GB SSD WIN11",
+  "precio": 389990,
+  "avisado": 389990
+ },
+ "falabella-154934169": {
+  "nombre": "NOTEBOOK GAMER NEW OMNIBOOK 7 2026 17.3\" TACTIL FHD INTEL ULTRA 9 288V 2TB 32GB RTX 4050",
+  "precio": 2250000,
+  "avisado": null
+ },
+ "falabella-159774774": {
+  "nombre": "Iphone 16 Pro Max 256gb Blanco Reacondicionado",
+  "precio": 849990,
+  "avisado": null
+ },
+ "falabella-158305495": {
+  "nombre": "Moto G35 5G 128GB 8GB RAM Dual SIM",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-148586072": {
+  "nombre": "IPhone 12 Mini 64GB Reacondicionado",
+  "precio": 219990,
+  "avisado": null
+ },
+ "falabella-156198128": {
+  "nombre": "Celular Redmi Note 14 5G con NFC 8+128GB",
+  "precio": 219990,
+  "avisado": null
+ },
+ "falabella-156433734": {
+  "nombre": "Moto G06 256 GB 4 GB Laurel Oak PB970101CL",
+  "precio": 189990,
+  "avisado": null
+ },
+ "falabella-159817599": {
+  "nombre": "15 Ultra 5g 512gb Midnight Black Reacondicionado",
+  "precio": 769990,
+  "avisado": null
+ },
+ "falabella-155143820": {
+  "nombre": "Audífonos Bluetooth Liberty 5 Pro cancelación de ruido récord Guinness Chip Thus AI",
+  "precio": 160990,
+  "avisado": null
+ },
+ "falabella-152923901": {
+  "nombre": "Audifonos Redmi Buds 8 Active Blanco",
+  "precio": 22990,
+  "avisado": null
+ },
+ "falabella-156842541": {
+  "nombre": "AUDIFONOS BUDS 6 PLAY BLACK",
+  "precio": 9990,
+  "avisado": null
+ },
+ "falabella-151912749": {
+  "nombre": "Audífonos Redmi Buds 8 Lite Negro",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-151910533": {
+  "nombre": "Audífonos Redmi Buds 8 Lite Azul",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-153136853": {
+  "nombre": "Audifonos Inalámbrico Bluetooth Tune 730 BT Negro",
+  "precio": 79990,
+  "avisado": null
+ },
+ "falabella-80589063": {
+  "nombre": "Audifonos Wave Beam 2",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-153265650": {
+  "nombre": "Refrigerador Bottom Freezer Frío Directo 262 Litros Negro LRB-270SDNW",
+  "precio": 249990,
+  "avisado": null
+ },
+ "falabella-142202831": {
+  "nombre": "Refrigerador top freezer RT42CG6720B1",
+  "precio": 499990,
+  "avisado": null
+ },
+ "falabella-128284716": {
+  "nombre": "Refrigerador Bottom Freezer No Frost 338 Litros Inox RB33J3830SAZS",
+  "precio": 549990,
+  "avisado": null
+ },
+ "falabella-153377250": {
+  "nombre": "Refrigerador 323L No Frost Bottom Freezer DB60S Inox",
+  "precio": 389990,
+  "avisado": null
+ },
+ "falabella-146096109": {
+  "nombre": "Lavadora Carga Frontal 25 kg Inox WF90F25ADSZS",
+  "precio": 1159990,
+  "avisado": null
+ },
+ "falabella-152263565": {
+  "nombre": "Lavadora Carga Superior 12 kg Negro LMA2120WDGCL0",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-128132579": {
+  "nombre": "Lavadora Carga Superior 17 Blanco WA17CG6441BWZS Eco Bubble™",
+  "precio": 311490,
+  "avisado": null
+ },
+ "falabella-113220997": {
+  "nombre": "Lavadora Carga Superior 12 kg Silver 12 SZG",
+  "precio": 219990,
+  "avisado": null
+ },
+ "falabella-17584361": {
+  "nombre": "Watch Series 11 42mm(GPS, Aluminio)",
+  "precio": 489990,
+  "avisado": null
+ },
+ "falabella-141319059": {
+  "nombre": "Reloj inteligente para exteriores responder llamadas Smartwatch",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-142053372": {
+  "nombre": "Smartwatch Reloj Inteligente H9 Bluetooth Color Negro",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-17716672": {
+  "nombre": "Smartwatch Forerunner 70 43mm",
+  "precio": 269990,
+  "avisado": null
+ },
+ "falabella-17767300": {
+  "nombre": "Smartwatch Fenix 9 Pro 43Mm Amoled Titanio Dorado Crema",
+  "precio": 1499990,
+  "avisado": null
+ },
+ "falabella-150560688": {
+  "nombre": "Audífonos Bluetooth Air 3 SE y Reloj Inteligente Y13 - Negro",
+  "precio": 30990,
+  "avisado": null
+ },
+ "falabella-138709384": {
+  "nombre": "Smartwatch GT5 PRO Correa Metálica y Silicona Monitor Salud 247 Bluetooth Notificaciones Compatible",
+  "precio": 58990,
+  "avisado": null
+ },
+ "falabella-150375654": {
+  "nombre": "Smartwatch Ultra 49mm Color Negro Edicion Logo Inteligente",
+  "precio": 100000,
+  "avisado": null
+ },
+ "falabella-147389163": {
+  "nombre": "Reloj Inteligente GT4 Mini Mujer Estilo Salud con Doble Correa Silicona y Metálica Compatible IP68",
+  "precio": 58990,
   "avisado": null
  }
 }
