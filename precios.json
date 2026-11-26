@@ -1171,7 +1171,7 @@
  },
  "falabella-156295830": {
   "nombre": "Notebook Gamer Nitro V15 ANV15-52-51Z7-1 Intel Core 5 RTX 3050 16GB RAM 512GB SSD 15.6\" FHD 165Hz",
-  "precio": 899990,
+  "precio": 849990,
   "avisado": null
  },
  "falabella-160258858": {
@@ -1221,7 +1221,7 @@
  },
  "falabella-153374814": {
   "nombre": "Notebook ThinkPad T470 - Core I5 6Ta Gen - 16Gb - 256Gb - Reacondicionado",
-  "precio": 339990,
+  "precio": 329990,
   "avisado": null
  },
  "falabella-141394307": {
@@ -2606,7 +2606,7 @@
  },
  "falabella-80697829": {
   "nombre": "Audifonos Tour One M3",
-  "precio": 179990,
+  "precio": 199990,
   "avisado": null
  },
  "falabella-145649008": {
@@ -3146,7 +3146,7 @@
  },
  "falabella-110007187": {
   "nombre": "Refrigerador Bottom Freezer No Frost 306 Litros Inox LB33MPP",
-  "precio": 369990,
+  "precio": 352790,
   "avisado": null
  },
  "falabella-139653188": {
@@ -3231,7 +3231,7 @@
  },
  "falabella-151021823": {
   "nombre": "Refrigerador French Door 852 Litros con Instaview™ GM89SXD",
-  "precio": 3099990,
+  "precio": 2499990,
   "avisado": null
  },
  "falabella-157287584": {
@@ -3556,7 +3556,7 @@
  },
  "falabella-124404478": {
   "nombre": "Refrigerador Bottom Freezer No Frost 270 Litros Inox MDRB380FGE50",
-  "precio": 309990,
+  "precio": 299990,
   "avisado": null
  },
  "falabella-138219786": {
@@ -3886,7 +3886,7 @@
  },
  "falabella-151530150": {
   "nombre": "Lavadora Carga Superior 23Kg con AIDD WT23EGTX6",
-  "precio": 599990,
+  "precio": 539990,
   "avisado": null
  },
  "falabella-131703828": {
@@ -6136,7 +6136,7 @@
  },
  "falabella-115305882": {
   "nombre": "Notebook Ryzen 3 / 8GB RAM / 256GB SSD / 14\" / W11 / 2025",
-  "precio": 435990,
+  "precio": 429990,
   "avisado": null
  },
  "falabella-158796003": {
@@ -7296,7 +7296,7 @@
  },
  "falabella-154612578": {
   "nombre": "Notebook Probook 360 11 G6 - Core I5 10Ma Gen - 8Gb Ram - 128Gb Reacondicionado.",
-  "precio": 269990,
+  "precio": 259990,
   "avisado": null
  },
  "falabella-155053813": {
@@ -7326,7 +7326,7 @@
  },
  "falabella-154612616": {
   "nombre": "Notebook Probook 360 11 G6 - Core I5 10Ma Gen - 8Gb Ram - 512Gb Reacondicionado.",
-  "precio": 299990,
+  "precio": 289990,
   "avisado": null
  },
  "falabella-157399199": {
@@ -7771,7 +7771,7 @@
  },
  "falabella-119465588": {
   "nombre": "Lavadora Secadora 12/7 kg Blanco WD12WVC5S6",
-  "precio": 379990,
+  "precio": 369990,
   "avisado": null
  },
  "falabella-152522064": {
@@ -8417,6 +8417,46 @@
  "falabella-127348421": {
   "nombre": "Hub Adaptador de Consolas para Teclado-Mouse Multiplataforma",
   "precio": 19900,
+  "avisado": null
+ },
+ "falabella-159103979": {
+  "nombre": "Notebook 14-EM0004LA AMD Ryzen 3 7320U 8GB RAM 512GB SSD 14 FHD Windows 11",
+  "precio": 399990,
+  "avisado": null
+ },
+ "falabella-152322278": {
+  "nombre": "POCO X8 Pro Max Negro 12GB + 512GB",
+  "precio": 729990,
+  "avisado": null
+ },
+ "falabella-17363781": {
+  "nombre": "Audífono Earbuds TWS Choice X7 Lite",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-145647581": {
+  "nombre": "Audifonos tune buds 2 Negro",
+  "precio": 69990,
+  "avisado": null
+ },
+ "falabella-80764334": {
+  "nombre": "Refrigerador Side by Side No Frost 461 Litros Inverter Silver",
+  "precio": 399990,
+  "avisado": null
+ },
+ "falabella-110496600": {
+  "nombre": "Refrigerador Bottom Freezer Frío Directo 262 Litros Inox LRB-270SDIW",
+  "precio": 249990,
+  "avisado": null
+ },
+ "falabella-157946564": {
+  "nombre": "Smartwatch Reloj Inteligente Choice Watch 2i Bt Amoled De 1.85 NegroProcesador Smartwatch",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-150560432": {
+  "nombre": "Smartband Band 7 - Rosado",
+  "precio": 41990,
   "avisado": null
  }
 }
