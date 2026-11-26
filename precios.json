@@ -107,7 +107,7 @@
  "falabella-80758965": {
   "nombre": "65\" OLED S85H 4K Vision AI Smart TV (2026) + Control por Voz",
   "precio": 919990,
-  "avisado": 919990
+  "avisado": null
  },
  "falabella-80758779": {
   "nombre": "SMART TV 32\" HD AI LB65 2026",
@@ -137,7 +137,7 @@
  "falabella-80767573": {
   "nombre": "43\" Crystal UHD U8000H 4K Vision AI Smart TV (2026)",
   "precio": 229990,
-  "avisado": 229990
+  "avisado": null
  },
  "falabella-124575973": {
   "nombre": "Smart TV LED Roku TV 50 UHD 4K C50V1UR",
@@ -892,7 +892,7 @@
  "falabella-155929883": {
   "nombre": "Notebook Vivobook 15 Intel Core 7 16GB RAM 512GB SSD 15.6\"",
   "precio": 779990,
-  "avisado": 779990
+  "avisado": null
  },
  "falabella-158199641": {
   "nombre": "Notebook L410 Celeron 4GB 128GB 14 FHD Win11",
@@ -1042,7 +1042,7 @@
  "falabella-156036105": {
   "nombre": "Notebook Vivobook 15 Intel Core 5 8GB RAM 512GB SSD 15.6\".",
   "precio": 599990,
-  "avisado": 599990
+  "avisado": null
  },
  "falabella-142455697": {
   "nombre": "Notebook IdeaPad Slim 5i 10ma Gen Intel Core i5 16GB RAM 512GB SSD 14 WUXGA",
@@ -1267,7 +1267,7 @@
  "falabella-155970818": {
   "nombre": "Notebook Vivobook 15 Intel Core 7 16GB RAM 512GB SSD 15.6\".",
   "precio": 849990,
-  "avisado": 849990
+  "avisado": null
  },
  "falabella-158666167": {
   "nombre": "Notebook 15.6\" HD Laptop Intel Processor N250 4GB 128GB UFS WIN 11",
@@ -1297,7 +1297,7 @@
  "falabella-150173752": {
   "nombre": "Notebook Zenbook A14 Snapdragon X 16GB RAM 1TB SSD 14",
   "precio": 1189990,
-  "avisado": 1189990
+  "avisado": null
  },
  "falabella-153997406": {
   "nombre": "Notebook IA Aspire Lite AL16-53P-578Y-3 Intel Core Ultra 5 8GB RAM 512GB SSD 16\" WUXGA",
@@ -1322,7 +1322,7 @@
  "falabella-157258984": {
   "nombre": "Notebook Vivobook 15 Intel Core 7 16GB RAM 512GB SSD 15.6\"",
   "precio": 899990,
-  "avisado": 899990
+  "avisado": null
  },
  "falabella-157398124": {
   "nombre": "Notebook 15 Core N200 4GB 128GB UFS 15.6\" HD Win11 Plata",
@@ -1367,7 +1367,7 @@
  "falabella-155972269": {
   "nombre": "Notebook Vivobook 16 Intel Core 9 16GB RAM 512GB SSD 16\".",
   "precio": 959990,
-  "avisado": 959990
+  "avisado": null
  },
  "falabella-159870205": {
   "nombre": "NOTEBOOK IDEAPAD S145-14AST AMD A4-9125 RADEON R3 8GB RAM/ 256 GB SSD (REACONDICIONADO)",
@@ -3216,7 +3216,7 @@
  },
  "falabella-110007016": {
   "nombre": "Refrigerador Bottom Freezer No Frost 310 Litros Inox RB30N4020S8/ZS",
-  "precio": 579990,
+  "precio": 369990,
   "avisado": null
  },
  "falabella-15985442": {
@@ -3456,7 +3456,7 @@
  },
  "falabella-139720996": {
   "nombre": "Refrigerador Bottom Freezer No Frost 285 Litros Inox MI60S",
-  "precio": 519990,
+  "precio": 359990,
   "avisado": null
  },
  "falabella-16896907": {
@@ -3747,7 +3747,7 @@
  "falabella-17428012": {
   "nombre": "Lavadora Carga Superior 21Kg Bespoke AI WA80F21S8BZS",
   "precio": 449990,
-  "avisado": 449990
+  "avisado": null
  },
  "falabella-153344960": {
   "nombre": "Lavadora Automática 18Kg Carga Superior MDWMT18W Blanca",
@@ -3851,7 +3851,7 @@
  },
  "falabella-138583507": {
   "nombre": "Lavadora Carga Superior 9 Blanco WT9WL",
-  "precio": 189990,
+  "precio": 169990,
   "avisado": null
  },
  "falabella-80747725": {
@@ -3867,7 +3867,7 @@
  "falabella-155969668": {
   "nombre": "Lavadora Carga Superior 20 kg Inox EMTL20IO",
   "precio": 259990,
-  "avisado": 259990
+  "avisado": null
  },
  "falabella-80723115": {
   "nombre": "Lavadora Carga Superior 21Kg WT21E",
@@ -3961,12 +3961,12 @@
  },
  "falabella-149088260": {
   "nombre": "Lavadora Carga Superior 10 kg Inox WT3K1023UT",
-  "precio": 205990,
+  "precio": 169990,
   "avisado": null
  },
  "falabella-116034715": {
   "nombre": "Lavadora Carga Superior 12 kg Blanco 12 BZG",
-  "precio": 315990,
+  "precio": 229990,
   "avisado": null
  },
  "falabella-131703840": {
@@ -3976,7 +3976,7 @@
  },
  "falabella-80754746": {
   "nombre": "Lavadora Carga Superior MDWMT20S",
-  "precio": 392990,
+  "precio": 299990,
   "avisado": null
  },
  "falabella-154876400": {
@@ -4006,7 +4006,7 @@
  },
  "falabella-153854582": {
   "nombre": "Lavadora Carga Superior 10 kg Inox WT3K1031UT",
-  "precio": 199990,
+  "precio": 179990,
   "avisado": null
  },
  "falabella-143848328": {
@@ -4016,7 +4016,7 @@
  },
  "falabella-143768084": {
   "nombre": "Lavadora Carga Superior 13 kg Inox WT3K1323UT",
-  "precio": 252790,
+  "precio": 209990,
   "avisado": null
  },
  "falabella-137173840": {
@@ -4026,17 +4026,17 @@
  },
  "falabella-152282667": {
   "nombre": "Lavadora Carga Frontal 14 kg Negro EFLWM12O",
-  "precio": 549990,
+  "precio": 339990,
   "avisado": null
  },
  "falabella-152935919": {
   "nombre": "Lavadora Carga Superior 18 kg Blanco MDWMT18W",
-  "precio": 318990,
+  "precio": 279990,
   "avisado": null
  },
  "falabella-80727873": {
   "nombre": "Lavadora Carga Frontal 14Kg EFLWM12O",
-  "precio": 549990,
+  "precio": 339990,
   "avisado": null
  },
  "falabella-80822399": {
@@ -4056,7 +4056,7 @@
  },
  "falabella-80667823": {
   "nombre": "Lavadora Carga Superior 19KG Eco Bubble™ Grafito 2026",
-  "precio": 519990,
+  "precio": 379990,
   "avisado": null
  },
  "falabella-80682147": {
@@ -4101,7 +4101,7 @@
  },
  "falabella-144182115": {
   "nombre": "Lavadora Carga Frontal 9 kg Blanco WM9GWVFS6",
-  "precio": 339990,
+  "precio": 319990,
   "avisado": null
  },
  "falabella-154993311": {
@@ -4121,7 +4121,7 @@
  },
  "falabella-152936304": {
   "nombre": "Lavadora Carga Superior 20 kg Inox MDWMT20S",
-  "precio": 392990,
+  "precio": 299990,
   "avisado": null
  },
  "falabella-154992574": {
@@ -4176,7 +4176,7 @@
  },
  "falabella-153102344": {
   "nombre": "Lavadora Carga Superior 16 kg Blanco MDWMT16W",
-  "precio": 301390,
+  "precio": 249990,
   "avisado": null
  },
  "falabella-153341687": {
@@ -5926,12 +5926,12 @@
  },
  "falabella-152967083": {
   "nombre": "Galaxy A07 5G 128GB Negro",
-  "precio": 214990,
+  "precio": 269990,
   "avisado": null
  },
  "falabella-147733906": {
   "nombre": "Galaxy A07 LTE 128GB Negro",
-  "precio": 189990,
+  "precio": 239990,
   "avisado": null
  },
  "falabella-155273301": {
@@ -6762,6 +6762,21 @@
  "falabella-150634334": {
   "nombre": "LP40 Pro DE Tws y watch S9 Pro Reloj inteligente - ROSA",
   "precio": 23990,
+  "avisado": null
+ },
+ "falabella-80758789": {
+  "nombre": "SMART TV 50\" AI MINI LED QNED70 4K 2026 + Magic Remote",
+  "precio": 329990,
+  "avisado": null
+ },
+ "falabella-126390200": {
+  "nombre": "Reloj Inteligente Deportivo Impermeable Con Bluetooth",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-140854182": {
+  "nombre": "Smartwatch Doble correa Metálica y Silicona 300 mAh Bluetooth Control Salud Compatible IOS Android",
+  "precio": 58990,
   "avisado": null
  }
 }
