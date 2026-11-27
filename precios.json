@@ -2405,7 +2405,7 @@
   "avisado": null
  },
  "falabella-145648707": {
-  "nombre": "Audifonos Bluetooth Wave Buds 2 Rosa",
+  "nombre": "Audifonos Bluetooth Wave Buds 2",
   "precio": 34990,
   "avisado": null
  },
@@ -2606,7 +2606,7 @@
  },
  "falabella-80697829": {
   "nombre": "Audifonos Tour One M3",
-  "precio": 179990,
+  "precio": 199990,
   "avisado": null
  },
  "falabella-145649008": {
@@ -7626,7 +7626,7 @@
  },
  "falabella-80830253": {
   "nombre": "Refrigerador Side By Side 528 Litros RS528P5ESA",
-  "precio": 659990,
+  "precio": 669990,
   "avisado": null
  },
  "falabella-17000849": {
@@ -7856,7 +7856,7 @@
  },
  "falabella-152523369": {
   "nombre": "Lavadora Secadora Carga Frontal 15 KG / 11 KG WiFi Vapor Inverter",
-  "precio": 419990,
+  "precio": 399990,
   "avisado": null
  },
  "falabella-151242387": {
@@ -8532,6 +8532,51 @@
  "falabella-160124585": {
   "nombre": "Smartwatch vivoactive 5",
   "precio": 239990,
+  "avisado": null
+ },
+ "falabella-145503847": {
+  "nombre": "LED Smart TV 55\" Bravia 2 II K-55S20M2",
+  "precio": 649990,
+  "avisado": null
+ },
+ "falabella-155024604": {
+  "nombre": "Smart TV 43\" QLED UHD 4K P7L",
+  "precio": 279990,
+  "avisado": null
+ },
+ "falabella-155054416": {
+  "nombre": "Notebook OmniBook 3 15-fn0053la AMD Ryzen AI 5 16GB RAM 512GB SSD 15.6\" FHD W11H.",
+  "precio": 699990,
+  "avisado": null
+ },
+ "falabella-157355206": {
+  "nombre": "Notebook Vivobook 15 Intel Core 3 8GB RAM 512GB SSD 15.6\"",
+  "precio": 509990,
+  "avisado": null
+ },
+ "falabella-160258826": {
+  "nombre": "Notebook Pavilion x360 14 2 en 1 14-EK1013LA 14 FHD táctil i3 13ª gen 8GB 512GB Reacondicionado",
+  "precio": 469990,
+  "avisado": null
+ },
+ "falabella-157138240": {
+  "nombre": "600 5G Smartphone 12Go RAM 256Go - Snapdragon 7 Gen4 200MP",
+  "precio": 645990,
+  "avisado": null
+ },
+ "falabella-143828336": {
+  "nombre": "AirPods 4ta Generación con estuche de carga UCB-C",
+  "precio": 169990,
+  "avisado": null
+ },
+ "falabella-151021807": {
+  "nombre": "Refrigerador Side by Side 635L con InstaView™ GS66SXNC",
+  "precio": 1279990,
+  "avisado": null
+ },
+ "falabella-151021763": {
+  "nombre": "Refrigerador Side by Side 655 Litros con Instaview™ GS66BVM",
+  "precio": 949990,
   "avisado": null
  }
 }
