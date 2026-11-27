@@ -6,7 +6,7 @@
  },
  "falabella-155093745": {
   "nombre": "Smart TV 50 NANO 4K UHD AI NU85 2026 + Magic Remote",
-  "precio": 279990,
+  "precio": 269990,
   "avisado": null
  },
  "falabella-152164052": {
@@ -131,7 +131,7 @@
  },
  "falabella-155245044": {
   "nombre": "Smart TV 43 NANO 4K UHD AI NU85 2026 + Magic Remote.",
-  "precio": 239990,
+  "precio": 229990,
   "avisado": null
  },
  "falabella-80767573": {
@@ -656,7 +656,7 @@
  },
  "falabella-155805077": {
   "nombre": "Smart TV 75 QNED evo AI QNED65 4K 2026 + Magic Remote Control.",
-  "precio": 649990,
+  "precio": 639990,
   "avisado": null
  },
  "falabella-132994648": {
@@ -1971,7 +1971,7 @@
  },
  "falabella-138730814": {
   "nombre": "IPhone 14 Pro Max 5G 128GB Negro Reacondicionado",
-  "precio": 649990,
+  "precio": 634990,
   "avisado": null
  },
  "falabella-156115646": {
@@ -2976,7 +2976,7 @@
  },
  "falabella-151021731": {
   "nombre": "Refrigerador Side by Side 647L con InstaView™ GS66BVP.",
-  "precio": 829990,
+  "precio": 809990,
   "avisado": null
  },
  "falabella-14873869": {
@@ -3126,7 +3126,7 @@
  },
  "falabella-151021779": {
   "nombre": "Refrigerador Side by Side 509 Litros con Motor Smart Inverter GS51MPD",
-  "precio": 539990,
+  "precio": 529990,
   "avisado": null
  },
  "falabella-80747727": {
@@ -3706,7 +3706,7 @@
  },
  "falabella-151531274": {
   "nombre": "Lavadora Carga Superior 19Kg Smart Inverter WT19OBVTB.",
-  "precio": 369990,
+  "precio": 359990,
   "avisado": null
  },
  "falabella-80667822": {
@@ -3716,7 +3716,7 @@
  },
  "falabella-151021692": {
   "nombre": "Lavadora Carga Superior 9Kg TurboDrum™ WT9MVTB",
-  "precio": 199990,
+  "precio": 189990,
   "avisado": null
  },
  "falabella-17195935": {
@@ -7421,7 +7421,7 @@
  },
  "falabella-151480205": {
   "nombre": "POCO M8 Pro 5G Negro 8GB + 256GB",
-  "precio": 299990,
+  "precio": 449990,
   "avisado": null
  },
  "falabella-158232562": {
@@ -9176,7 +9176,7 @@
  },
  "falabella-151480216": {
   "nombre": "POCO M8 Pro 5G Plata 8GB + 256GB",
-  "precio": 299990,
+  "precio": 449990,
   "avisado": null
  },
  "falabella-130143977": {
@@ -9197,6 +9197,61 @@
  "falabella-150632977": {
   "nombre": "Reloj inteligente Y80 Rosa Smartwatch y Audifonos TA140",
   "precio": 43990,
+  "avisado": null
+ },
+ "falabella-155120061": {
+  "nombre": "SMART TV 32 QLED HD 32Q4SV",
+  "precio": 158490,
+  "avisado": null
+ },
+ "falabella-158016779": {
+  "nombre": "Smart TV 55\" QD-Mini LED UHD 4K 55A400M",
+  "precio": 469990,
+  "avisado": null
+ },
+ "falabella-158062036": {
+  "nombre": "Notebook OmniBook 7 AI 14-fr0070la Intel Core Ultra 7 16GB RAM 1TB SSD 14\" 2K Windows 11 Home",
+  "precio": 1099990,
+  "avisado": null
+ },
+ "falabella-157720083": {
+  "nombre": "Notebook XPS 13 Intel Core 5 3-320 8GB 512GB SSD 13.4\" 3K Touch Win11",
+  "precio": 841990,
+  "avisado": null
+ },
+ "falabella-113984557": {
+  "nombre": "IPhone 8 64GB - Red - Reacondicionado",
+  "precio": 139990,
+  "avisado": null
+ },
+ "falabella-143246470": {
+  "nombre": "P30 Pro  8 + 128g Color Aurora Reacondicionado",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-150205567": {
+  "nombre": "Audífonos Bluetooth WAVE BEAM NC Funda protectora Negro",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-138660512": {
+  "nombre": "Audífonos Redmi Buds 6 Play White",
+  "precio": 11990,
+  "avisado": null
+ },
+ "falabella-152081988": {
+  "nombre": "Audífono True Wireless AeroClip Soundcore",
+  "precio": 59990,
+  "avisado": 59990
+ },
+ "falabella-17238854": {
+  "nombre": "Refrigerador Side by Side No Frost 483 Lts RQ5P470NECF",
+  "precio": 639990,
+  "avisado": null
+ },
+ "falabella-142432871": {
+  "nombre": "Refrigerador IT Artic",
+  "precio": 569990,
   "avisado": null
  }
 }
