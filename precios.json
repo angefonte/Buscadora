@@ -801,7 +801,7 @@
  },
  "falabella-157265645": {
   "nombre": "Notebook Slim Intel N100 4GB 128GB 15.6' FHD Win11",
-  "precio": 249990,
+  "precio": 209990,
   "avisado": null
  },
  "falabella-16894286": {
@@ -1651,7 +1651,7 @@
  },
  "falabella-143680589": {
   "nombre": "IPhone 14 Pro 128GB Reacondicionado eSim",
-  "precio": 549990,
+  "precio": 529990,
   "avisado": null
  },
  "falabella-17740633": {
@@ -1766,7 +1766,7 @@
  },
  "falabella-149218644": {
   "nombre": "IPhone 15 Pro Max 256GB Reacondicionado ESIM",
-  "precio": 819990,
+  "precio": 799990,
   "avisado": null
  },
  "falabella-17714322": {
@@ -2176,7 +2176,7 @@
  },
  "falabella-158156301": {
   "nombre": "Redmi Note 17 5G Black 6gb Ram 256gb Rom Negro",
-  "precio": 279990,
+  "precio": 299990,
   "avisado": null
  },
  "falabella-151517298": {
@@ -5656,7 +5656,7 @@
  },
  "falabella-160275487": {
   "nombre": "Watch SE 3 40mm (GPS) S/M",
-  "precio": 259990,
+  "precio": 249990,
   "avisado": null
  },
  "falabella-153450378": {
@@ -6656,7 +6656,7 @@
  },
  "falabella-158157056": {
   "nombre": "Redmi Note 17 5G Sky Blue 6gb Ram 256gb Rom Azul.",
-  "precio": 279990,
+  "precio": 299990,
   "avisado": null
  },
  "falabella-157578067": {
@@ -7436,7 +7436,7 @@
  },
  "falabella-154967379": {
   "nombre": "Galaxy Z Flip 4 5G 256GB Champagne Gold Reacondicionado",
-  "precio": 309990,
+  "precio": 299990,
   "avisado": null
  },
  "falabella-157691109": {
@@ -8726,7 +8726,7 @@
  },
  "falabella-146400192": {
   "nombre": "Audifonos Bluetooth Aura950 Cancelación De Ruido 72H",
-  "precio": 34990,
+  "precio": 36990,
   "avisado": null
  },
  "falabella-151200590": {
@@ -9012,6 +9012,41 @@
  "falabella-152284934": {
   "nombre": "Smartwatch Elegante I58 para Mujer Llamadas Bluetooth Monitor de Salud IP67 Correa de Acero Milanesa",
   "precio": 58990,
+  "avisado": null
+ },
+ "falabella-153187363": {
+  "nombre": "CELULAR TECNO SPARK GO 3 KN3 128+4 BLACK - Azul",
+  "precio": 139990,
+  "avisado": null
+ },
+ "falabella-151045995": {
+  "nombre": "REDMI Buds 6 Play Audífonos Bluetooth In-Ear Inalámbricos Cancelación Active de Ruido Negro",
+  "precio": 12990,
+  "avisado": null
+ },
+ "falabella-144883795": {
+  "nombre": "Refrigerador 2 Puertas Side by Side No Frost 569 Litros Inox MDRS761FGEDX",
+  "precio": 699990,
+  "avisado": null
+ },
+ "falabella-139108343": {
+  "nombre": "Refrigerador Bottom Freezer No Frost 322 Litros Negro DB60GE",
+  "precio": 419990,
+  "avisado": null
+ },
+ "falabella-135818197": {
+  "nombre": "Smartwatch Reloj Inteligente Bluetooth llamadas HW26 Full Touch",
+  "precio": 22990,
+  "avisado": 22990
+ },
+ "falabella-150560481": {
+  "nombre": "Smartwatch Reloj Inteligente ZL02 Impermeable - Negro",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-150392294": {
+  "nombre": "Smartwatch Instinct 3Tactical AMOLED 50mm Negro",
+  "precio": 499990,
   "avisado": null
  }
 }
