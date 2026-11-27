@@ -1416,7 +1416,7 @@
  },
  "falabella-147375031": {
   "nombre": "Notebook OmniBook 7 Aero 13-bg1071la AMD Ryzen AI 7 16gb Ram 512gb Ssd Windows 11 Home",
-  "precio": 1084990,
+  "precio": 931990,
   "avisado": null
  },
  "falabella-156887592": {
@@ -2606,7 +2606,7 @@
  },
  "falabella-80697829": {
   "nombre": "Audifonos Tour One M3",
-  "precio": 199990,
+  "precio": 179990,
   "avisado": null
  },
  "falabella-145649008": {
@@ -2966,7 +2966,7 @@
  },
  "falabella-17238739": {
   "nombre": "Refrigerador Side By Side 544 Litros No frost RS3P558NECF",
-  "precio": 409990,
+  "precio": 419990,
   "avisado": null
  },
  "falabella-157281115": {
@@ -3886,7 +3886,7 @@
  },
  "falabella-151530150": {
   "nombre": "Lavadora Carga Superior 23Kg con AIDD WT23EGTX6",
-  "precio": 529990,
+  "precio": 599990,
   "avisado": null
  },
  "falabella-131703828": {
@@ -8577,6 +8577,31 @@
  "falabella-151021763": {
   "nombre": "Refrigerador Side by Side 655 Litros con Instaview™ GS66BVM",
   "precio": 949990,
+  "avisado": null
+ },
+ "falabella-80758771": {
+  "nombre": "SMART TV 55\" MINI RGB EVO AI MRGB85 4K 2026 + Magic Remote",
+  "precio": 599990,
+  "avisado": null
+ },
+ "falabella-153625716": {
+  "nombre": "Notebook Inspiron 15 2K Touch Intel Core i7-1355U 16GB 512GB SSD Win 11",
+  "precio": 924990,
+  "avisado": null
+ },
+ "falabella-158594176": {
+  "nombre": "REDMI 17C 5G Marrón 4G RAM 128G ROM",
+  "precio": 219990,
+  "avisado": null
+ },
+ "falabella-157937446": {
+  "nombre": "Refrigerador Top Freezer No Frost 291 Litros Negro Altus 1300INW",
+  "precio": 309990,
+  "avisado": null
+ },
+ "falabella-127352119": {
+  "nombre": "Hub Adaptador de Consolas para Teclado-Mouse Multiplataforma",
+  "precio": 22890,
   "avisado": null
  }
 }
