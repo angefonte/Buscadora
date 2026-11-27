@@ -2606,7 +2606,7 @@
  },
  "falabella-80697829": {
   "nombre": "Audifonos Tour One M3",
-  "precio": 199990,
+  "precio": 179990,
   "avisado": null
  },
  "falabella-145649008": {
@@ -4501,7 +4501,7 @@
  },
  "falabella-143211057": {
   "nombre": "Switch Lite Consola - Turquesa",
-  "precio": 263990,
+  "precio": 289990,
   "avisado": null
  },
  "falabella-112713505": {
@@ -4536,7 +4536,7 @@
  },
  "falabella-143211069": {
   "nombre": "Switch Lite Consola - Coral",
-  "precio": 263990,
+  "precio": 289990,
   "avisado": null
  },
  "falabella-142963202": {
@@ -4561,7 +4561,7 @@
  },
  "falabella-143211067": {
   "nombre": "Switch Lite Consola - Gris",
-  "precio": 263990,
+  "precio": 289990,
   "avisado": null
  },
  "falabella-142963080": {
@@ -8667,6 +8667,101 @@
  "falabella-157939315": {
   "nombre": "Reloj Smartwatch Hombre E1-140-21-100",
   "precio": 139990,
+  "avisado": null
+ },
+ "falabella-153969226": {
+  "nombre": "65\" Neo QLED QN75H 4K Vision AI Smart TV (2026) + Control por Voz",
+  "precio": 719990,
+  "avisado": null
+ },
+ "falabella-160459413": {
+  "nombre": "Notebook Gamer Nitro V15 ANV15-52-594D-1 Intel Core 5 RTX 4050 16GB RAM 512GB SSD 15.6\" FHD 165Hz",
+  "precio": 939990,
+  "avisado": null
+ },
+ "falabella-160321855": {
+  "nombre": "NOTEBOOK INTEL CORE I7 THINKPAD 16 GB DE RAM Y DISCO SOLIDO",
+  "precio": 479990,
+  "avisado": null
+ },
+ "falabella-141334707": {
+  "nombre": "Notebook ExpertBook B1 i7-1255U SSD 512GB 16GB Windows 11 Pro",
+  "precio": 959990,
+  "avisado": null
+ },
+ "falabella-145783477": {
+  "nombre": "Notebook 245 G8 Ryzen 7 16 GB SSD 512GB 14\" Windows 10 Pro",
+  "precio": 639990,
+  "avisado": 639990
+ },
+ "falabella-145781727": {
+  "nombre": "ThinkPad T14 Gen 2 Core i7-1165G7 16 GB DDR4 512 GB SSD 14″ FHD Win 10 Pro",
+  "precio": 1019990,
+  "avisado": null
+ },
+ "falabella-160064645": {
+  "nombre": "Notebook Latitude 7440 con INTEL Core i7 32GB y 512GB SSD",
+  "precio": 1199990,
+  "avisado": null
+ },
+ "falabella-160131387": {
+  "nombre": "Notebook Precision 3571 15.6\" FHD i7-12800H 32GB 512GB SSD RTX A1000 Win11 Pro Reacondicionado",
+  "precio": 819990,
+  "avisado": null
+ },
+ "falabella-114324968": {
+  "nombre": "IPhone SE 2020 64 gb Negro - Seminuevo",
+  "precio": 129990,
+  "avisado": null
+ },
+ "falabella-150573287": {
+  "nombre": "Galaxy Z Flip 5 5G 256GB Morado Reacondicionado",
+  "precio": 399990,
+  "avisado": null
+ },
+ "falabella-149117260": {
+  "nombre": "Teléfono Mesa Microlab 9440 Senior 4G Dual SIM SOS",
+  "precio": 114989,
+  "avisado": null
+ },
+ "falabella-146400192": {
+  "nombre": "Audifonos Bluetooth Aura950 Cancelación De Ruido 72H",
+  "precio": 34990,
+  "avisado": null
+ },
+ "falabella-151200590": {
+  "nombre": "Audifonos Bluetooth Soundgear clips Blanco",
+  "precio": 99990,
+  "avisado": null
+ },
+ "falabella-154965230": {
+  "nombre": "Audífonos Inalámbricos Quietcomfort - Reacondicionado",
+  "precio": 154990,
+  "avisado": null
+ },
+ "falabella-17327292": {
+  "nombre": "Refrigerador French Door 590 Lt No Frost IM8B",
+  "precio": 899990,
+  "avisado": null
+ },
+ "falabella-151021771": {
+  "nombre": "Refrigerador Top Freezer 217 Litros con Multi Air Flow VT22BPM",
+  "precio": 259990,
+  "avisado": null
+ },
+ "falabella-155969669": {
+  "nombre": "Lavadora Carga Superior 18 kg Inox EMTL18IO",
+  "precio": 369990,
+  "avisado": null
+ },
+ "falabella-156903299": {
+  "nombre": "Smartwatch fenix 8 Amoled 51 mm Negro",
+  "precio": 798990,
+  "avisado": null
+ },
+ "falabella-150633347": {
+  "nombre": "Audifonos bluetooth buds 4 lite y Zl02 reloj inteligente",
+  "precio": 31990,
   "avisado": null
  }
 }
