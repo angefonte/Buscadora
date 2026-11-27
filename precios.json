@@ -596,7 +596,7 @@
  },
  "falabella-151378223": {
   "nombre": "Smart TV QN85QN990FGXZS 85” Neo QLED 8K",
-  "precio": 3068990,
+  "precio": 2689990,
   "avisado": null
  },
  "falabella-153969147": {
@@ -3116,7 +3116,7 @@
  },
  "falabella-145583389": {
   "nombre": "Refrigerador 248L Frío Directo Bottom Freezer MED250B Negro",
-  "precio": 249990,
+  "precio": 239990,
   "avisado": null
  },
  "falabella-148215928": {
@@ -3326,7 +3326,7 @@
  },
  "falabella-145637331": {
   "nombre": "Refrigerador 248L Frío Directo Bottom Freezer MED250 Silver",
-  "precio": 259990,
+  "precio": 249990,
   "avisado": null
  },
  "falabella-110007114": {
@@ -7561,7 +7561,7 @@
  },
  "falabella-148402978": {
   "nombre": "Refrigerador 522L No Frost Side by side ES50WB",
-  "precio": 539990,
+  "precio": 529990,
   "avisado": null
  },
  "falabella-6725489": {
@@ -9252,6 +9252,56 @@
  "falabella-142432871": {
   "nombre": "Refrigerador IT Artic",
   "precio": 569990,
+  "avisado": null
+ },
+ "falabella-153377023": {
+  "nombre": "MacBook Air 13, M5 w 10C CPU, 8C GPU, 16GB, 512GB SSD Starlight",
+  "precio": 1349990,
+  "avisado": null
+ },
+ "falabella-80830002": {
+  "nombre": "Notebook IdeaPad 3 Intel IA Core 5 320 8GB RAM 512GB SSD 15.3\" WUXGA Táctil Verde",
+  "precio": 739990,
+  "avisado": null
+ },
+ "falabella-156688691": {
+  "nombre": "Moto G max 5G 8gb + 256gb - gris.",
+  "precio": 329990,
+  "avisado": null
+ },
+ "falabella-152803597": {
+  "nombre": "Galaxy A57 5G 128GB - Navy",
+  "precio": 399990,
+  "avisado": null
+ },
+ "falabella-142495211": {
+  "nombre": "Galaxy Note 20 N981u 8+128G Dorado Reacondicion",
+  "precio": 309990,
+  "avisado": null
+ },
+ "falabella-149691374": {
+  "nombre": "Audifonos Bluetooth Endurance Run 3 Azul",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-151021789": {
+  "nombre": "Lavadora Secadora 14Kg8Kg con AIDD™ WD14WVC4S6",
+  "precio": 469990,
+  "avisado": null
+ },
+ "falabella-155463614": {
+  "nombre": "Lavadora Carga Superior 15Kg WT15OBTX6 con AIDD™",
+  "precio": 349990,
+  "avisado": null
+ },
+ "falabella-126575218": {
+  "nombre": "Galaxy Watch 4 40mm BT Negro Reacondicionado(Semi Nuevo)",
+  "precio": 93990,
+  "avisado": null
+ },
+ "falabella-156148695": {
+  "nombre": "Galaxy Watch8 Classic 46mm",
+  "precio": 359990,
   "avisado": null
  }
 }
