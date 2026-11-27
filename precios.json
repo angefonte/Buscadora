@@ -1381,7 +1381,7 @@
  },
  "falabella-157140743": {
   "nombre": "Notebook X360 ThinkPad Yoga Core M3 4GB 128GB SSD 11.6 HD Táctil W11Pro",
-  "precio": 184990,
+  "precio": 174990,
   "avisado": null
  },
  "falabella-159333826": {
@@ -2406,7 +2406,7 @@
  },
  "falabella-145648707": {
   "nombre": "Audifonos Bluetooth Wave Buds 2",
-  "precio": 34990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-prod132080896": {
@@ -3001,7 +3001,7 @@
  },
  "falabella-139108254": {
   "nombre": "Refrigerador 2 Puertas Side by Side No Frost 544 Litros Inox RS3P558NECF",
-  "precio": 399990,
+  "precio": 379990,
   "avisado": null
  },
  "falabella-17296521": {
@@ -3026,7 +3026,7 @@
  },
  "falabella-17336224": {
   "nombre": "Refrigerador Side By Side con dispensador 578 Litros Negro",
-  "precio": 579990,
+  "precio": 559990,
   "avisado": null
  },
  "falabella-11927533": {
@@ -3051,7 +3051,7 @@
  },
  "falabella-16864936": {
   "nombre": "Refrigerador Bottom Freezer No Frost 310 Litros Inverter Light Silver",
-  "precio": 349990,
+  "precio": 329990,
   "avisado": null
  },
  "falabella-17357309": {
@@ -3096,7 +3096,7 @@
  },
  "falabella-138221473": {
   "nombre": "Refrigerador Side by Side No Frost 430 Litros Negro MAS430B",
-  "precio": 419990,
+  "precio": 399990,
   "avisado": null
  },
  "falabella-80526705": {
@@ -3696,7 +3696,7 @@
  },
  "falabella-16443967": {
   "nombre": "Lavadora Carga Superior 21 KG Deep Clean Gris",
-  "precio": 279990,
+  "precio": 289990,
   "avisado": null
  },
  "falabella-16283186": {
@@ -7476,7 +7476,7 @@
  },
  "falabella-143779222": {
   "nombre": "Celular A5 Pro 5G 8+256GB Batería 5800mAh, IP69, Cámara 50 MP con IA, Smartphone.",
-  "precio": 219990,
+  "precio": 229990,
   "avisado": null
  },
  "falabella-143717389": {
@@ -7701,7 +7701,7 @@
  },
  "falabella-17214682": {
   "nombre": "Lavadora Secadora Carga Frontal 11.5 KG / 9 KG WiFi Vapor Inverter",
-  "precio": 299990,
+  "precio": 319990,
   "avisado": null
  },
  "falabella-15006352": {
@@ -8661,7 +8661,7 @@
  },
  "falabella-147813407": {
   "nombre": "Smartwatch Instinct E 45 mm Elec Lime",
-  "precio": 201990,
+  "precio": 189990,
   "avisado": null
  },
  "falabella-157939315": {
@@ -8855,7 +8855,7 @@
   "avisado": null
  },
  "falabella-159461541": {
-  "nombre": "WashTower™ Lavadora Secadora 14Kg10Kg AIDD™",
+  "nombre": "WashTower™ Lavadora Secadora 14Kg10Kg AIDD™ WK14WS6R",
   "precio": 1499990,
   "avisado": null
  },
@@ -9132,6 +9132,71 @@
  "falabella-151483434": {
   "nombre": "Watch Series 8 GPS 45mm Silver correa Blanca Reacondicionado",
   "precio": 209990,
+  "avisado": null
+ },
+ "falabella-155754417": {
+  "nombre": "Smart TV 43 FHD AI LB65 2026",
+  "precio": 209990,
+  "avisado": null
+ },
+ "falabella-80758775": {
+  "nombre": "SMART TV 55\" MINI LED QNED EVO AI QNED65 4K 2026 + Magic Remote",
+  "precio": 319990,
+  "avisado": null
+ },
+ "falabella-80758781": {
+  "nombre": "SMART TV 100\" MINI LED QNED EVO AI QNED85 4K 2026 + Magic Remote",
+  "precio": 2179990,
+  "avisado": null
+ },
+ "falabella-157141490": {
+  "nombre": "Notebook ThinkPad Core i7 16GB 256GB SSD 14' FHD W11Pro",
+  "precio": 549990,
+  "avisado": null
+ },
+ "falabella-146650089": {
+  "nombre": "Notebook Workstation ThinkPad P16s AMD Ryzen 7 PRO 32GB RAM 1TB SDD 16\" WUXGA.",
+  "precio": 2049990,
+  "avisado": null
+ },
+ "falabella-157433700": {
+  "nombre": "Notebook T14 - Core I5 - 16Gb - 256Gb Reacondicionado",
+  "precio": 379990,
+  "avisado": null
+ },
+ "falabella-114324339": {
+  "nombre": "IPhone SE 2020 64 gb Blanco - Reacondicionado",
+  "precio": 129990,
+  "avisado": null
+ },
+ "falabella-158142525": {
+  "nombre": "Moto G37 4+128GB Verde",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-151480216": {
+  "nombre": "POCO M8 Pro 5G Plata 8GB + 256GB",
+  "precio": 299990,
+  "avisado": null
+ },
+ "falabella-130143977": {
+  "nombre": "Audifono On Ear H30i Soundcore Negro",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-146329395": {
+  "nombre": "Audífonos by Dr Dre Studio 3 Wireless",
+  "precio": 119990,
+  "avisado": null
+ },
+ "falabella-153854586": {
+  "nombre": "Lavadora Carga Superior 19 kg Inox WT3I1923UT",
+  "precio": 259990,
+  "avisado": null
+ },
+ "falabella-150632977": {
+  "nombre": "Reloj inteligente Y80 Rosa Smartwatch y Audifonos TA140",
+  "precio": 43990,
   "avisado": null
  }
 }
