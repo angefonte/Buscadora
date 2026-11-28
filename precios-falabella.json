@@ -9731,7 +9731,7 @@
  },
  "falabella-119652008": {
   "nombre": "Chaqueta Foresta Mujer Buffalo",
-  "precio": 34790,
+  "precio": 56590,
   "avisado": null
  },
  "falabella-17707846": {
@@ -19805,7 +19805,7 @@
   "avisado": null
  },
  "falabella-157837527": {
-  "nombre": "Aros Mujer Plata 925",
+  "nombre": "Aros Tipo Aro de Plata 925 con Motivo Floral para Mujer",
   "precio": 99990,
   "avisado": null
  },
@@ -21726,7 +21726,7 @@
  },
  "falabella-110168703": {
   "nombre": "Lámpara Mesa Laura Café 21x33 cm",
-  "precio": 7990,
+  "precio": 5990,
   "avisado": null
  },
  "falabella-147287211": {
@@ -21806,7 +21806,7 @@
  },
  "falabella-146526184": {
   "nombre": "Lampara de Pie Trípode Madera Balush 40x149 cm",
-  "precio": 67990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-131659586": {
@@ -24582,7 +24582,7 @@
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
   "precio": 17990,
-  "avisado": 17990
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25486,7 +25486,7 @@
  },
  "falabella-80626702": {
   "nombre": "Hella Thicc Volumizing Mascara (Máscara De Pestañas) 10 ml",
-  "precio": 18990,
+  "precio": 26900,
   "avisado": null
  },
  "falabella-154041775": {
@@ -31426,7 +31426,7 @@
  },
  "falabella-110025898": {
   "nombre": "Escritorio Rocky Hill 120x50x87 cm",
-  "precio": 69990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-145691780": {
@@ -39257,6 +39257,106 @@
  "falabella-143716945": {
   "nombre": "Escritorio Gamer Z-RGB120cm Con Luces Apoya Vaso Auricular",
   "precio": 76990,
+  "avisado": null
+ },
+ "falabella-17664959": {
+  "nombre": "Chaqueta Oversize Cuello Borreguito Mujer",
+  "precio": 67990,
+  "avisado": null
+ },
+ "falabella-115622858": {
+  "nombre": "Corta Viento Mujer Parka Liviana Chaqueta Gorro H2",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-80543454": {
+  "nombre": "V-90 Zapatilla Urbana Mujer Cuero Blanco",
+  "precio": 174990,
+  "avisado": null
+ },
+ "falabella-160200924": {
+  "nombre": "Zapatillas Gazelle Bold de gamuza urbanas",
+  "precio": 76990,
+  "avisado": null
+ },
+ "falabella-155286437": {
+  "nombre": "Zapatilla Mujer Urbana",
+  "precio": 28990,
+  "avisado": null
+ },
+ "falabella-158107146": {
+  "nombre": "Mochila ingrid mediana negro especial",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-157420212": {
+  "nombre": "Bolso Tote Convertible en Mochila para Mujer, Ligero e Impermeable para Trabajo y Viaje",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-157175180": {
+  "nombre": "Billetera Mujer Ecocuero Arlet",
+  "precio": 10990,
+  "avisado": null
+ },
+ "falabella-157434637": {
+  "nombre": "Billetera etiopia mediana negro",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-157285252": {
+  "nombre": "Billetera doble ezio mediana azul",
+  "precio": 10990,
+  "avisado": null
+ },
+ "falabella-157499441": {
+  "nombre": "Tarjetero Mujer Cuero PU Delfine",
+  "precio": 6990,
+  "avisado": null
+ },
+ "falabella-151920665": {
+  "nombre": "Billetera Mujer Cuero",
+  "precio": 35100,
+  "avisado": null
+ },
+ "falabella-157533541": {
+  "nombre": "Aros Mujer",
+  "precio": 3490,
+  "avisado": null
+ },
+ "falabella-110161129": {
+  "nombre": "Lámpara de Escritorio Cobra x37.5 cm",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-50218598": {
+  "nombre": "Brillo Labial Lip Lifter Gloss Ice 4,8ml Cobertura Uniforme",
+  "precio": 4390,
+  "avisado": null
+ },
+ "falabella-80067769": {
+  "nombre": "Aceite Labial Lipglass Blow Plumping Oil-Gi 5Ml/.",
+  "precio": 21690,
+  "avisado": null
+ },
+ "falabella-143237984": {
+  "nombre": "Audífonos Bluetooth Wave 300 Vibe Tws Negro Y Estuche",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-158166137": {
+  "nombre": "Parlante Bluetooth Grip - Azul",
+  "precio": 79990,
+  "avisado": null
+ },
+ "falabella-158297175": {
+  "nombre": "Parlante Bluetooth Portátil Con Luces Led Radio Sh-309",
+  "precio": 9990,
+  "avisado": null
+ },
+ "falabella-141455480": {
+  "nombre": "Pack 2 Ventiladores Industriales 26 Pulgadas Alta Potencia",
+  "precio": 107690,
   "avisado": null
  }
 }
