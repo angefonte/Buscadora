@@ -6732,7 +6732,7 @@
  "falabella-157351283": {
   "nombre": "Audífonos Bluetooth TUNE BEAM",
   "precio": 63990,
-  "avisado": 63990
+  "avisado": null
  },
  "falabella-142397996": {
   "nombre": "Smartwatch Y80 y Audifonos Redmi buds 6 Play y Estuche",
@@ -9591,7 +9591,7 @@
  },
  "falabella-17650054": {
   "nombre": "Jeans Matilda Rectos Tiro Alto Mujer",
-  "precio": 23990,
+  "precio": 19990,
   "avisado": null
  },
  "falabella-143333930": {
@@ -9686,7 +9686,7 @@
  },
  "falabella-153164970": {
   "nombre": "Chaqueta Clásica Canvas Solid Mujer",
-  "precio": 58990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-883686258": {
@@ -9736,7 +9736,7 @@
  },
  "falabella-17707846": {
   "nombre": "Chaqueta Efecto Piel Bolsillos Mujer",
-  "precio": 53990,
+  "precio": 44990,
   "avisado": null
  },
  "falabella-883851350": {
@@ -9941,7 +9941,7 @@
  },
  "falabella-17707941": {
   "nombre": "Chaqueta Bomber Cuadros Mujer",
-  "precio": 76990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-80787933": {
@@ -10016,7 +10016,7 @@
  },
  "falabella-17673439": {
   "nombre": "Chaqueta Efecto Piel Bolsillos Mujer",
-  "precio": 59990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-17703858": {
@@ -11531,7 +11531,7 @@
  },
  "falabella-883940935": {
   "nombre": "Frego4 Zapatilla Urbana Mujer Blanco",
-  "precio": 19990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-883808384": {
@@ -13106,7 +13106,7 @@
  },
  "falabella-160103857": {
   "nombre": "Zapatillas Ultraboost Light de running",
-  "precio": 117990,
+  "precio": 103990,
   "avisado": null
  },
  "falabella-159596815": {
@@ -19805,7 +19805,7 @@
   "avisado": null
  },
  "falabella-157837527": {
-  "nombre": "Aros Mujer Plata 925",
+  "nombre": "Aros Tipo Aro de Plata 925 con Motivo Floral para Mujer",
   "precio": 99990,
   "avisado": null
  },
@@ -21881,7 +21881,7 @@
  },
  "falabella-142372324": {
   "nombre": "Lámpara Colgante Con Pantalla De Cristal A Rayas Ø17cm - Verde",
-  "precio": 50990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-142371509": {
@@ -21911,7 +21911,7 @@
  },
  "falabella-142371429": {
   "nombre": "Lámpara de Techo Vintage E27 Ø30cm x 21cm.",
-  "precio": 42990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-137338815": {
@@ -22351,7 +22351,7 @@
  },
  "falabella-142372991": {
   "nombre": "Lámparas de techo led acrílica forma de flor 22w 3 colores Negro",
-  "precio": 37990,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-151009428": {
@@ -24581,7 +24581,7 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 17990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-50410686": {
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
+  "nombre": "Mascara De Pestañas Hidratante",
   "precio": 13591,
   "avisado": null
  },
@@ -36821,7 +36821,7 @@
  },
  "falabella-17650035": {
   "nombre": "Vest Traje Botones Mujer",
-  "precio": 23990,
+  "precio": 19990,
   "avisado": null
  },
  "falabella-141924876": {
@@ -37256,7 +37256,7 @@
  },
  "falabella-17664735": {
   "nombre": "Blazer Traje Lyocell Mujer",
-  "precio": 49990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-80878520": {
@@ -38517,6 +38517,236 @@
  "falabella-137384263": {
   "nombre": "Secador De Pelo Tempo 5d Sensi Moon Ultra Zone + Bolso",
   "precio": 34990,
+  "avisado": null
+ },
+ "falabella-157426165": {
+  "nombre": "Jeans Palazzo Tiro Medio",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-17699350": {
+  "nombre": "Chaqueta Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-17703654": {
+  "nombre": "Chaqueta Oversize Cuello Embudo Mujer",
+  "precio": 129990,
+  "avisado": null
+ },
+ "falabella-156123845": {
+  "nombre": "Chaqueta Mujer",
+  "precio": 49990,
+  "avisado": null
+ },
+ "falabella-157311391": {
+  "nombre": "Chaqueta Mujer Lyocell Lino",
+  "precio": 51990,
+  "avisado": null
+ },
+ "falabella-158746308": {
+  "nombre": "Chaqueta Cuello Bebe Morado Mujer",
+  "precio": 41990,
+  "avisado": null
+ },
+ "falabella-158705155": {
+  "nombre": "Chaqueta mujer bianca",
+  "precio": 48990,
+  "avisado": null
+ },
+ "falabella-157311313": {
+  "nombre": "Blazer Mujer Lino Algodón",
+  "precio": 68990,
+  "avisado": null
+ },
+ "falabella-158985984": {
+  "nombre": "Blazer Corto Lino Negro Mujer",
+  "precio": 37990,
+  "avisado": null
+ },
+ "falabella-883993747": {
+  "nombre": "Blazer Mujer",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-159150641": {
+  "nombre": "Blazer Mujer Negro",
+  "precio": 52490,
+  "avisado": null
+ },
+ "falabella-80004297": {
+  "nombre": "Run Star Trainer Zapatilla Urbana Mujer Blanco",
+  "precio": 55990,
+  "avisado": null
+ },
+ "falabella-147253757": {
+  "nombre": "Zapatilla Dc Court Graffik Mujer Negro",
+  "precio": 69990,
+  "avisado": null
+ },
+ "falabella-8336446": {
+  "nombre": "Chuck Taylor Zapatilla Urbana Negra Mujer",
+  "precio": 55990,
+  "avisado": null
+ },
+ "falabella-80739625": {
+  "nombre": "Air Max Nuaxis Zapatilla Urbana Mujer Beige",
+  "precio": 46990,
+  "avisado": null
+ },
+ "falabella-80680979": {
+  "nombre": "Revolution 8 Zapatilla Running Mujer Rojo",
+  "precio": 62990,
+  "avisado": null
+ },
+ "falabella-80860173": {
+  "nombre": "Initiator Zapatilla Urbana Mujer Cuero Negro",
+  "precio": 99990,
+  "avisado": null
+ },
+ "falabella-80830585": {
+  "nombre": "Court Heritage Zapatilla Urbana Mujer Beige",
+  "precio": 86990,
+  "avisado": null
+ },
+ "falabella-80010572": {
+  "nombre": "Attacanto FG/AG Jr Zapatilla Fútbol Unisex Multicolor",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-80776448": {
+  "nombre": "Club Ii Era Platform Lu Zapatilla Urbana Mujer Cuero Café",
+  "precio": 74990,
+  "avisado": null
+ },
+ "falabella-159202962": {
+  "nombre": "Bolso de Viaje Mujer Alicia Crudo",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-124151731": {
+  "nombre": "Bolso Mujer Ecocuero",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-149565406": {
+  "nombre": "Mochila Mujer Cooler",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-152173109": {
+  "nombre": "Mochila de Mujer 15\" Oxford ST6 Beige",
+  "precio": 22990,
+  "avisado": null
+ },
+ "falabella-156538331": {
+  "nombre": "Mochila Mujer Eco Cuero",
+  "precio": 22190,
+  "avisado": null
+ },
+ "falabella-155252676": {
+  "nombre": "Billetera Larga con Cierre Alrededor Negro",
+  "precio": 38990,
+  "avisado": null
+ },
+ "falabella-141498117": {
+  "nombre": "Billetera Tarjetero Monedero Elegante De Mujer Eco Cuero",
+  "precio": 9490,
+  "avisado": null
+ },
+ "falabella-158062816": {
+  "nombre": "Billetera Chica Neptuno Rose I-D",
+  "precio": 5990,
+  "avisado": null
+ },
+ "falabella-17730443": {
+  "nombre": "Aros Mujer",
+  "precio": 9990,
+  "avisado": null
+ },
+ "falabella-157533788": {
+  "nombre": "Aros Largos Katia Dorado I-D",
+  "precio": 2990,
+  "avisado": null
+ },
+ "falabella-156309357": {
+  "nombre": "Collar Mujer Idyllia",
+  "precio": 234990,
+  "avisado": null
+ },
+ "falabella-153289892": {
+  "nombre": "Lampara colgar Gala 1l E27 natural",
+  "precio": 46990,
+  "avisado": null
+ },
+ "falabella-135580884": {
+  "nombre": "Espejo decorativo para piso 40x160 cm Plateado",
+  "precio": 83990,
+  "avisado": null
+ },
+ "falabella-157982841": {
+  "nombre": "Crema facial Deep In A Barrier 50 ml",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-160521835": {
+  "nombre": "Madagascar Centella Poremizing Fresh Serum 100 m",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-160557936": {
+  "nombre": "Kojic Acid Turmeric Vita Jelly Mist Serum- Bruma Facial 100ml",
+  "precio": 33990,
+  "avisado": null
+ },
+ "falabella-159126408": {
+  "nombre": "Suero Facial Efecto Lifting Líquido 50ml (La Prairie Skin Caviar Liquid Lift Serum)",
+  "precio": 699990,
+  "avisado": null
+ },
+ "falabella-132661298": {
+  "nombre": "Parlante inalámbrico para fiestas XV500 de la serie X",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-144811750": {
+  "nombre": "Velador 2 Niveles Con Cajones 40*30*53",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-144148547": {
+  "nombre": "Velador Alto 127x35x45cm Con Luz Enchufe Y Estante 2 Tiras",
+  "precio": 99990,
+  "avisado": null
+ },
+ "falabella-143601576": {
+  "nombre": "Pack de 2 Veladores con Cajones de Tela - Gris",
+  "precio": 45990,
+  "avisado": null
+ },
+ "falabella-126674566": {
+  "nombre": "Velador Honey Con Cajón",
+  "precio": 38790,
+  "avisado": null
+ },
+ "falabella-113213544": {
+  "nombre": "Velador 2 Cajón(es) Concept Duna 45x57x34.8 cm Wengue",
+  "precio": 79990,
+  "avisado": null
+ },
+ "falabella-117081867": {
+  "nombre": "Escritorio Esquinero L Gris 152x75x45 cm",
+  "precio": 109990,
+  "avisado": null
+ },
+ "falabella-110726472": {
+  "nombre": "Secador Cerámica Iónico SG-3035",
+  "precio": 22990,
+  "avisado": null
+ },
+ "falabella-158793704": {
+  "nombre": "Secador de pelo Supersonic R Ceramic Pink",
+  "precio": 699990,
   "avisado": null
  }
 }
