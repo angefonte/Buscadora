@@ -9871,7 +9871,7 @@
  },
  "falabella-116594647": {
   "nombre": "Chaqueta Terrain Mujer Buffalo",
-  "precio": 43590,
+  "precio": 33490,
   "avisado": null
  },
  "falabella-883842081": {
@@ -10306,7 +10306,7 @@
  },
  "falabella-152233522": {
   "nombre": "Chaqueta Bomber Acolchada Mujer Tencel",
-  "precio": 79990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-883611646": {
@@ -14161,7 +14161,7 @@
  },
  "falabella-156320810": {
   "nombre": "Zapatillas Running Mujer 520 v9 Biege/Celeste",
-  "precio": 44990,
+  "precio": 42490,
   "avisado": null
  },
  "falabella-156320639": {
@@ -19316,7 +19316,7 @@
  },
  "falabella-151291474": {
   "nombre": "Billetera Mujer Cuero PU Bloqueo RFID Doble",
-  "precio": 13990,
+  "precio": 12990,
   "avisado": null
  },
  "falabella-17614337": {
@@ -19805,7 +19805,7 @@
   "avisado": null
  },
  "falabella-157837527": {
-  "nombre": "Aros Tipo Aro de Plata 925 con Motivo Floral para Mujer",
+  "nombre": "Aros Mujer Plata 925",
   "precio": 99990,
   "avisado": null
  },
@@ -35061,7 +35061,7 @@
  },
  "falabella-148386996": {
   "nombre": "Audífonos QuietComfort Ultra Bluetooth 2ª generación",
-  "precio": 282990,
+  "precio": 289990,
   "avisado": null
  },
  "falabella-144924739": {
@@ -37187,6 +37187,541 @@
  "falabella-130570624": {
   "nombre": "Serum BioLumin-C Vitamin C Face Serum -",
   "precio": 214990,
+  "avisado": null
+ },
+ "falabella-80766027": {
+  "nombre": "Jeans Mujer 501 Crop",
+  "precio": 35990,
+  "avisado": null
+ },
+ "falabella-159454696": {
+  "nombre": "Chaqueta Bomber Mujer Negro",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-159454692": {
+  "nombre": "Chaqueta Bomber Efecto Cuero Mujer Negro",
+  "precio": 34990,
+  "avisado": null
+ },
+ "falabella-159454747": {
+  "nombre": "Chaqueta Botones Mujer Gris",
+  "precio": 34990,
+  "avisado": null
+ },
+ "falabella-159454732": {
+  "nombre": "Chaqueta Mujer Rosado",
+  "precio": 33990,
+  "avisado": null
+ },
+ "falabella-159454724": {
+  "nombre": "Chaqueta Mujer Beige",
+  "precio": 33990,
+  "avisado": null
+ },
+ "falabella-159454684": {
+  "nombre": "Blazer Cuadros Mujer Gris",
+  "precio": 28990,
+  "avisado": null
+ },
+ "falabella-159454705": {
+  "nombre": "Chaqueta Algodón Rombos Mujer Verde Militar",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-80780277": {
+  "nombre": "Chaqueta Orquidea con Lino Mujer",
+  "precio": 41990,
+  "avisado": null
+ },
+ "falabella-159454700": {
+  "nombre": "Chaqueta Algodón Rombos Mujer Café",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-159454680": {
+  "nombre": "Blazer Mujer Negro",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-159454688": {
+  "nombre": "Blazer Básico Mujer Café",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-160186256": {
+  "nombre": "Blazer Mujer Verde Oliva",
+  "precio": 40190,
+  "avisado": null
+ },
+ "falabella-17664735": {
+  "nombre": "Blazer Traje Lyocell Mujer",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-80878520": {
+  "nombre": "Blazer Tomson 100% Lino Mujer",
+  "precio": 52990,
+  "avisado": null
+ },
+ "falabella-152143068": {
+  "nombre": "Blazer Mujer",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-156911494": {
+  "nombre": "Blazer Mujer",
+  "precio": 43990,
+  "avisado": null
+ },
+ "falabella-156183269": {
+  "nombre": "Zapatilla Casual Mujer",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-146716773": {
+  "nombre": "Zapatilla Mujer Negro",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-14702276": {
+  "nombre": "Chuck Taylor Zapatilla Urbana Mujer Blanco",
+  "precio": 74990,
+  "avisado": null
+ },
+ "falabella-146716674": {
+  "nombre": "Zapatilla Para Mujer Rosa",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-126736354": {
+  "nombre": "Zapatilla Mujer Negro",
+  "precio": 33990,
+  "avisado": null
+ },
+ "falabella-126331357": {
+  "nombre": "Zapatilla Mujer Blanco",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-146716719": {
+  "nombre": "Zapatilla Mujer Negro",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-126333553": {
+  "nombre": "Zapatilla Mujer Blanco",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-132249330": {
+  "nombre": "Zapatilla De Mujer Rosa",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-147094170": {
+  "nombre": "Zapatilla Mujer Azul",
+  "precio": 22990,
+  "avisado": null
+ },
+ "falabella-147094085": {
+  "nombre": "Zapatilla Mujer Celeste",
+  "precio": 22990,
+  "avisado": null
+ },
+ "falabella-147094109": {
+  "nombre": "Zapatilla Mujer Negro",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-126834963": {
+  "nombre": "Zapatilla Mujer Blanco",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-132249121": {
+  "nombre": "Zapatilla Para Mujer Pink",
+  "precio": 20990,
+  "avisado": null
+ },
+ "falabella-132249098": {
+  "nombre": "Zapatilla Mujer Blanco",
+  "precio": 20990,
+  "avisado": null
+ },
+ "falabella-132249379": {
+  "nombre": "Zapatilla Para Mujer Rosado",
+  "precio": 18990,
+  "avisado": null
+ },
+ "falabella-132249315": {
+  "nombre": "Zapatilla Para Mujer Negro",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-113546617": {
+  "nombre": "Zapatilla Mujer Negro",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-883016777": {
+  "nombre": "Frego3 Zapatilla Urbana Mujer",
+  "precio": 15990,
+  "avisado": null
+ },
+ "falabella-80669365": {
+  "nombre": "Zapatilla Urbana Mujer Negro",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-80669380": {
+  "nombre": "Zapatilla Urbana Mujer Gris",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-883363710": {
+  "nombre": "Zapatilla Urbana Mujer Gris",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-80669346": {
+  "nombre": "Zapatilla Urbana Mujer Negro",
+  "precio": 51990,
+  "avisado": null
+ },
+ "falabella-883641675": {
+  "nombre": "Zapatilla Urbana Mujer Burdeo",
+  "precio": 9990,
+  "avisado": null
+ },
+ "falabella-80669379": {
+  "nombre": "Zapatilla Urbana Mujer Beige",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-883549821": {
+  "nombre": "Zapatilla Urbana Mujer Cuero",
+  "precio": 17990,
+  "avisado": null
+ },
+ "falabella-80669351": {
+  "nombre": "Zapatilla Urbana Mujer Blanco",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-148351739": {
+  "nombre": "Zapatilla Casual Mujer L098",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-80649049": {
+  "nombre": "Gamecourt 2 Zapatilla Tenis Mujer Blanco",
+  "precio": 41990,
+  "avisado": null
+ },
+ "falabella-160207298": {
+  "nombre": "Zapatillas Samba OG urbanas",
+  "precio": 103990,
+  "avisado": null
+ },
+ "falabella-80766796": {
+  "nombre": "F50 Hyperfast Club TF J Zapatilla Fútbol Unisex Adulto Rojo",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-80716040": {
+  "nombre": "373 Zapatilla Urbana Hombre Blanco",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-158019587": {
+  "nombre": "Hand Bag Soft Espresso Essentials",
+  "precio": 22990,
+  "avisado": null
+ },
+ "falabella-17669210": {
+  "nombre": "Cartera Mujer",
+  "precio": 34990,
+  "avisado": null
+ },
+ "falabella-155373383": {
+  "nombre": "Cartera Mujer",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-158019589": {
+  "nombre": "Hand Bag Soft Negro Essentials",
+  "precio": 22990,
+  "avisado": null
+ },
+ "falabella-17669162": {
+  "nombre": "Cartera Mujer",
+  "precio": 38990,
+  "avisado": null
+ },
+ "falabella-148618735": {
+  "nombre": "Handbag Victoria Pacific Essentials",
+  "precio": 20990,
+  "avisado": null
+ },
+ "falabella-883738396": {
+  "nombre": "Cartera Mujer",
+  "precio": 109990,
+  "avisado": null
+ },
+ "falabella-883878901": {
+  "nombre": "Cross Body Mujer",
+  "precio": 99990,
+  "avisado": null
+ },
+ "falabella-883738439": {
+  "nombre": "Cartera Mujer",
+  "precio": 125990,
+  "avisado": null
+ },
+ "falabella-155951201": {
+  "nombre": "Cartera Mujer",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-80835583": {
+  "nombre": "Cartera Melody Shoulder Bag Mujer Negro",
+  "precio": 53940,
+  "avisado": null
+ },
+ "falabella-142194435": {
+  "nombre": "Tote Victoria Nude Essentials",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-148618715": {
+  "nombre": "Tote Victoria Latte Mini Essentials",
+  "precio": 20990,
+  "avisado": null
+ },
+ "falabella-883817793": {
+  "nombre": "Cartera Tote Mujer",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-155454749": {
+  "nombre": "Cartera Bandolera Mujer Jet Set Negro",
+  "precio": 174990,
+  "avisado": null
+ },
+ "falabella-156761854": {
+  "nombre": "Bolso Mujer Lino",
+  "precio": 30990,
+  "avisado": null
+ },
+ "falabella-156761800": {
+  "nombre": "Bolso Mujer",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-151919071": {
+  "nombre": "Mochila Soho Black",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-156434658": {
+  "nombre": "Mochila Sangría Essentials",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-883864359": {
+  "nombre": "Mochila Maternal con Mudador impermeable Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-80704915": {
+  "nombre": "Mochila Mujer",
+  "precio": 96990,
+  "avisado": null
+ },
+ "falabella-126231205": {
+  "nombre": "Mochila Mujer Mini",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-80663868": {
+  "nombre": "Mochila Mujer",
+  "precio": 83940,
+  "avisado": null
+ },
+ "falabella-157298225": {
+  "nombre": "Billetera kirk pequeña rojo",
+  "precio": 13990,
+  "avisado": null
+ },
+ "falabella-130091006": {
+  "nombre": "Billetera Mujer Textil",
+  "precio": 10990,
+  "avisado": null
+ },
+ "falabella-160434172": {
+  "nombre": "Billetera Tarjetero Automático Negro Mostaza",
+  "precio": 15990,
+  "avisado": null
+ },
+ "falabella-157285246": {
+  "nombre": "Monedero rectangular calvin pequeña café oscuro",
+  "precio": 7990,
+  "avisado": null
+ },
+ "falabella-158062850": {
+  "nombre": "Billetera Chica Bogatell Brown I-D",
+  "precio": 4990,
+  "avisado": null
+ },
+ "falabella-157535972": {
+  "nombre": "Set De Aros Telma Dorado I-D",
+  "precio": 2990,
+  "avisado": null
+ },
+ "falabella-158728458": {
+  "nombre": "Aros Mujer Flor Dorado",
+  "precio": 20990,
+  "avisado": null
+ },
+ "falabella-136603016": {
+  "nombre": "Aros Plata Flores Mujer",
+  "precio": 28900,
+  "avisado": null
+ },
+ "falabella-110720169": {
+  "nombre": "Aros Bebé Corazón Circón Enchapado Oro 18K",
+  "precio": 16065,
+  "avisado": null
+ },
+ "falabella-158728385": {
+  "nombre": "Collar Mujer Sol Rojo",
+  "precio": 22990,
+  "avisado": null
+ },
+ "falabella-155256809": {
+  "nombre": "Collar Mujer Plata",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-151626304": {
+  "nombre": "Lámpara de Mesa Led Flor",
+  "precio": 13990,
+  "avisado": null
+ },
+ "falabella-143989110": {
+  "nombre": "Espejo decorativo para piso 40x160 cm Dorado",
+  "precio": 83990,
+  "avisado": null
+ },
+ "falabella-146735939": {
+  "nombre": "Base De Maquillaje Hidratante",
+  "precio": 98990,
+  "avisado": null
+ },
+ "falabella-146736031": {
+  "nombre": "Base De Maquillaje Hidratante",
+  "precio": 98990,
+  "avisado": null
+ },
+ "falabella-146735977": {
+  "nombre": "Base De Maquillaje Hidratante",
+  "precio": 98990,
+  "avisado": null
+ },
+ "falabella-80542590": {
+  "nombre": "Bálsamo Labial Almost Lipstick Nude Honey",
+  "precio": 18890,
+  "avisado": null
+ },
+ "falabella-50384485": {
+  "nombre": "Labial Matte The Slim 2024 Barra Color Vibrante",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-80081361": {
+  "nombre": "Sérum de Ojos Antiedad Healthy Renew 15ml",
+  "precio": 24390,
+  "avisado": null
+ },
+ "falabella-151081698": {
+  "nombre": "Audífonos inalámbricos LinkBuds Clip Negro",
+  "precio": 139990,
+  "avisado": null
+ },
+ "falabella-152376035": {
+  "nombre": "Redmi Buds 8 Pro Audífonos Bluetooth In-Ear Inalámbricos Cancelación Active de Ruido Azul",
+  "precio": 66990,
+  "avisado": null
+ },
+ "falabella-80704484": {
+  "nombre": "Audífonos TWS ANC P41i Negro",
+  "precio": 49990,
+  "avisado": null
+ },
+ "falabella-80832719": {
+  "nombre": "Audífonos Galaxy Buds 4 Pro White",
+  "precio": 179990,
+  "avisado": null
+ },
+ "falabella-146665156": {
+  "nombre": "Audifonos Tune 110 Negro",
+  "precio": 8990,
+  "avisado": null
+ },
+ "falabella-142401200": {
+  "nombre": "Buds 6 play Tws Audifonos y Toumi Fit 2-B Reloj inteligente y Estuche",
+  "precio": 28990,
+  "avisado": null
+ },
+ "falabella-80704489": {
+  "nombre": "Audífonos Open-Ear AeroClip",
+  "precio": 89990,
+  "avisado": null
+ },
+ "falabella-153190405": {
+  "nombre": "Galaxy Buds3 FE Negro",
+  "precio": 99990,
+  "avisado": null
+ },
+ "falabella-17425762": {
+  "nombre": "Audífonos Inalámbricos Ultra Open Earbuds",
+  "precio": 269990,
+  "avisado": null
+ },
+ "falabella-80864540": {
+  "nombre": "Parlante ULT Tower Max",
+  "precio": 999990,
+  "avisado": null
+ },
+ "falabella-152718549": {
+  "nombre": "Velador Blanco con 2 Cajones y Repisa Abierta, Mesita de Noche Moderna para Dormitorio 40x36x49cm",
+  "precio": 53990,
+  "avisado": null
+ },
+ "falabella-145607751": {
+  "nombre": "Escritorio Oficina Con Organizador Solido 120x60x103cm",
+  "precio": 84990,
+  "avisado": null
+ },
+ "falabella-144069588": {
+  "nombre": "Escritorio Pata Metal Oficina Cajon 140x50x74cm",
+  "precio": 94990,
+  "avisado": null
+ },
+ "falabella-156588608": {
+  "nombre": "Escritorio gamer UTESPELARE, laminado efecto fresno/gris, 160x80 cm",
+  "precio": 109990,
+  "avisado": null
+ },
+ "falabella-110062249": {
+  "nombre": "Escritorio 2 cajones blanco 76x121x43 cm",
+  "precio": 54990,
+  "avisado": null
+ },
+ "falabella-112824801": {
+  "nombre": "Escritorio New 100x50x80 cm blanco olmo alpino",
+  "precio": 49990,
   "avisado": null
  }
 }
