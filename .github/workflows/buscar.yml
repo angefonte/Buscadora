@@ -19,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        tienda: [falabella, paris, ripley]
+        tienda: [falabella, mercadolibre]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
