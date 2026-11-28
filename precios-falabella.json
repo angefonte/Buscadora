@@ -2266,7 +2266,7 @@
  },
  "falabella-16996583": {
   "nombre": "Audífonos EarPods Conector Tipo C",
-  "precio": 20990,
+  "precio": 19990,
   "avisado": null
  },
  "falabella-prod109198355": {
@@ -2331,7 +2331,7 @@
  },
  "falabella-5341682": {
   "nombre": "Audífonos EarPods Conector Lightning",
-  "precio": 20990,
+  "precio": 19990,
   "avisado": null
  },
  "falabella-17456835": {
@@ -2406,7 +2406,7 @@
  },
  "falabella-145648707": {
   "nombre": "Audifonos Bluetooth Wave Buds 2",
-  "precio": 24990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-prod132080896": {
@@ -9986,7 +9986,7 @@
  },
  "falabella-17766411": {
   "nombre": "Chaqueta Oversize 100% Cuero Cuello Chimenea Mujer",
-  "precio": 244990,
+  "precio": 169990,
   "avisado": null
  },
  "falabella-17702538": {
@@ -10111,7 +10111,7 @@
  },
  "falabella-117098738": {
   "nombre": "Chaqueta Reversible Mujer Buffalo",
-  "precio": 47490,
+  "precio": 61490,
   "avisado": null
  },
  "falabella-80778997": {
@@ -11506,7 +11506,7 @@
  },
  "falabella-156348280": {
   "nombre": "Zapatilla Mujer Amp Canvas Blanco",
-  "precio": 63990,
+  "precio": 47990,
   "avisado": null
  },
  "falabella-13794752": {
@@ -13106,7 +13106,7 @@
  },
  "falabella-160103857": {
   "nombre": "Zapatillas Ultraboost Light de running",
-  "precio": 103990,
+  "precio": 117990,
   "avisado": null
  },
  "falabella-159596815": {
@@ -13146,7 +13146,7 @@
  },
  "falabella-159697041": {
   "nombre": "Zapatillas NMD V3 Cosmic Runner urbanas",
-  "precio": 103990,
+  "precio": 117990,
   "avisado": null
  },
  "falabella-160198104": {
@@ -22186,7 +22186,7 @@
  },
  "falabella-142375067": {
   "nombre": "Lámpara de pared moderna 25cm Luz cálida",
-  "precio": 32990,
+  "precio": 31990,
   "avisado": null
  },
  "falabella-142374957": {
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara De Pestañas Hidratante",
+  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
   "precio": 13591,
   "avisado": null
  },
@@ -38747,6 +38747,66 @@
  "falabella-158793704": {
   "nombre": "Secador de pelo Supersonic R Ceramic Pink",
   "precio": 699990,
+  "avisado": null
+ },
+ "falabella-141330189": {
+  "nombre": "Zapatilla Urbanas Hombre Palla Ace Negro",
+  "precio": 74990,
+  "avisado": null
+ },
+ "falabella-140387896": {
+  "nombre": "Zapatillas Gazelle Mujer",
+  "precio": 99990,
+  "avisado": null
+ },
+ "falabella-156521388": {
+  "nombre": "Mochila mujer tostado pequeña",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-157328002": {
+  "nombre": "Aros Mujer Dextera",
+  "precio": 109990,
+  "avisado": null
+ },
+ "falabella-80682513": {
+  "nombre": "Labial Líquido Powder Kiss Lip & Cheek Mousse Devoted To Chili  5 ml",
+  "precio": 22390,
+  "avisado": null
+ },
+ "falabella-80682537": {
+  "nombre": "Labial Líquido Powder Kiss Lip & Cheek Mousse Mull It Over 5 ml",
+  "precio": 22390,
+  "avisado": null
+ },
+ "falabella-80503548": {
+  "nombre": "Mela B3 Gel Limpiador Anti-Manchas 200Ml",
+  "precio": 16190,
+  "avisado": null
+ },
+ "falabella-14771434": {
+  "nombre": "Crema Corporal Rápida Absorción Ureadin Lotion 10 1000 Ml",
+  "precio": 19190,
+  "avisado": null
+ },
+ "falabella-80113031": {
+  "nombre": "Sérum Facial Antiedad Age Absolu B 30 Ml",
+  "precio": 30590,
+  "avisado": null
+ },
+ "falabella-80113022": {
+  "nombre": "Hyseac Sérum F 30Ml",
+  "precio": 20990,
+  "avisado": null
+ },
+ "falabella-150662958": {
+  "nombre": "Sérum antiimperfecciones -",
+  "precio": 46990,
+  "avisado": null
+ },
+ "falabella-157819319": {
+  "nombre": "Ventilador Box 12 Kf-12b3",
+  "precio": 44990,
   "avisado": null
  }
 }
