@@ -9731,7 +9731,7 @@
  },
  "falabella-119652008": {
   "nombre": "Chaqueta Foresta Mujer Buffalo",
-  "precio": 56590,
+  "precio": 34790,
   "avisado": null
  },
  "falabella-17707846": {
@@ -10306,7 +10306,7 @@
  },
  "falabella-152233522": {
   "nombre": "Chaqueta Bomber Acolchada Mujer Tencel",
-  "precio": 64990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-883611646": {
@@ -13106,12 +13106,12 @@
  },
  "falabella-160103857": {
   "nombre": "Zapatillas Ultraboost Light de running",
-  "precio": 117990,
+  "precio": 103990,
   "avisado": null
  },
  "falabella-159596815": {
   "nombre": "Zapatillas Predator Edge.1 de fútbol para pasto natural",
-  "precio": 180990,
+  "precio": 194990,
   "avisado": null
  },
  "falabella-160180407": {
@@ -13146,12 +13146,12 @@
  },
  "falabella-159697041": {
   "nombre": "Zapatillas NMD V3 Cosmic Runner urbanas",
-  "precio": 103990,
+  "precio": 117990,
   "avisado": null
  },
  "falabella-160198104": {
   "nombre": "Zapatillas Copa Pure Injection.1",
-  "precio": 180990,
+  "precio": 194990,
   "avisado": null
  },
  "falabella-154826961": {
@@ -24582,7 +24582,7 @@
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
   "precio": 17990,
-  "avisado": 17990
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -37077,6 +37077,116 @@
  "falabella-80506046": {
   "nombre": "Pack Plancha Alisadora y Secador de Pelo Style Essentials",
   "precio": 19990,
+  "avisado": null
+ },
+ "falabella-80766467": {
+  "nombre": "Jeans Mujer Cinch Baggy",
+  "precio": 38990,
+  "avisado": null
+ },
+ "falabella-146729123": {
+  "nombre": "Zapatilla Mujer Blanco",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-146718577": {
+  "nombre": "Zapatilla Mujer Beige",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-146716746": {
+  "nombre": "Zapatilla Mujer Negro",
+  "precio": 18990,
+  "avisado": null
+ },
+ "falabella-146716780": {
+  "nombre": "Zapatilla Mujer Blanco",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-156518585": {
+  "nombre": "Zapatillas Running Mujer 680 v9 Negras/Blanco",
+  "precio": 69990,
+  "avisado": null
+ },
+ "falabella-154468510": {
+  "nombre": "Zapatillas Running Mujer 680 v9 Blancas",
+  "precio": 69990,
+  "avisado": null
+ },
+ "falabella-160191485": {
+  "nombre": "Zapatillas 2002 de running",
+  "precio": 90990,
+  "avisado": null
+ },
+ "falabella-159853809": {
+  "nombre": "Billetera Compacta Azul Marino con Tarjetero Automático",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-154711619": {
+  "nombre": "Aros De Perla Mallorca, 12 X 14mm Baño De Oro 18 Kl",
+  "precio": 74990,
+  "avisado": null
+ },
+ "falabella-151676427": {
+  "nombre": "Espejo decorativo cuadrado para colgar 40x40 cm Dorado",
+  "precio": 17990,
+  "avisado": null
+ },
+ "falabella-145600812": {
+  "nombre": "Set De 6 Espejos Decorativos Acrilicos Adhesivo Hexagonal.",
+  "precio": 10990,
+  "avisado": null
+ },
+ "falabella-143070440": {
+  "nombre": "Set Espejos Decorativos Vinilo-Acrílico Adhesivos Hexagonales",
+  "precio": 28990,
+  "avisado": null
+ },
+ "falabella-155456644": {
+  "nombre": "Base De Maquillaje Futurist Hydra Rescue Hidratante",
+  "precio": 54990,
+  "avisado": null
+ },
+ "falabella-154498722": {
+  "nombre": "Base Maquillaje Illusion Hidratante",
+  "precio": 100990,
+  "avisado": null
+ },
+ "falabella-150848766": {
+  "nombre": "Base De Maquillaje Hidratante",
+  "precio": 42990,
+  "avisado": null
+ },
+ "falabella-80682539": {
+  "nombre": "Labial Líquido Powder Kiss Lip & Cheek Mousse Warm Hug 5 ml",
+  "precio": 22390,
+  "avisado": null
+ },
+ "falabella-80682463": {
+  "nombre": "Labial Líquido Powder Kiss Lip & Cheek Mousse Velvet Teddy  5 ml",
+  "precio": 22390,
+  "avisado": null
+ },
+ "falabella-80125160": {
+  "nombre": "Famous Mascara Deep Black Máscara De Pestañas",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-126660806": {
+  "nombre": "Máscara de Pestañas Efecto Largo Negro Romand",
+  "precio": 12984,
+  "avisado": null
+ },
+ "falabella-80602523": {
+  "nombre": "Set Rutina Antiedad Génifique Ultimate Serum 50ml Edición Limitada",
+  "precio": 136990,
+  "avisado": null
+ },
+ "falabella-130570624": {
+  "nombre": "Serum BioLumin-C Vitamin C Face Serum -",
+  "precio": 214990,
   "avisado": null
  }
 }
