@@ -9686,7 +9686,7 @@
  },
  "falabella-153164970": {
   "nombre": "Chaqueta Clásica Canvas Solid Mujer",
-  "precio": 79990,
+  "precio": 58990,
   "avisado": null
  },
  "falabella-883686258": {
@@ -9731,7 +9731,7 @@
  },
  "falabella-119652008": {
   "nombre": "Chaqueta Foresta Mujer Buffalo",
-  "precio": 34790,
+  "precio": 56590,
   "avisado": null
  },
  "falabella-17707846": {
@@ -13106,12 +13106,12 @@
  },
  "falabella-160103857": {
   "nombre": "Zapatillas Ultraboost Light de running",
-  "precio": 131990,
+  "precio": 117990,
   "avisado": null
  },
  "falabella-159596815": {
   "nombre": "Zapatillas Predator Edge.1 de fútbol para pasto natural",
-  "precio": 138990,
+  "precio": 180990,
   "avisado": null
  },
  "falabella-160180407": {
@@ -19316,7 +19316,7 @@
  },
  "falabella-151291474": {
   "nombre": "Billetera Mujer Cuero PU Bloqueo RFID Doble",
-  "precio": 12990,
+  "precio": 13990,
   "avisado": null
  },
  "falabella-17614337": {
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -36812,6 +36812,271 @@
  "falabella-111286324": {
   "nombre": "Secador Forever Wild SG-3140",
   "precio": 44990,
+  "avisado": null
+ },
+ "falabella-117098753": {
+  "nombre": "Chaqueta Mujer Buffalo",
+  "precio": 57490,
+  "avisado": null
+ },
+ "falabella-17650035": {
+  "nombre": "Vest Traje Botones Mujer",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-141924876": {
+  "nombre": "Chaqueta Mujer Gabardina Polar",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-143837148": {
+  "nombre": "Blazer Mujer",
+  "precio": 44990,
+  "avisado": null
+ },
+ "falabella-80127574": {
+  "nombre": "Zapatilla Urbana Mujer 16Hrs",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-156182748": {
+  "nombre": "Zapatilla Casual Mujer",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-146716657": {
+  "nombre": "Zapatilla Para Mujer Negro",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-132249489": {
+  "nombre": "Zapatilla Mujer Rosa",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-147095307": {
+  "nombre": "Zapatilla Mujer Café",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-147095574": {
+  "nombre": "Zapatilla Mujer Negro",
+  "precio": 25990,
+  "avisado": null
+ },
+ "falabella-146716712": {
+  "nombre": "Zapatilla Mujer Azul",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-147095656": {
+  "nombre": "Zapatilla Mujer Gris",
+  "precio": 25990,
+  "avisado": null
+ },
+ "falabella-157073993": {
+  "nombre": "Zapatillas Revolution 8 Gris Unisex adulto",
+  "precio": 62990,
+  "avisado": null
+ },
+ "falabella-159651353": {
+  "nombre": "Zapatillas Vulcraid3r de skate",
+  "precio": 66990,
+  "avisado": null
+ },
+ "falabella-160200988": {
+  "nombre": "Zapatillas Grand Court 2.0 urbanas",
+  "precio": 76990,
+  "avisado": null
+ },
+ "falabella-80649059": {
+  "nombre": "BreakStart Bold Zapatilla Basketball Mujer Blanco",
+  "precio": 54990,
+  "avisado": null
+ },
+ "falabella-152174997": {
+  "nombre": "Zapatillas Urbanas Unisex 408 Verdes",
+  "precio": 44990,
+  "avisado": null
+ },
+ "falabella-158457365": {
+  "nombre": "Zapatillas Running Mujer Flyer Lite Negras",
+  "precio": 33990,
+  "avisado": null
+ },
+ "falabella-80076446": {
+  "nombre": "Carina 3.0 Zapatilla Urbana Mujer Negro",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-80537313": {
+  "nombre": "Palermo Zapatilla Urbana Mujer Rosado",
+  "precio": 84990,
+  "avisado": null
+ },
+ "falabella-80010650": {
+  "nombre": "Suede Xl Zapatilla Urbana Mujer Verde",
+  "precio": 44990,
+  "avisado": null
+ },
+ "falabella-80010657": {
+  "nombre": "Ca Pro Classic Zapatilla Urbana Mujer Blanco",
+  "precio": 41990,
+  "avisado": null
+ },
+ "falabella-80075801": {
+  "nombre": "Palermo Moda Lthr Wns Zapatilla Urbana Mujer Blanco",
+  "precio": 44990,
+  "avisado": null
+ },
+ "falabella-80537343": {
+  "nombre": "Palermo Moda Wild Wns Zapatilla Urbana Mujer Multicolor",
+  "precio": 89990,
+  "avisado": null
+ },
+ "falabella-156818474": {
+  "nombre": "Cartera Bandolera Liviana",
+  "precio": 29490,
+  "avisado": null
+ },
+ "falabella-152388343": {
+  "nombre": "Cartera Bandolera Casual",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-156958501": {
+  "nombre": "Cartera Mujer Fiesta",
+  "precio": 18990,
+  "avisado": null
+ },
+ "falabella-159202818": {
+  "nombre": "Bolso de Viaje Mujer Alicia Negro",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-157399639": {
+  "nombre": "Mochila Mujer Mediana",
+  "precio": 18990,
+  "avisado": null
+ },
+ "falabella-150808800": {
+  "nombre": "Mochila Mujer",
+  "precio": 19970,
+  "avisado": null
+ },
+ "falabella-154711617": {
+  "nombre": "Aros De Perla 12mm Baño De Oro 18 Kl Y Circon",
+  "precio": 54990,
+  "avisado": null
+ },
+ "falabella-110719688": {
+  "nombre": "Aros Plata Esfera 12mm",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-143426909": {
+  "nombre": "Aros Mujer",
+  "precio": 35691,
+  "avisado": null
+ },
+ "falabella-154772380": {
+  "nombre": "Collar Mujer",
+  "precio": 71990,
+  "avisado": null
+ },
+ "falabella-130087600": {
+  "nombre": "Lámpara Mesa Ostiense 1L E27 Cobr",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-143879027": {
+  "nombre": "Base De Maquillaje Hidratante",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-154498734": {
+  "nombre": "Base Maquillaje Antiedad Hidratante",
+  "precio": 100990,
+  "avisado": null
+ },
+ "falabella-146736101": {
+  "nombre": "Base De Maquillaje Ligera Hidratante",
+  "precio": 60990,
+  "avisado": null
+ },
+ "falabella-146735989": {
+  "nombre": "Base De Maquillaje Hidratante",
+  "precio": 98990,
+  "avisado": null
+ },
+ "falabella-80682538": {
+  "nombre": "Labial Líquido Powder Kiss Lip & Cheek Mousse Something Borrowed 5 ml",
+  "precio": 22390,
+  "avisado": null
+ },
+ "falabella-80682526": {
+  "nombre": "Labial Líquido Powder Kiss Lip & Cheek Mousse Ruby Boo 5 ml",
+  "precio": 22390,
+  "avisado": null
+ },
+ "falabella-80682477": {
+  "nombre": "Labial Líquido Powder Kiss Lip & Cheek Mousse Pretty Pleats! 5 ml",
+  "precio": 22390,
+  "avisado": null
+ },
+ "falabella-80682487": {
+  "nombre": "Labial Líquido Powder Kiss Lip & Cheek Mousse A Little Tamed 5 ml",
+  "precio": 22390,
+  "avisado": null
+ },
+ "falabella-80682524": {
+  "nombre": "Labial Líquido Powder Kiss Lip & Cheek Mousse Date Night  5 ml",
+  "precio": 22390,
+  "avisado": null
+ },
+ "falabella-80682461": {
+  "nombre": "Labial Líquido Powder Kiss Lip & Cheek Mousse Resort Season 5 ml",
+  "precio": 22390,
+  "avisado": null
+ },
+ "falabella-80125171": {
+  "nombre": "Rockstar Mascara Travel Size Máscara De Pestañas",
+  "precio": 22990,
+  "avisado": null
+ },
+ "falabella-50045702": {
+  "nombre": "Crema Hidratante Light Reflecting",
+  "precio": 48990,
+  "avisado": null
+ },
+ "falabella-156842545": {
+  "nombre": "AUDIFONOS BUDS 8 LITE BLACK",
+  "precio": 22990,
+  "avisado": null
+ },
+ "falabella-150855438": {
+  "nombre": "Parlante Bluetooth Acton III Café",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-149456189": {
+  "nombre": "Ventilador ECO y silencioso 16 pulg. 3 en 1",
+  "precio": 69990,
+  "avisado": null
+ },
+ "falabella-157535662": {
+  "nombre": "Dispensador de Agua Sobremesa Ventilador negro",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-16595486": {
+  "nombre": "Cepillo Secador Eléctrico 3 en 1 SG-2803C03",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-80506046": {
+  "nombre": "Pack Plancha Alisadora y Secador de Pelo Style Essentials",
+  "precio": 19990,
   "avisado": null
  }
 }
