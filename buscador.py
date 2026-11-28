@@ -33,11 +33,13 @@ CATEGORIAS = {
     "Otros": {"descuento": 60, "palabras": [
         "secador"]},
 }
+PRECIO_MAXIMO = 25000  # solo te avisa de productos que cuesten esto o menos
+PRECIO_MINIMO = 0      # súbelo (ej. 5000) si te llegan cosas muy baratas
 PAGINAS = 4          # páginas revisadas por cada palabra
 CAIDA_MINIMA = 40    # % de baja vs la revisión anterior (señal fuerte)
 MAX_ALERTAS = 20     # máximo de alertas por tienda en cada revisión
 
-EMOJI = {"falabella": "🟢", "paris": "🔵", "ripley": "🟣"}
+EMOJI = {"falabella": "🟢", "mercadolibre": "🟡"}
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -103,7 +105,7 @@ def falabella(termino, pagina):
     return productos
 
 
-# ------------- Lector genérico (Paris, Ripley y futuras) -------------
+# ------------- Lector genérico (para tiendas futuras) -------------
 
 CLAVES_NOMBRE = ("name", "displayName", "productName", "title", "nombre")
 CLAVES_URL = ("url", "link", "href", "productUrl", "pdpUrl", "slug")
@@ -192,20 +194,37 @@ def lector_generico(tienda, url, params, base):
     return productos
 
 
-def paris(termino, pagina):
+def mercadolibre(termino, pagina):
+    limite = 50
+    r = requests.get("https://api.mercadolibre.com/sites/MLC/search",
+                     params={"q": termino, "offset": (pagina - 1) * limite,
+                             "limit": limite},
+                     headers={"User-Agent": HEADERS["User-Agent"]}, timeout=30)
+    if r.status_code == 200:
+        productos = []
+        for p in r.json().get("results", []):
+            precio = a_numero(p.get("price"))
+            if not precio:
+                continue
+            productos.append({
+                "id": f"mercadolibre-{p.get('id')}",
+                "nombre": p.get("title", "Producto"),
+                "precio": precio,
+                "normal": a_numero(p.get("original_price")) or precio,
+                "url": p.get("permalink", ""),
+            })
+        return productos
+    print(f"Mercado Libre API respondió código {r.status_code}, "
+          f"pruebo con la página web")
+    desde = f"_Desde_{(pagina - 1) * 48 + 1}" if pagina > 1 else ""
     return lector_generico(
-        "paris", "https://www.paris.cl/search",
-        {"q": termino, "start": (pagina - 1) * 24, "sz": 24, "page": pagina},
-        "https://www.paris.cl")
+        "mercadolibre",
+        f"https://listado.mercadolibre.cl/{quote(termino.replace(' ', '-'))}{desde}",
+        None, "https://www.mercadolibre.cl")
 
 
-def ripley(termino, pagina):
-    return lector_generico(
-        "ripley", f"https://simple.ripley.cl/search/{quote(termino)}",
-        {"page": pagina}, "https://simple.ripley.cl")
-
-
-TIENDAS = {"falabella": falabella, "paris": paris, "ripley": ripley}
+TIENDAS = {"falabella": falabella, "mercadolibre": mercadolibre}
+NOMBRES = {"falabella": "Falabella", "mercadolibre": "Mercado Libre"}
 
 
 # ------------------------------ Lógica ------------------------------
@@ -216,7 +235,7 @@ def pesos(n):
 
 def revisar(tienda):
     lector = TIENDAS[tienda]
-    nombre_tienda = tienda.capitalize()
+    nombre_tienda = NOMBRES.get(tienda, tienda.capitalize())
     emoji = EMOJI.get(tienda, "🛍️")
     archivo = f"precios-{tienda}.json"
 
@@ -252,8 +271,9 @@ def revisar(tienda):
                     caida = 0
                     if previo.get("precio"):
                         caida = round(100 * (1 - p["precio"] / previo["precio"]))
-                    oferta = (descuento >= conf["descuento"]
-                              or caida >= CAIDA_MINIMA)
+                    en_rango = PRECIO_MINIMO <= p["precio"] <= PRECIO_MAXIMO
+                    oferta = en_rango and (descuento >= conf["descuento"]
+                                           or caida >= CAIDA_MINIMA)
                     avisado = previo.get("avisado")
                     if oferta and (not avisado or p["precio"] < avisado):
                         texto = (f"{emoji} {nombre_tienda} · {categoria}\n"
@@ -304,5 +324,5 @@ if __name__ == "__main__":
         except Exception:
             error = traceback.format_exc()
             print(error)
-            telegram(f"❌ {t.capitalize()} falló:\n" + error[-3000:])
+            telegram(f"❌ {NOMBRES.get(t, t)} falló:\n" + error[-3000:])
             raise
