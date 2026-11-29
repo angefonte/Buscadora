@@ -10111,7 +10111,7 @@
  },
  "falabella-117098738": {
   "nombre": "Chaqueta Reversible Mujer Buffalo",
-  "precio": 47490,
+  "precio": 61490,
   "avisado": null
  },
  "falabella-80778997": {
@@ -19805,7 +19805,7 @@
   "avisado": null
  },
  "falabella-157837527": {
-  "nombre": "Aros Tipo Aro de Plata 925 con Motivo Floral para Mujer",
+  "nombre": "Aros Mujer Plata 925",
   "precio": 99990,
   "avisado": null
  },
@@ -24321,7 +24321,7 @@
  },
  "falabella-80626836": {
   "nombre": "Gloss Bomb Stix High-Shine Gloss Stick (Labial En Barra) 3,6 gr",
-  "precio": 32900,
+  "precio": 22990,
   "avisado": null
  },
  "falabella-80671670": {
@@ -24582,7 +24582,7 @@
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
   "precio": 17990,
-  "avisado": 17990
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
+  "nombre": "Mascara De Pestañas Hidratante",
   "precio": 13591,
   "avisado": null
  },
@@ -27136,7 +27136,7 @@
  },
  "falabella-160467480": {
   "nombre": "Paleta de sombras de ojos Pillow Talk",
-  "precio": 141990,
+  "precio": 142104,
   "avisado": null
  },
  "falabella-7465096": {
@@ -34075,7 +34075,7 @@
   "avisado": null
  },
  "falabella-144024816": {
-  "nombre": "Secador De Pelo Sg-3049c02 Azul 2000w 2 Velocidades",
+  "nombre": "Secador 1 Unidad SG-309C02",
   "precio": 42990,
   "avisado": null
  },
@@ -36731,7 +36731,7 @@
  },
  "falabella-160695672": {
   "nombre": "Paleta de Sombras de Ojos FARMASi Oasis Rose Dune Sands",
-  "precio": 57990,
+  "precio": 58280,
   "avisado": null
  },
  "falabella-80542735": {
@@ -40158,5 +40158,140 @@
   "nombre": "Secador De Pelo Profesional Infrarrojo Uv",
   "precio": 19990,
   "avisado": 19990
+ },
+ "falabella-80765627": {
+  "nombre": "Jeans Mujer 315 Shaping Boot",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-154823757": {
+  "nombre": "Chaqueta Casual Mujer Gamuza Abrigada Talla Standard",
+  "precio": 22493,
+  "avisado": null
+ },
+ "falabella-150061720": {
+  "nombre": "Zapatillas Running Revolution 8 Mujer Negro",
+  "precio": 62990,
+  "avisado": null
+ },
+ "falabella-80860195": {
+  "nombre": "Reax 8 Zapatilla Urbana Mujer Negro",
+  "precio": 99990,
+  "avisado": null
+ },
+ "falabella-80861347": {
+  "nombre": "Air Winflo 12 Zapatilla Running Mujer Blanco",
+  "precio": 112990,
+  "avisado": null
+ },
+ "falabella-160580707": {
+  "nombre": "Zapatillas Air Max 720 Bubble Pack Unisex Blancas CT5229100",
+  "precio": 153990,
+  "avisado": null
+ },
+ "falabella-156479181": {
+  "nombre": "Zapatillas Urbanas Mujer Suede Xl Fat Laces Rosado",
+  "precio": 75590,
+  "avisado": null
+ },
+ "falabella-158330890": {
+  "nombre": "Cartera tote tessa grande negro",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-156958617": {
+  "nombre": "Cartera Bandolera",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-159202874": {
+  "nombre": "Bolso Deportivo Mujer Roberta Porta Mat Negro",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-150144164": {
+  "nombre": "Bolso Mujer",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-156538342": {
+  "nombre": "Mochila Mujer Ecocuero",
+  "precio": 18490,
+  "avisado": null
+ },
+ "falabella-80841463": {
+  "nombre": "Mochila De Mujer Mantua Sc7 Mediana Rosada Mujer",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-152896483": {
+  "nombre": "Mochila Universitario Koji Porta Pc 15.4 Negro Unisex",
+  "precio": 12590,
+  "avisado": null
+ },
+ "falabella-157434337": {
+  "nombre": "Billetera armenia mediana negro",
+  "precio": 17990,
+  "avisado": null
+ },
+ "falabella-112903292": {
+  "nombre": "Billetera barcelona",
+  "precio": 69900,
+  "avisado": null
+ },
+ "falabella-157434617": {
+  "nombre": "Billetera alina mediana negro",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-157499301": {
+  "nombre": "Billetera acordeon spencer mediana negro",
+  "precio": 17990,
+  "avisado": null
+ },
+ "falabella-14530500": {
+  "nombre": "Charm Sol, Estrellas Y Luna En Filigrana Mujer",
+  "precio": 23800,
+  "avisado": null
+ },
+ "falabella-148387090": {
+  "nombre": "Rimel Mascara de Pestañas Clásica Negro 14gr Prosa",
+  "precio": 11891,
+  "avisado": null
+ },
+ "falabella-8261716": {
+  "nombre": "Máscara De Pestañas Sumptuous Rebel Estée Lauder",
+  "precio": 46990,
+  "avisado": null
+ },
+ "falabella-80589066": {
+  "nombre": "Audifonos Wave Beam 2",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-146665733": {
+  "nombre": "Audifonos Tune 110 Blanco",
+  "precio": 8990,
+  "avisado": null
+ },
+ "falabella-80505706": {
+  "nombre": "Parlante Bluetooth Stage301 Achllb",
+  "precio": 189990,
+  "avisado": null
+ },
+ "falabella-160159793": {
+  "nombre": "Escritorio para Computadora 120×60×75CM negro Escritorio De Oficina",
+  "precio": 60990,
+  "avisado": null
+ },
+ "falabella-146137252": {
+  "nombre": "Ventilador portátil HX67 alta velocidad 80000RPM con linterna LED",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-110718982": {
+  "nombre": "Secador Powered Air SG-3047",
+  "precio": 27990,
+  "avisado": null
  }
 }
