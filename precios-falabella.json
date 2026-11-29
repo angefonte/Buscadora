@@ -9731,7 +9731,7 @@
  },
  "falabella-119652008": {
   "nombre": "Chaqueta Foresta Mujer Buffalo",
-  "precio": 56590,
+  "precio": 34790,
   "avisado": null
  },
  "falabella-17707846": {
@@ -15946,7 +15946,7 @@
  },
  "falabella-883865138": {
   "nombre": "Cartera Tote Mujer",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-883921127": {
@@ -16001,7 +16001,7 @@
  },
  "falabella-883809021": {
   "nombre": "Cartera De Hombro Tote",
-  "precio": 14990,
+  "precio": 11990,
   "avisado": null
  },
  "falabella-883844468": {
@@ -16291,7 +16291,7 @@
  },
  "falabella-883865198": {
   "nombre": "Bolso Mujer",
-  "precio": 14990,
+  "precio": 11990,
   "avisado": null
  },
  "falabella-141500380": {
@@ -16596,7 +16596,7 @@
  },
  "falabella-883864901": {
   "nombre": "Bolso Mujer",
-  "precio": 14990,
+  "precio": 11990,
   "avisado": null
  },
  "falabella-126247689": {
@@ -16701,7 +16701,7 @@
  },
  "falabella-883864904": {
   "nombre": "Bolso Mujer",
-  "precio": 17990,
+  "precio": 14990,
   "avisado": null
  },
  "falabella-17681136": {
@@ -16781,7 +16781,7 @@
  },
  "falabella-883864940": {
   "nombre": "Bolso + Estuche Mujer",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-148469027": {
@@ -16841,7 +16841,7 @@
  },
  "falabella-883809124": {
   "nombre": "Bolso Mujer",
-  "precio": 17990,
+  "precio": 14990,
   "avisado": null
  },
  "falabella-147961453": {
@@ -19805,7 +19805,7 @@
   "avisado": null
  },
  "falabella-157837527": {
-  "nombre": "Aros Tipo Aro de Plata 925 con Motivo Floral para Mujer",
+  "nombre": "Aros Mujer Plata 925",
   "precio": 99990,
   "avisado": null
  },
@@ -24321,7 +24321,7 @@
  },
  "falabella-80626836": {
   "nombre": "Gloss Bomb Stix High-Shine Gloss Stick (Labial En Barra) 3,6 gr",
-  "precio": 22990,
+  "precio": 32900,
   "avisado": null
  },
  "falabella-80671670": {
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -27311,7 +27311,7 @@
  },
  "falabella-150423801": {
   "nombre": "Crema Facial Coreana Hidratante Reafirmante 110ml",
-  "precio": 35990,
+  "precio": 27690,
   "avisado": null
  },
  "falabella-6316161": {
@@ -29341,7 +29341,7 @@
  },
  "falabella-80526941": {
   "nombre": "Parlante Bluetooth Onyx 9 Gris",
-  "precio": 299990,
+  "precio": 159990,
   "avisado": null
  },
  "falabella-144410199": {
@@ -29541,7 +29541,7 @@
  },
  "falabella-80725380": {
   "nombre": "Parlante Era 100 SL",
-  "precio": 149990,
+  "precio": 174990,
   "avisado": null
  },
  "falabella-153717053": {
@@ -33526,7 +33526,7 @@
  },
  "falabella-4246708": {
   "nombre": "Secador De Pelo SG-3049 1800 W",
-  "precio": 29990,
+  "precio": 25990,
   "avisado": null
  },
  "falabella-17102602": {
@@ -33936,7 +33936,7 @@
  },
  "falabella-5799709": {
   "nombre": "Secador Diamond Ceramic",
-  "precio": 17990,
+  "precio": 18990,
   "avisado": null
  },
  "falabella-144021660": {
@@ -40577,6 +40577,176 @@
  "falabella-138819728": {
   "nombre": "Audífonos Bluetooth ANC IPX5 60h Carga Rápida by Anker P40i",
   "precio": 35990,
+  "avisado": null
+ },
+ "falabella-80797311": {
+  "nombre": "Blazer Lurex Mujer",
+  "precio": 44990,
+  "avisado": null
+ },
+ "falabella-132249599": {
+  "nombre": "Zapatilla Mujer Jeans Azul",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-139708457": {
+  "nombre": "Cartera Mujer Bandolera",
+  "precio": 33990,
+  "avisado": null
+ },
+ "falabella-147348506": {
+  "nombre": "Mochila Mujer Mediana",
+  "precio": 49990,
+  "avisado": null
+ },
+ "falabella-158660240": {
+  "nombre": "Billetera print mediana negro",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-160493385": {
+  "nombre": "Billetera prisma pequeña mix color",
+  "precio": 18990,
+  "avisado": null
+ },
+ "falabella-148468166": {
+  "nombre": "Monedero con bolsillo frontal grecia pequeña negro",
+  "precio": 8990,
+  "avisado": null
+ },
+ "falabella-80614181": {
+  "nombre": "Pendientes De Plata Y Rubí Creado En Laboratorio 10 Mm Icon Color Lgg",
+  "precio": 140700,
+  "avisado": null
+ },
+ "falabella-80670259": {
+  "nombre": "Aretes de Botón Trilogía de Corazones con Halo Mujer",
+  "precio": 70700,
+  "avisado": null
+ },
+ "falabella-80670245": {
+  "nombre": "Aretes de Botón Corazón Rojo Elevado Mujer",
+  "precio": 65100,
+  "avisado": null
+ },
+ "falabella-158021790": {
+  "nombre": "Lámpara Nocturna Sensor Táctil Infantil Panda De Silicona",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-151676439": {
+  "nombre": "Espejo decorativo para colgar 30x40 marco aluminio Cobre",
+  "precio": 13590,
+  "avisado": null
+ },
+ "falabella-150791064": {
+  "nombre": "Tint Du Soleil Whipped Foundation SPF 30 - Base de maquillaje profunda",
+  "precio": 65990,
+  "avisado": null
+ },
+ "falabella-80641471": {
+  "nombre": "Lip Liner delineador de Labios Larga Duración Color Iconic 0,4 g",
+  "precio": 13990,
+  "avisado": null
+ },
+ "falabella-80641477": {
+  "nombre": "Lip Liner delineador de Labios Larga Duración Color Mokka Rose 0,4 g",
+  "precio": 13990,
+  "avisado": null
+ },
+ "falabella-80641472": {
+  "nombre": "Lip Fondue labial Hidratante con Extracto de Damasco Color Puffy Red 1,8 g",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-150305276": {
+  "nombre": "Centellian 24 Crema Facial Madeca-Time Reverse",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-131790612": {
+  "nombre": "Sérum Squalane + 10% Vitamin C Dark Spot Serum - 30ml",
+  "precio": 110990,
+  "avisado": null
+ },
+ "falabella-150878167": {
+  "nombre": "Serum Anti-Manchas Hidratante",
+  "precio": 110990,
+  "avisado": null
+ },
+ "falabella-147022086": {
+  "nombre": "Serum Orchidee Imperiale",
+  "precio": 565990,
+  "avisado": null
+ },
+ "falabella-157699664": {
+  "nombre": "Serum Microneedle Microagujas",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-150848354": {
+  "nombre": "Sérum de Defensa Intensa -",
+  "precio": 157990,
+  "avisado": null
+ },
+ "falabella-147021982": {
+  "nombre": "Serum Smart Response",
+  "precio": 160990,
+  "avisado": null
+ },
+ "falabella-147022130": {
+  "nombre": "Serum SeaCreation 30ml",
+  "precio": 292990,
+  "avisado": null
+ },
+ "falabella-147021998": {
+  "nombre": "Serum Biolumin-C",
+  "precio": 103990,
+  "avisado": null
+ },
+ "falabella-145897150": {
+  "nombre": "Serum Phloretin CF",
+  "precio": 167990,
+  "avisado": null
+ },
+ "falabella-156139160": {
+  "nombre": "Sérum Booster Iluminador de Colágeno",
+  "precio": 40990,
+  "avisado": null
+ },
+ "falabella-149368605": {
+  "nombre": "Sérum Hidratante",
+  "precio": 80990,
+  "avisado": null
+ },
+ "falabella-149368593": {
+  "nombre": "Sérum Hidratante",
+  "precio": 76990,
+  "avisado": null
+ },
+ "falabella-159609885": {
+  "nombre": "V-Lift Serum 30ml",
+  "precio": 317990,
+  "avisado": null
+ },
+ "falabella-155925178": {
+  "nombre": "Parlante bluetooth GO 3 IP67 Y Audífonos Bluetooth WAVE 200 TWS",
+  "precio": 53990,
+  "avisado": null
+ },
+ "falabella-157947430": {
+  "nombre": "XBOOM Blast by will.i.am - Bluetooth - IA",
+  "precio": 279990,
+  "avisado": null
+ },
+ "falabella-157979226": {
+  "nombre": "Set de 2 Veladores con Puerta y Repisas Abiertas, Mesas de Noche Organizadoras para Dormitorio",
+  "precio": 74990,
+  "avisado": null
+ },
+ "falabella-158295211": {
+  "nombre": "Secador de Pelo Supersonic Nural HD16 Prussian Blue",
+  "precio": 449990,
   "avisado": null
  }
 }
