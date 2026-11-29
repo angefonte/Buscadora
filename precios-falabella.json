@@ -10111,7 +10111,7 @@
  },
  "falabella-117098738": {
   "nombre": "Chaqueta Reversible Mujer Buffalo",
-  "precio": 47490,
+  "precio": 61490,
   "avisado": null
  },
  "falabella-80778997": {
@@ -13106,7 +13106,7 @@
  },
  "falabella-160103857": {
   "nombre": "Zapatillas Ultraboost Light de running",
-  "precio": 103990,
+  "precio": 117990,
   "avisado": null
  },
  "falabella-159596815": {
@@ -19316,7 +19316,7 @@
  },
  "falabella-151291474": {
   "nombre": "Billetera Mujer Cuero PU Bloqueo RFID Doble",
-  "precio": 13990,
+  "precio": 12990,
   "avisado": null
  },
  "falabella-17614337": {
@@ -24582,7 +24582,7 @@
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
   "precio": 17990,
-  "avisado": 17990
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
+  "nombre": "Mascara De Pestañas Hidratante",
   "precio": 13591,
   "avisado": null
  },
@@ -40747,6 +40747,111 @@
  "falabella-158295211": {
   "nombre": "Secador de Pelo Supersonic Nural HD16 Prussian Blue",
   "precio": 449990,
+  "avisado": null
+ },
+ "falabella-147106451": {
+  "nombre": "Zapatilla Mujer Negro",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-147095276": {
+  "nombre": "Zapatilla Mujer Blanco",
+  "precio": 25990,
+  "avisado": null
+ },
+ "falabella-126334282": {
+  "nombre": "Zapatilla Mujer Blanco Off",
+  "precio": 30990,
+  "avisado": null
+ },
+ "falabella-150340010": {
+  "nombre": "Zapatilla Casual de Mujer Beige",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-150339639": {
+  "nombre": "Zapatilla Casual de Mujer Coral",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-150339417": {
+  "nombre": "Zapatilla Casual de Mujer Gris",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-147095261": {
+  "nombre": "Zapatilla Mujer Negro",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-146718537": {
+  "nombre": "Zapatilla Casual Mujer Negro",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-80806671": {
+  "nombre": "Cartera Mujer",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-152911108": {
+  "nombre": "Bolso Mujer",
+  "precio": 389990,
+  "avisado": null
+ },
+ "falabella-152911118": {
+  "nombre": "BOLSO BANDOLERA MUJER ROWAN MINI ARENA",
+  "precio": 309990,
+  "avisado": null
+ },
+ "falabella-157285801": {
+  "nombre": "Billetera Mujer Ecocuero",
+  "precio": 15990,
+  "avisado": null
+ },
+ "falabella-80641478": {
+  "nombre": "Lip Fondue Labial Hidratante con Extracto de Damasco Color Nude Intense 1,8 g",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-50414190": {
+  "nombre": "Máscara De Pestañas Vitamin Volume",
+  "precio": 5990,
+  "avisado": null
+ },
+ "falabella-80125163": {
+  "nombre": "Famous Mascara Black Travel Size Máscara de pestañas",
+  "precio": 20990,
+  "avisado": null
+ },
+ "falabella-153670275": {
+  "nombre": "Centellian 24 Crema Facial Madeca-Time Reverse..",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-143929708": {
+  "nombre": "Set Aceite Facial y Crema para ojos - 59ml.",
+  "precio": 130990,
+  "avisado": null
+ },
+ "falabella-130442488": {
+  "nombre": "Pack Revitalift Serum Dia y Noche Retinol",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-127294069": {
+  "nombre": "Velador Robbinsdale 2 cajones",
+  "precio": 349990,
+  "avisado": null
+ },
+ "falabella-158829397": {
+  "nombre": "Velador Moderno Organizador Blanco con Cajón, Puerta y 2 Nichos para Dormitorio 40x35x50cm",
+  "precio": 47990,
+  "avisado": null
+ },
+ "falabella-139868329": {
+  "nombre": "Ventilador de Pie KFX-16P 16 Pulg Base Cruz",
+  "precio": 47990,
   "avisado": null
  }
 }
