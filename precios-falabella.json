@@ -9731,7 +9731,7 @@
  },
  "falabella-119652008": {
   "nombre": "Chaqueta Foresta Mujer Buffalo",
-  "precio": 34790,
+  "precio": 56590,
   "avisado": null
  },
  "falabella-17707846": {
@@ -10836,7 +10836,7 @@
  },
  "falabella-148662905": {
   "nombre": "Blazer Liso Mujer Rojo",
-  "precio": 69990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-154944048": {
@@ -10891,7 +10891,7 @@
  },
  "falabella-153755049": {
   "nombre": "Blazer Liso Sin Solapa Mujer Rojo",
-  "precio": 59990,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-80780264": {
@@ -19316,7 +19316,7 @@
  },
  "falabella-151291474": {
   "nombre": "Billetera Mujer Cuero PU Bloqueo RFID Doble",
-  "precio": 12990,
+  "precio": 13990,
   "avisado": null
  },
  "falabella-17614337": {
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara De Pestañas Hidratante",
+  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
   "precio": 13591,
   "avisado": null
  },
@@ -27311,7 +27311,7 @@
  },
  "falabella-150423801": {
   "nombre": "Crema Facial Coreana Hidratante Reafirmante 110ml",
-  "precio": 27690,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-6316161": {
@@ -28780,7 +28780,7 @@
   "avisado": null
  },
  "falabella-132516690": {
-  "nombre": "Sérum Facial 10% Niacinamida con Ácido Hialurónico",
+  "nombre": "Sérum Facial 10% Niacinamida Antimanchas e Imperfecciones con Ácido Hialurónico - 30ml",
   "precio": 19990,
   "avisado": null
  },
@@ -29511,7 +29511,7 @@
  },
  "falabella-155818630": {
   "nombre": "Parlante Grip 16 W Bluetooth",
-  "precio": 39990,
+  "precio": 99990,
   "avisado": null
  },
  "falabella-17221399": {
@@ -40853,5 +40853,75 @@
   "nombre": "Ventilador de Pie KFX-16P 16 Pulg Base Cruz",
   "precio": 47990,
   "avisado": null
+ },
+ "falabella-17574517": {
+  "nombre": "Zapatilla Urbana Mujer Rojo",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-883810263": {
+  "nombre": "Zapatilla Urbana Mujer Verde",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-80772344": {
+  "nombre": "Zapatilla Urbana Mujer Negro",
+  "precio": 43990,
+  "avisado": null
+ },
+ "falabella-17503446": {
+  "nombre": "Zapatilla Urbana Mujer Amarillo",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-80772362": {
+  "nombre": "Zapatilla Urbana Mujer Blanco",
+  "precio": 47990,
+  "avisado": null
+ },
+ "falabella-80772382": {
+  "nombre": "Zapatilla Urbana Mujer Negro",
+  "precio": 43990,
+  "avisado": null
+ },
+ "falabella-17586419": {
+  "nombre": "Zapatilla Urbana Mujer Blanco",
+  "precio": 41990,
+  "avisado": null
+ },
+ "falabella-156599885": {
+  "nombre": "Cartera bandolera sabrina negro",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-6349873": {
+  "nombre": "Brocha para Rubor 128S Split Fibre Cheek Cosmetics",
+  "precio": 37390,
+  "avisado": null
+ },
+ "falabella-157893678": {
+  "nombre": "Crema Facial Reafirmante Skin Regimen",
+  "precio": 57810,
+  "avisado": null
+ },
+ "falabella-110127092": {
+  "nombre": "Crema Facial Niacinamida Secreto de Belleza Asiática Antiedad",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-148446763": {
+  "nombre": "Crema facial hidratante Intense Moisturizer 80 ml",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-130554410": {
+  "nombre": "Sérum contorno ojos Biolumin-C Vitamin C Eye Serum -",
+  "precio": 123990,
+  "avisado": null
+ },
+ "falabella-151276741": {
+  "nombre": "Audifonos Bluetooth Inalambricos Awgsport 8 Horas Ipx4",
+  "precio": 9990,
+  "avisado": 9990
  }
 }
