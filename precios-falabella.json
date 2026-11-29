@@ -10146,7 +10146,7 @@
  },
  "falabella-157054713": {
   "nombre": "Chaqueta Canvas Habridek Mujer",
-  "precio": 59990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-882993251": {
@@ -13106,7 +13106,7 @@
  },
  "falabella-160103857": {
   "nombre": "Zapatillas Ultraboost Light de running",
-  "precio": 117990,
+  "precio": 103990,
   "avisado": null
  },
  "falabella-159596815": {
@@ -19316,7 +19316,7 @@
  },
  "falabella-151291474": {
   "nombre": "Billetera Mujer Cuero PU Bloqueo RFID Doble",
-  "precio": 13990,
+  "precio": 12990,
   "avisado": null
  },
  "falabella-17614337": {
@@ -19805,7 +19805,7 @@
   "avisado": null
  },
  "falabella-157837527": {
-  "nombre": "Aros Tipo Aro de Plata 925 con Motivo Floral para Mujer",
+  "nombre": "Aros Mujer Plata 925",
   "precio": 99990,
   "avisado": null
  },
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
+  "nombre": "Mascara De Pestañas Hidratante",
   "precio": 13591,
   "avisado": null
  },
@@ -41512,6 +41512,51 @@
  "falabella-153701796": {
   "nombre": "Gama Secador Diva 4d Salon Professional Tq",
   "precio": 30093,
+  "avisado": null
+ },
+ "falabella-148469409": {
+  "nombre": "Cartera bandolera catalina pequeña negro",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-883865080": {
+  "nombre": "Cartera Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-160633431": {
+  "nombre": "Billetera 100% de Cuero Café Claro Mujer Vélez",
+  "precio": 43990,
+  "avisado": null
+ },
+ "falabella-139877936": {
+  "nombre": "Lámpara de Techo Harper x3 Negro Form",
+  "precio": 35500,
+  "avisado": null
+ },
+ "falabella-142432586": {
+  "nombre": "Lámpara de techo nórdica moderna para sala de estar - Dorada",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-142380693": {
+  "nombre": "Lámpara colgante de cristal de la lámpara moderna globo techo-oro",
+  "precio": 68990,
+  "avisado": null
+ },
+ "falabella-157888379": {
+  "nombre": "Crema Facial Indigo Overnight Repair 50ml",
+  "precio": 106990,
+  "avisado": null
+ },
+ "falabella-17387874": {
+  "nombre": "Parlante Karaoke TAX7207",
+  "precio": 159990,
+  "avisado": null
+ },
+ "falabella-155783032": {
+  "nombre": "Aerocontrol™ Secador inteligente para pelo natural y rizado",
+  "precio": 84990,
   "avisado": null
  }
 }
