@@ -2426,7 +2426,7 @@
  },
  "falabella-17431418": {
   "nombre": "Serie LinkBuds | Audífonos Inalámbricos con Noise Canceling WF-LS910N/ Negro",
-  "precio": 129990,
+  "precio": 139990,
   "avisado": null
  },
  "falabella-150205515": {
@@ -2741,7 +2741,7 @@
  },
  "falabella-80704487": {
   "nombre": "Audífonos TWS ANC Liberty 5 a",
-  "precio": 59990,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-151919753": {
@@ -2891,7 +2891,7 @@
  },
  "falabella-80717749": {
   "nombre": "1000X Series | Audífonos Inalámbricos con Noise Cancelling WF-1000XM6/SZUC",
-  "precio": 219990,
+  "precio": 249990,
   "avisado": null
  },
  "falabella-153368313": {
@@ -9846,7 +9846,7 @@
  },
  "falabella-159369350": {
   "nombre": "Chaqueta Mujer Beige",
-  "precio": 45490,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-80783192": {
@@ -10086,7 +10086,7 @@
  },
  "falabella-158382288": {
   "nombre": "Blazer Mujer Fucsia",
-  "precio": 55990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-80826812": {
@@ -10506,7 +10506,7 @@
  },
  "falabella-158304245": {
   "nombre": "Blazer Mujer Blanco",
-  "precio": 41990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-17702456": {
@@ -10621,7 +10621,7 @@
  },
  "falabella-160051254": {
   "nombre": "Blazer Mujer Amarillo",
-  "precio": 44990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-156729014": {
@@ -10666,8 +10666,8 @@
  },
  "falabella-156199159": {
   "nombre": "Blazer Un Botón Mujer Verde",
-  "precio": 41990,
-  "avisado": null
+  "precio": 21990,
+  "avisado": 21990
  },
  "falabella-158355586": {
   "nombre": "Blazer Mujer Celeste",
@@ -10711,7 +10711,7 @@
  },
  "falabella-160051297": {
   "nombre": "Blazer Mujer Crudo",
-  "precio": 44990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-156213671": {
@@ -10752,7 +10752,7 @@
  "falabella-155893045": {
   "nombre": "Blazer Gilet Mujer Negro",
   "precio": 21990,
-  "avisado": 21990
+  "avisado": null
  },
  "falabella-156387747": {
   "nombre": "Blazer Mujer Mezclilla",
@@ -10776,7 +10776,7 @@
  },
  "falabella-159710311": {
   "nombre": "Blazer Mujer Fucsia",
-  "precio": 48790,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-158126385": {
@@ -10816,7 +10816,7 @@
  },
  "falabella-159710485": {
   "nombre": "Blazer Mujer Celeste",
-  "precio": 37490,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-153398647": {
@@ -11136,12 +11136,12 @@
  },
  "falabella-158238743": {
   "nombre": "Blazer Mujer Café",
-  "precio": 48990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-158238927": {
   "nombre": "Blazer Mujer Azul",
-  "precio": 38490,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-159369500": {
@@ -11151,7 +11151,7 @@
  },
  "falabella-158239206": {
   "nombre": "Blazer Mujer Verde",
-  "precio": 37090,
+  "precio": 52990,
   "avisado": null
  },
  "falabella-148057037": {
@@ -11211,7 +11211,7 @@
  },
  "falabella-158239124": {
   "nombre": "Blazer Mujer Negro",
-  "precio": 35990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-160226014": {
@@ -11481,7 +11481,7 @@
  },
  "falabella-140433510": {
   "nombre": "Zapatillas Urbano Campus Unisex niño",
-  "precio": 52990,
+  "precio": 45990,
   "avisado": null
  },
  "falabella-157535184": {
@@ -11676,7 +11676,7 @@
  },
  "falabella-156460603": {
   "nombre": "Zapatillas Court Vision Low Blanco Unisex adulto",
-  "precio": 79990,
+  "precio": 47990,
   "avisado": null
  },
  "falabella-80836392": {
@@ -12231,7 +12231,7 @@
  },
  "falabella-156013125": {
   "nombre": "Zapatillas Revolution 8 Blanco Mujer",
-  "precio": 62990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-80789117": {
@@ -12256,7 +12256,7 @@
  },
  "falabella-156669340": {
   "nombre": "Zapatillas V2K Run Blanco Mujer",
-  "precio": 132990,
+  "precio": 76990,
   "avisado": null
  },
  "falabella-158365622": {
@@ -12281,12 +12281,12 @@
  },
  "falabella-151420765": {
   "nombre": "Zapatillas Air Max Invigor Negro Mujer",
-  "precio": 99990,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-153715134": {
   "nombre": "Zapatillas Court Vision Low Premium Azul Mujer - Azul",
-  "precio": 89990,
+  "precio": 45990,
   "avisado": null
  },
  "falabella-80739619": {
@@ -12301,7 +12301,7 @@
  },
  "falabella-156012565": {
   "nombre": "Zapatillas Court Vision Low Negro Mujer",
-  "precio": 79990,
+  "precio": 47990,
   "avisado": null
  },
  "falabella-80789572": {
@@ -12331,12 +12331,12 @@
  },
  "falabella-156460367": {
   "nombre": "Zapatillas Pacific Leather Negro Unisex adulto",
-  "precio": 37990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-157077731": {
   "nombre": "Zapatillas Court Heritage SE Stitched Floral Multicolor Unisex adulto",
-  "precio": 86990,
+  "precio": 47990,
   "avisado": null
  },
  "falabella-80681019": {
@@ -12461,8 +12461,8 @@
  },
  "falabella-150467003": {
   "nombre": "Sandalia Victori One Negro Mujer",
-  "precio": 39990,
-  "avisado": null
+  "precio": 23990,
+  "avisado": 23990
  },
  "falabella-80861336": {
   "nombre": "Court Vision Zapatilla Urbana Mujer Blanco",
@@ -12511,7 +12511,7 @@
  },
  "falabella-160464588": {
   "nombre": "Zapatillas Run Defy Negro Mujer",
-  "precio": 56990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-80861342": {
@@ -12541,7 +12541,7 @@
  },
  "falabella-156013181": {
   "nombre": "Zapatillas MC Trainer 4 Gris Mujer",
-  "precio": 89990,
+  "precio": 67990,
   "avisado": null
  },
  "falabella-50190349": {
@@ -12616,7 +12616,7 @@
  },
  "falabella-156780604": {
   "nombre": "Zapatillas Cortez Suede Café Mujer",
-  "precio": 116990,
+  "precio": 87990,
   "avisado": null
  },
  "falabella-159222083": {
@@ -12636,7 +12636,7 @@
  },
  "falabella-156669151": {
   "nombre": "Zapatillas Cortez Violeta Mujer",
-  "precio": 102990,
+  "precio": 66990,
   "avisado": null
  },
  "falabella-159220321": {
@@ -12721,7 +12721,7 @@
  },
  "falabella-156669194": {
   "nombre": "Zapatillas Cortez TXT Beige Mujer",
-  "precio": 102990,
+  "precio": 77990,
   "avisado": null
  },
  "falabella-150467034": {
@@ -12836,7 +12836,7 @@
  },
  "falabella-159514428": {
   "nombre": "Zapatillas LD-1000 Beige Mujer",
-  "precio": 116990,
+  "precio": 87990,
   "avisado": null
  },
  "falabella-159512869": {
@@ -12916,7 +12916,7 @@
  },
  "falabella-150081440": {
   "nombre": "Zapatillas W Metro Tech NegroMujer",
-  "precio": 89990,
+  "precio": 44990,
   "avisado": null
  },
  "falabella-80861350": {
@@ -12951,17 +12951,17 @@
  },
  "falabella-157597212": {
   "nombre": "Zapatillas Nike P-6000 Unisex adulto",
-  "precio": 109990,
+  "precio": 87990,
   "avisado": null
  },
  "falabella-157077862": {
   "nombre": "Zapatillas Court Vision SE Multicolor Unisex adulto",
-  "precio": 82990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-157079392": {
   "nombre": "Zapatillas Court Vision Low SD Premium Blanco Unisex adulto",
-  "precio": 74990,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-157078751": {
@@ -12971,7 +12971,7 @@
  },
  "falabella-157597318": {
   "nombre": "Zapatillas Nike P-6000 De los de Flujo 1, llegan a tiempo Unisex adulto",
-  "precio": 109990,
+  "precio": 87990,
   "avisado": null
  },
  "falabella-156460451": {
@@ -12981,22 +12981,22 @@
  },
  "falabella-156460351": {
   "nombre": "Zapatillas Court Vision Alta Plata Unisex adulto",
-  "precio": 99990,
+  "precio": 71990,
   "avisado": null
  },
  "falabella-157071678": {
   "nombre": "Zapatillas Air Max Alpha Trainer 6 Multicolor Unisex adulto",
-  "precio": 99990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-157079380": {
   "nombre": "Zapatillas Court Vision Low SD Premium Blanco Unisex adulto",
-  "precio": 74990,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-157072696": {
   "nombre": "Zapatillas Court Vision Mid Blanco Unisex adulto",
-  "precio": 96990,
+  "precio": 58990,
   "avisado": null
  },
  "falabella-157073849": {
@@ -13006,12 +13006,12 @@
  },
  "falabella-157597407": {
   "nombre": "Zapatillas Reax 8 SL Unisex adulto",
-  "precio": 99990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-157079097": {
   "nombre": "Zapatillas Aura Edge Violeta Unisex adulto",
-  "precio": 99990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-153371109": {
@@ -13026,12 +13026,12 @@
  },
  "falabella-157597504": {
   "nombre": "Zapatillas Run Defy Negro Unisex adulto",
-  "precio": 62990,
+  "precio": 50990,
   "avisado": null
  },
  "falabella-156460960": {
   "nombre": "Zapatillas Air Max Excee Premium Gris Unisex adulto",
-  "precio": 116990,
+  "precio": 84990,
   "avisado": null
  },
  "falabella-157079724": {
@@ -13071,12 +13071,12 @@
  },
  "falabella-156460536": {
   "nombre": "Zapatillas Air Max Invigor Blanco Unisex adulto",
-  "precio": 99990,
+  "precio": 71990,
   "avisado": null
  },
  "falabella-157070849": {
   "nombre": "Zapatillas Vapor Lite 3 Azul Unisex adulto",
-  "precio": 89990,
+  "precio": 58990,
   "avisado": null
  },
  "falabella-157597414": {
@@ -13096,7 +13096,7 @@
  },
  "falabella-157597484": {
   "nombre": "Zapatillas Run Defy Negro Unisex adulto",
-  "precio": 62990,
+  "precio": 37990,
   "avisado": null
  },
  "falabella-158126773": {
@@ -13226,7 +13226,7 @@
  },
  "falabella-152755843": {
   "nombre": "Zapatillas Urbano adistar Mujer",
-  "precio": 51990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-152600681": {
@@ -13301,7 +13301,7 @@
  },
  "falabella-113937698": {
   "nombre": "Zapatillas Galaxy 6 Mujer",
-  "precio": 35990,
+  "precio": 37990,
   "avisado": null
  },
  "falabella-132194854": {
@@ -13331,12 +13331,12 @@
  },
  "falabella-152601394": {
   "nombre": "Zapatillas Mujer Padel Speed",
-  "precio": 59990,
+  "precio": 47990,
   "avisado": null
  },
  "falabella-143772951": {
   "nombre": "Zapatillas Mujer Grand Court Alpha",
-  "precio": 39990,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-150409079": {
@@ -13441,7 +13441,7 @@
  },
  "falabella-157969489": {
   "nombre": "Zapatilla Mujer Avacourt 3 Clay",
-  "precio": 69990,
+  "precio": 62990,
   "avisado": null
  },
  "falabella-80764843": {
@@ -13476,7 +13476,7 @@
  },
  "falabella-157969326": {
   "nombre": "Zapatilla Mujer de Tenis Barricade 14 Arcilla",
-  "precio": 84990,
+  "precio": 76990,
   "avisado": null
  },
  "falabella-80765125": {
@@ -13591,7 +13591,7 @@
  },
  "falabella-152597735": {
   "nombre": "Zapatillas Padel Speed Mujer",
-  "precio": 59990,
+  "precio": 47990,
   "avisado": null
  },
  "falabella-159596331": {
@@ -13641,7 +13641,7 @@
  },
  "falabella-143779681": {
   "nombre": "Zapatillas Crazyquick Lightstrike Padel",
-  "precio": 59990,
+  "precio": 47990,
   "avisado": null
  },
  "falabella-159600153": {
@@ -15626,12 +15626,12 @@
  },
  "falabella-135082386": {
   "nombre": "Mochila Originals Matte Black Velvet Regular Essential",
-  "precio": 23990,
+  "precio": 36990,
   "avisado": null
  },
  "falabella-17164527": {
   "nombre": "Cartera Mujer",
-  "precio": 69900,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-147348502": {
@@ -15681,7 +15681,7 @@
  },
  "falabella-132911466": {
   "nombre": "Cartera Mujer",
-  "precio": 16990,
+  "precio": 22990,
   "avisado": null
  },
  "falabella-883864286": {
@@ -15746,7 +15746,7 @@
  },
  "falabella-17730389": {
   "nombre": "Cartera Mujer",
-  "precio": 54900,
+  "precio": 32990,
   "avisado": null
  },
  "falabella-17614219": {
@@ -15806,7 +15806,7 @@
  },
  "falabella-17669178": {
   "nombre": "Cartera Mujer",
-  "precio": 59900,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-883844493": {
@@ -15816,7 +15816,7 @@
  },
  "falabella-143082750": {
   "nombre": "Flat Purse Ve Free Moss Essentials",
-  "precio": 24990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-157175518": {
@@ -15836,7 +15836,7 @@
  },
  "falabella-17614205": {
   "nombre": "Cartera Mujer",
-  "precio": 59900,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-883809046": {
@@ -15846,7 +15846,7 @@
  },
  "falabella-17669196": {
   "nombre": "Cartera Mujer",
-  "precio": 64900,
+  "precio": 38990,
   "avisado": null
  },
  "falabella-150429168": {
@@ -15921,7 +15921,7 @@
  },
  "falabella-17669293": {
   "nombre": "Cartera Mujer",
-  "precio": 69900,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-17164509": {
@@ -15931,7 +15931,7 @@
  },
  "falabella-135805688": {
   "nombre": "Purse Daily Nude Essentials",
-  "precio": 24990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-144798568": {
@@ -15986,12 +15986,12 @@
  },
  "falabella-144798562": {
   "nombre": "Cartera Mujer Originals Classic Mediana",
-  "precio": 12990,
+  "precio": 14990,
   "avisado": null
  },
  "falabella-17669245": {
   "nombre": "Cartera Mujer",
-  "precio": 69900,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-883809214": {
@@ -16026,7 +16026,7 @@
  },
  "falabella-17018761": {
   "nombre": "Bolso Mujer",
-  "precio": 54900,
+  "precio": 37990,
   "avisado": null
  },
  "falabella-156905872": {
@@ -16046,7 +16046,7 @@
  },
  "falabella-17443516": {
   "nombre": "Cartera Mujer",
-  "precio": 69900,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-157350787": {
@@ -16106,7 +16106,7 @@
  },
  "falabella-80037530": {
   "nombre": "Cartera Tote Originals Matte Black Velvet",
-  "precio": 32990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-152072588": {
@@ -16126,7 +16126,7 @@
  },
  "falabella-150173229": {
   "nombre": "Tote Travel Thunder Black",
-  "precio": 44990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-157399731": {
@@ -16206,7 +16206,7 @@
  },
  "falabella-155373355": {
   "nombre": "Bolso Mujer Grande",
-  "precio": 29990,
+  "precio": 42990,
   "avisado": null
  },
  "falabella-80841453": {
@@ -16216,7 +16216,7 @@
  },
  "falabella-16917902": {
   "nombre": "Bolso Bandolera Mujer",
-  "precio": 64900,
+  "precio": 38990,
   "avisado": null
  },
  "falabella-80547021": {
@@ -16236,7 +16236,7 @@
  },
  "falabella-17730379": {
   "nombre": "Bolso Mujer",
-  "precio": 49900,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-883878899": {
@@ -16251,7 +16251,7 @@
  },
  "falabella-135546953": {
   "nombre": "Tote Originals Matte Black Velvet Essentials",
-  "precio": 32990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-146469313": {
@@ -16271,7 +16271,7 @@
  },
  "falabella-17730385": {
   "nombre": "Bolso Mujer",
-  "precio": 54900,
+  "precio": 37990,
   "avisado": null
  },
  "falabella-122329921": {
@@ -16281,12 +16281,12 @@
  },
  "falabella-17740068": {
   "nombre": "Bolso Mujer",
-  "precio": 69900,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-135805700": {
   "nombre": "Padded Tote Daily Black Essentials",
-  "precio": 29990,
+  "precio": 42990,
   "avisado": null
  },
  "falabella-883865198": {
@@ -16361,7 +16361,7 @@
  },
  "falabella-142194488": {
   "nombre": "Mochila Victoria Black Essentials",
-  "precio": 20990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-883837480": {
@@ -16551,7 +16551,7 @@
  },
  "falabella-135998674": {
   "nombre": "Bolso Mujer Deportivo",
-  "precio": 29990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-151900319": {
@@ -16561,7 +16561,7 @@
  },
  "falabella-149659967": {
   "nombre": "Bolso Mujer Canvas Tote Bag Beige",
-  "precio": 17990,
+  "precio": 14990,
   "avisado": null
  },
  "falabella-883839471": {
@@ -16586,7 +16586,7 @@
  },
  "falabella-141105554": {
   "nombre": "Bolso Tote Canvas Multicolor Mujer",
-  "precio": 14990,
+  "precio": 11990,
   "avisado": null
  },
  "falabella-157496493": {
@@ -16611,7 +16611,7 @@
  },
  "falabella-135998169": {
   "nombre": "Bolso Cruzado Mujer",
-  "precio": 16990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-156480396": {
@@ -16741,7 +16741,7 @@
  },
  "falabella-155373361": {
   "nombre": "Bolso Mujer Grande",
-  "precio": 29990,
+  "precio": 42990,
   "avisado": null
  },
  "falabella-155358225": {
@@ -17361,12 +17361,12 @@
  },
  "falabella-17018665": {
   "nombre": "Bolso Mujer",
-  "precio": 29990,
+  "precio": 27990,
   "avisado": null
  },
  "falabella-17730399": {
   "nombre": "Bolso Mujer",
-  "precio": 49900,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-17740072": {
@@ -17486,7 +17486,7 @@
  },
  "falabella-135998405": {
   "nombre": "Mochila Originals Matte Black Velvet Mini Essentials",
-  "precio": 18990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-132759690": {
@@ -17761,7 +17761,7 @@
  },
  "falabella-80725720": {
   "nombre": "Mochila Mujer Marruecos ST6 Grande Beige",
-  "precio": 19990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-129756781": {
@@ -17846,7 +17846,7 @@
  },
  "falabella-155373245": {
   "nombre": "Mochila Mila Nude Essentials",
-  "precio": 29990,
+  "precio": 42990,
   "avisado": null
  },
  "falabella-152072599": {
@@ -18376,7 +18376,7 @@
  },
  "falabella-17669329": {
   "nombre": "Billetera Mujer",
-  "precio": 24900,
+  "precio": 16990,
   "avisado": null
  },
  "falabella-17650263": {
@@ -18516,7 +18516,7 @@
  },
  "falabella-152339322": {
   "nombre": "Billetera Daily Black Large Essentials 2.0",
-  "precio": 15990,
+  "precio": 22990,
   "avisado": null
  },
  "falabella-883603133": {
@@ -18541,7 +18541,7 @@
  },
  "falabella-155351799": {
   "nombre": "Billetera Ecocuero Mujer",
-  "precio": 16990,
+  "precio": 22990,
   "avisado": null
  },
  "falabella-116228244": {
@@ -18702,7 +18702,7 @@
  "falabella-883817380": {
   "nombre": "Billetera Mujer",
   "precio": 5990,
-  "avisado": 5990
+  "avisado": null
  },
  "falabella-148468381": {
   "nombre": "Monedero tarjetero dilian pequeña negro",
@@ -19311,7 +19311,7 @@
  },
  "falabella-17614345": {
   "nombre": "Billetera Mujer",
-  "precio": 29900,
+  "precio": 20990,
   "avisado": null
  },
  "falabella-151291474": {
@@ -19366,7 +19366,7 @@
  },
  "falabella-17531624": {
   "nombre": "Billetera Solapa Tachuelas Mujer",
-  "precio": 14990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-153091532": {
@@ -19531,7 +19531,7 @@
  },
  "falabella-17468339": {
   "nombre": "Aros Mujer",
-  "precio": 22900,
+  "precio": 15990,
   "avisado": null
  },
  "falabella-129211095": {
@@ -19571,7 +19571,7 @@
  },
  "falabella-17570534": {
   "nombre": "Aros Mujer",
-  "precio": 14900,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-157533709": {
@@ -19651,7 +19651,7 @@
  },
  "falabella-50413824": {
   "nombre": "Aros Forma Organica Y Perla Mujer",
-  "precio": 112700,
+  "precio": 161000,
   "avisado": null
  },
  "falabella-80670303": {
@@ -19711,7 +19711,7 @@
  },
  "falabella-17614774": {
   "nombre": "Aro Mujer",
-  "precio": 19900,
+  "precio": 13990,
   "avisado": null
  },
  "falabella-17467715": {
@@ -19731,12 +19731,12 @@
  },
  "falabella-17614756": {
   "nombre": "Aro Mujer",
-  "precio": 14900,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-80670288": {
   "nombre": "Aretes de Botón Corazón con Halo Mujer",
-  "precio": 65100,
+  "precio": 93000,
   "avisado": null
  },
  "falabella-17614823": {
@@ -19805,7 +19805,7 @@
   "avisado": null
  },
  "falabella-157837527": {
-  "nombre": "Aros Tipo Aro de Plata 925 con Motivo Floral para Mujer",
+  "nombre": "Aros Mujer Plata 925",
   "precio": 99990,
   "avisado": null
  },
@@ -19926,7 +19926,7 @@
  },
  "falabella-80141976": {
   "nombre": "Aros de Plata Mujer",
-  "precio": 112700,
+  "precio": 150000,
   "avisado": null
  },
  "falabella-153851243": {
@@ -20096,7 +20096,7 @@
  },
  "falabella-80049860": {
   "nombre": "Aros Mujer",
-  "precio": 151200,
+  "precio": 252000,
   "avisado": null
  },
  "falabella-80849109": {
@@ -20166,7 +20166,7 @@
  },
  "falabella-50243347": {
   "nombre": "Aros De Plata Mujer",
-  "precio": 93800,
+  "precio": 134000,
   "avisado": null
  },
  "falabella-15727921": {
@@ -20226,12 +20226,12 @@
  },
  "falabella-80147663": {
   "nombre": "Aretes de Aro Verdes Mujer",
-  "precio": 121800,
+  "precio": 174000,
   "avisado": null
  },
  "falabella-80147650": {
   "nombre": "Aretes de Aro Rosa Mujer",
-  "precio": 93800,
+  "precio": 134000,
   "avisado": null
  },
  "falabella-80049755": {
@@ -20291,7 +20291,7 @@
  },
  "falabella-80147664": {
   "nombre": "Aretes de Aro Forma Organica Mujer",
-  "precio": 112700,
+  "precio": 161000,
   "avisado": null
  },
  "falabella-80147680": {
@@ -20336,7 +20336,7 @@
  },
  "falabella-80151501": {
   "nombre": "Aros En Plata Halo De Corazón Mujer",
-  "precio": 70700,
+  "precio": 101000,
   "avisado": null
  },
  "falabella-80055804": {
@@ -20366,7 +20366,7 @@
  },
  "falabella-80724243": {
   "nombre": "Aros de Botón Trébol de la Suerte Reluciente Mujer",
-  "precio": 70700,
+  "precio": 101000,
   "avisado": null
  },
  "falabella-80614239": {
@@ -20541,12 +20541,12 @@
  },
  "falabella-17614648": {
   "nombre": "Collar Mujer",
-  "precio": 9990,
+  "precio": 14900,
   "avisado": null
  },
  "falabella-17681333": {
   "nombre": "Collar Mujer",
-  "precio": 14900,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-17570498": {
@@ -20566,7 +20566,7 @@
  },
  "falabella-17614742": {
   "nombre": "Collar Mujer",
-  "precio": 19900,
+  "precio": 13990,
   "avisado": null
  },
  "falabella-17614744": {
@@ -20621,7 +20621,7 @@
  },
  "falabella-80150803": {
   "nombre": "Collar Liquid Mujer",
-  "precio": 46200,
+  "precio": 66000,
   "avisado": null
  },
  "falabella-80670266": {
@@ -20631,17 +20631,17 @@
  },
  "falabella-80670272": {
   "nombre": "Collar con Colgante Corazón Reluciente con Candado Mujer",
-  "precio": 70700,
+  "precio": 101000,
   "avisado": null
  },
  "falabella-80670274": {
   "nombre": "Collar Collier Trilogía de Corazones con Halo Mujer",
-  "precio": 93800,
+  "precio": 134000,
   "avisado": null
  },
  "falabella-17571115": {
   "nombre": "Collar Cristales Mujer",
-  "precio": 12990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-883165495": {
@@ -20676,7 +20676,7 @@
  },
  "falabella-126170537": {
   "nombre": "Collar Ava Perlas De Río 64cm",
-  "precio": 50065,
+  "precio": 53010,
   "avisado": null
  },
  "falabella-150185323": {
@@ -20861,7 +20861,7 @@
  },
  "falabella-17614704": {
   "nombre": "Collar Mujer",
-  "precio": 14900,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-17730427": {
@@ -20881,12 +20881,12 @@
  },
  "falabella-17614650": {
   "nombre": "Collar Mujer",
-  "precio": 14900,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-17467851": {
   "nombre": "Collar Mujer",
-  "precio": 12900,
+  "precio": 8990,
   "avisado": null
  },
  "falabella-17730425": {
@@ -20936,7 +20936,7 @@
  },
  "falabella-17740122": {
   "nombre": "Collar Mujer",
-  "precio": 16900,
+  "precio": 11990,
   "avisado": null
  },
  "falabella-153850280": {
@@ -20951,7 +20951,7 @@
  },
  "falabella-17740134": {
   "nombre": "Collar Mujer",
-  "precio": 16900,
+  "precio": 11990,
   "avisado": null
  },
  "falabella-17740136": {
@@ -20961,17 +20961,17 @@
  },
  "falabella-17740130": {
   "nombre": "Collar Mujer",
-  "precio": 16900,
+  "precio": 11990,
   "avisado": null
  },
  "falabella-17614712": {
   "nombre": "Collar Mujer",
-  "precio": 14900,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-17681353": {
   "nombre": "Collar Mujer",
-  "precio": 14900,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-17740138": {
@@ -21811,12 +21811,12 @@
  },
  "falabella-131659586": {
   "nombre": "Lámpara Mesa Infantil A Bat Arcoíris",
-  "precio": 5990,
+  "precio": 6990,
   "avisado": null
  },
  "falabella-110108629": {
   "nombre": "Lámpara de colgar Metal y Vidrio Elvas Negro",
-  "precio": 17990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-156589093": {
@@ -22071,7 +22071,7 @@
  },
  "falabella-143506873": {
   "nombre": "Lampara colgante Moscu 1 luz e27 negro",
-  "precio": 8990,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-142374967": {
@@ -22361,7 +22361,7 @@
  },
  "falabella-110317936": {
   "nombre": "Espejo Decorativo Forma Rectangular 30x120 cm Negro",
-  "precio": 2995,
+  "precio": 6990,
   "avisado": null
  },
  "falabella-146505674": {
@@ -22376,7 +22376,7 @@
  },
  "falabella-149452457": {
   "nombre": "Espejo Decorativo Forma 80x80 cm Multicolor",
-  "precio": 29990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-882525463": {
@@ -22386,7 +22386,7 @@
  },
  "falabella-139328267": {
   "nombre": "Espejo Decorativo Forma 60x150 cm Negro Marco",
-  "precio": 23990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-140428888": {
@@ -22406,7 +22406,7 @@
  },
  "falabella-148200897": {
   "nombre": "Espejo Redondo Decorativo 60x60 cm Madera",
-  "precio": 23990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-140333965": {
@@ -22456,7 +22456,7 @@
  },
  "falabella-149452549": {
   "nombre": "Espejo Decorativo Forma 78x108 cm Plateado",
-  "precio": 14990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-883662060": {
@@ -22486,7 +22486,7 @@
  },
  "falabella-141289050": {
   "nombre": "Espejo Decorativo Forma 60x100 cm Otro Bisel",
-  "precio": 17990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-883023361": {
@@ -22521,12 +22521,12 @@
  },
  "falabella-149452449": {
   "nombre": "Espejo Decorativo Forma 78x108 cm Plateado",
-  "precio": 14990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-149452447": {
   "nombre": "Espejo Decorativo Forma 50x70 cm Dorado",
-  "precio": 14990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-149452559": {
@@ -22551,7 +22551,7 @@
  },
  "falabella-148200713": {
   "nombre": "Espejo Decorativo Rectangular 50x125 cm Roco Blanco",
-  "precio": 41990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-882724843": {
@@ -22641,7 +22641,7 @@
  },
  "falabella-148200624": {
   "nombre": "Espejo Decorativo Rectangular 60x90 cm Ratan",
-  "precio": 47990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-140680376": {
@@ -22696,17 +22696,17 @@
  },
  "falabella-142638154": {
   "nombre": "Espejo Decorativo Forma 69x84 cm Negro Geo",
-  "precio": 10190,
+  "precio": 16990,
   "avisado": null
  },
  "falabella-141515975": {
   "nombre": "Espejo Decorativo Forma 40x50 cm Negro Basic",
-  "precio": 5390,
+  "precio": 8990,
   "avisado": null
  },
  "falabella-148200905": {
   "nombre": "Espejo Decorativo Rectangular 60x90 cm Roco Café",
-  "precio": 41990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-151252337": {
@@ -23361,7 +23361,7 @@
  },
  "falabella-50403315": {
   "nombre": "Base De Maquillaje Super Stay Lumi Matte 125",
-  "precio": 13590,
+  "precio": 9590,
   "avisado": null
  },
  "falabella-50062485": {
@@ -23376,7 +23376,7 @@
  },
  "falabella-7243866": {
   "nombre": "Base de Maquillaje L'Oréal Infallible Fresh Wear Tono 200 32H",
-  "precio": 14990,
+  "precio": 10490,
   "avisado": null
  },
  "falabella-prod43102432": {
@@ -23396,7 +23396,7 @@
  },
  "falabella-50274959": {
   "nombre": "Base 4 En 1 Perfector Glow Light",
-  "precio": 10990,
+  "precio": 7690,
   "avisado": null
  },
  "falabella-50227604": {
@@ -23416,7 +23416,7 @@
  },
  "falabella-50274963": {
   "nombre": "Base Instant Perfector Glow tono medio maquillaje liviano",
-  "precio": 10990,
+  "precio": 7690,
   "avisado": null
  },
  "falabella-154042715": {
@@ -24291,7 +24291,7 @@
  },
  "falabella-7243900": {
   "nombre": "Labial Larga Duración Superstay Matte Ink City 115 Founder",
-  "precio": 9490,
+  "precio": 6690,
   "avisado": null
  },
  "falabella-prod105587927": {
@@ -24326,17 +24326,17 @@
  },
  "falabella-80671670": {
   "nombre": "Mny Lifter Glaze Pink Drip",
-  "precio": 6990,
+  "precio": 5290,
   "avisado": null
  },
  "falabella-80756546": {
   "nombre": "Serum Lipstick Satín, Labial con Ácido Hialurónico, 106 Maybe It's... Soft",
-  "precio": 6990,
+  "precio": 4890,
   "avisado": null
  },
  "falabella-80730247": {
   "nombre": "Hyaluron Tint Tinta Sérum labial – 601 Worth It L'Oréal Paris",
-  "precio": 11490,
+  "precio": 8690,
   "avisado": null
  },
  "falabella-80650478": {
@@ -24346,7 +24346,7 @@
  },
  "falabella-80078202": {
   "nombre": "Labial Super Stay Teddy Tint Kneehigh",
-  "precio": 10590,
+  "precio": 6890,
   "avisado": null
  },
  "falabella-prod5420192": {
@@ -24391,13 +24391,13 @@
  },
  "falabella-80078230": {
   "nombre": "Labial Super Stay Teddy Tint Mascara Tear",
-  "precio": 10590,
+  "precio": 6890,
   "avisado": null
  },
  "falabella-50218602": {
   "nombre": "Brillo Labial de Lip Lifter Gloss Tono Topaz Deslumbrante",
-  "precio": 7890,
-  "avisado": null
+  "precio": 4390,
+  "avisado": 4390
  },
  "falabella-80067763": {
   "nombre": "Labial Macximal Silky Matte Lipstick Cosmetics",
@@ -24406,8 +24406,8 @@
  },
  "falabella-50218600": {
   "nombre": "Brillo Labial de Lip Lifter Gloss Tono Petal 4.8 g",
-  "precio": 7890,
-  "avisado": null
+  "precio": 4390,
+  "avisado": 4390
  },
  "falabella-prod14180099": {
   "nombre": "Labial Matte Cosmetics",
@@ -24436,7 +24436,7 @@
  },
  "falabella-50317761": {
   "nombre": "Labial Larga Duracion Infallible Le Matte Resistance - 420 Le Rouge Paris L´Oréal Paris",
-  "precio": 10990,
+  "precio": 8290,
   "avisado": null
  },
  "falabella-80650482": {
@@ -24466,12 +24466,12 @@
  },
  "falabella-50274949": {
   "nombre": "Labial Líquido NY Super Stay Vinyl Ink Tono Punchy",
-  "precio": 10990,
+  "precio": 7190,
   "avisado": null
  },
  "falabella-50274950": {
   "nombre": "Labial Líquido NY Super Stay Vinyl Ink Tono Peppy",
-  "precio": 10990,
+  "precio": 7190,
   "avisado": null
  },
  "falabella-prod5690022": {
@@ -24481,7 +24481,7 @@
  },
  "falabella-15603025": {
   "nombre": "Labial Super Stay Matte Ink 340 Exhilarator",
-  "precio": 9490,
+  "precio": 6690,
   "avisado": null
  },
  "falabella-50162591": {
@@ -24496,27 +24496,27 @@
  },
  "falabella-50218601": {
   "nombre": "Brillo labial Lip Lifter Gloss - Reef",
-  "precio": 7890,
-  "avisado": null
+  "precio": 4390,
+  "avisado": 4390
  },
  "falabella-prod11150012": {
   "nombre": "Labial Líquido",
-  "precio": 9490,
+  "precio": 6690,
   "avisado": null
  },
  "falabella-7243906": {
   "nombre": "Labial Larga Duración Superstay Matte Ink City 112 Composer",
-  "precio": 9490,
+  "precio": 6690,
   "avisado": null
  },
  "falabella-80671676": {
   "nombre": "Mny Lifter Glaze Cherry Swirl",
-  "precio": 6990,
+  "precio": 5290,
   "avisado": null
  },
  "falabella-50162597": {
   "nombre": "Labial larga duración Super Stay Vinyl Ink Larga Duracion Cheeky",
-  "precio": 10990,
+  "precio": 7190,
   "avisado": null
  },
  "falabella-80144257": {
@@ -24551,7 +24551,7 @@
  },
  "falabella-50317759": {
   "nombre": "Infallible Le Matte Resistance - 240 Road Tripping",
-  "precio": 10990,
+  "precio": 8290,
   "avisado": null
  },
  "falabella-80836933": {
@@ -24571,7 +24571,7 @@
  },
  "falabella-80671684": {
   "nombre": "Mny Lifter Glaze Rose Bite",
-  "precio": 6990,
+  "precio": 5290,
   "avisado": null
  },
  "falabella-prod109863303": {
@@ -24581,7 +24581,7 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 17990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-50410686": {
@@ -25101,7 +25101,7 @@
  },
  "falabella-7166697": {
   "nombre": "Labial Larga Duración Superstay Matte Ink Nudes 70 Amazonian",
-  "precio": 9490,
+  "precio": 6690,
   "avisado": null
  },
  "falabella-80682527": {
@@ -25201,7 +25201,7 @@
  },
  "falabella-80078198": {
   "nombre": "Labial Super Stay Teddy Tint Skinny Dip",
-  "precio": 10590,
+  "precio": 6890,
   "avisado": null
  },
  "falabella-50239872": {
@@ -25231,12 +25231,12 @@
  },
  "falabella-50162599": {
   "nombre": "Labial Super Stay Vinyl Ink Larga Duracion Lippi",
-  "precio": 10990,
+  "precio": 7190,
   "avisado": null
  },
  "falabella-50162590": {
   "nombre": "Labial Super Stay Vinyl Ink Larga Duracion Unrivaled",
-  "precio": 10990,
+  "precio": 7190,
   "avisado": null
  },
  "falabella-80730249": {
@@ -25256,8 +25256,8 @@
  },
  "falabella-50218597": {
   "nombre": "Brillo Labial de Lip Lifter Gloss Pearl Hidratante",
-  "precio": 7890,
-  "avisado": null
+  "precio": 4390,
+  "avisado": 4390
  },
  "falabella-7166681": {
   "nombre": "Labial Larga Duración Superstay Matte Ink Nudes 65 Seductress",
@@ -25266,7 +25266,7 @@
  },
  "falabella-7166680": {
   "nombre": "Labial Larga Duración Superstay Matte Ink Nudes 80 Ruller",
-  "precio": 9490,
+  "precio": 6690,
   "avisado": null
  },
  "falabella-80682462": {
@@ -25311,17 +25311,17 @@
  },
  "falabella-50403320": {
   "nombre": "Máscara De Pestañas Panorama - Black Waterproof L´Oréal Paris",
-  "precio": 15190,
+  "precio": 11390,
   "avisado": null
  },
  "falabella-50066296": {
   "nombre": "Máscara De Pestañas Sensational Sky High Waterproof",
-  "precio": 14190,
+  "precio": 10690,
   "avisado": null
  },
  "falabella-80795206": {
   "nombre": "Máscara de Pestañas a Prueba de Agua Lash Sensational Body, Very Black",
-  "precio": 13990,
+  "precio": 10490,
   "avisado": null
  },
  "falabella-50180874": {
@@ -25331,7 +25331,7 @@
  },
  "falabella-80013768": {
   "nombre": "Máscara De Pestañas Lash Sensational Firework Waterproof",
-  "precio": 13990,
+  "precio": 9090,
   "avisado": null
  },
  "falabella-881608118": {
@@ -25346,7 +25346,7 @@
  },
  "falabella-50334685": {
   "nombre": "Máscara De Pestañas Falsies Surreal Extensions Overload -Wsh",
-  "precio": 13990,
+  "precio": 9090,
   "avisado": null
  },
  "falabella-6877921": {
@@ -25366,7 +25366,7 @@
  },
  "falabella-50239876": {
   "nombre": "Máscara De Pestañas Telescopic Lift - Black Waterproof",
-  "precio": 13990,
+  "precio": 10490,
   "avisado": null
  },
  "falabella-3628713": {
@@ -25396,7 +25396,7 @@
  },
  "falabella-8580972": {
   "nombre": "Máscara de Pestañas de Falsies Lash Lift Waterproof",
-  "precio": 11990,
+  "precio": 8990,
   "avisado": null
  },
  "falabella-4833757": {
@@ -25406,7 +25406,7 @@
  },
  "falabella-50403321": {
   "nombre": "Máscara de Pestañas de L'Oréal Paris Panorama Black Washable",
-  "precio": 15190,
+  "precio": 11390,
   "avisado": null
  },
  "falabella-6705711": {
@@ -25416,22 +25416,22 @@
  },
  "falabella-80078226": {
   "nombre": "Máscara De Pestañas Paradise Big Deal Wtp 9,5Ml L'Oréal Paris",
-  "precio": 15190,
+  "precio": 11390,
   "avisado": null
  },
  "falabella-80671665": {
   "nombre": "Colossal Bubble Wsh Very Black",
-  "precio": 12190,
+  "precio": 9190,
   "avisado": null
  },
  "falabella-50334684": {
   "nombre": "Máscara De Pestañas Falsies Surreal Extensions Overload -Wtp",
-  "precio": 13990,
+  "precio": 10490,
   "avisado": null
  },
  "falabella-50066295": {
   "nombre": "Máscara de Pestañas de Lash Sky High Larga Duración",
-  "precio": 14190,
+  "precio": 10690,
   "avisado": null
  },
  "falabella-148387072": {
@@ -25441,12 +25441,12 @@
  },
  "falabella-6029460": {
   "nombre": "Máscara De Pestañas Voluminous Lash Paradise Waterproof Black",
-  "precio": 13990,
+  "precio": 10490,
   "avisado": null
  },
  "falabella-2892131": {
   "nombre": "Máscara de Pestañas Volum Express Falsies Waterproof",
-  "precio": 11990,
+  "precio": 8990,
   "avisado": null
  },
  "falabella-882561912": {
@@ -25466,12 +25466,12 @@
  },
  "falabella-80795210": {
   "nombre": "Máscara de Pestañas Lavable Lash Sensational Body, Very Black",
-  "precio": 13990,
+  "precio": 10490,
   "avisado": null
  },
  "falabella-80671693": {
   "nombre": "Colossal Bubble Wtp Very Black",
-  "precio": 12190,
+  "precio": 9190,
   "avisado": null
  },
  "falabella-154041783": {
@@ -27201,7 +27201,7 @@
  },
  "falabella-7019026": {
   "nombre": "Crema Hidratante 454 gr",
-  "precio": 10990,
+  "precio": 11490,
   "avisado": null
  },
  "falabella-7115070": {
@@ -27276,7 +27276,7 @@
  },
  "falabella-13208250": {
   "nombre": "Crema Facial Antimanchas Express Aclara Spf 30 50 Ml",
-  "precio": 8490,
+  "precio": 5590,
   "avisado": null
  },
  "falabella-7315167": {
@@ -27291,7 +27291,7 @@
  },
  "falabella-145173598": {
   "nombre": "Crema Facial Antiarrugas 55+ Revitalizante 50ml",
-  "precio": 5135,
+  "precio": 6716,
   "avisado": null
  },
  "falabella-144034208": {
@@ -27301,7 +27301,7 @@
  },
  "falabella-144033082": {
   "nombre": "Crema Facial Hidratante Activa Día FPS15 50ml",
-  "precio": 4455,
+  "precio": 5827,
   "avisado": null
  },
  "falabella-80865610": {
@@ -27381,7 +27381,7 @@
  },
  "falabella-50162587": {
   "nombre": "Crema Gel de L'Oreal Oil Control Revitalift 50ml",
-  "precio": 14390,
+  "precio": 10090,
   "avisado": null
  },
  "falabella-3913805": {
@@ -27461,7 +27461,7 @@
  },
  "falabella-50173320": {
   "nombre": "Crema Hidratante Skin Active Express Aclara Vitamina C 30ml",
-  "precio": 8490,
+  "precio": 5590,
   "avisado": null
  },
  "falabella-80128937": {
@@ -27981,12 +27981,12 @@
  },
  "falabella-80841851": {
   "nombre": "Acniben® CC+ Cream Medium – Crema con color SPF 30",
-  "precio": 14690,
+  "precio": 14990,
   "avisado": null
  },
  "falabella-80841850": {
   "nombre": "Acniben® CC+ Cream Light – Crema con color SPF 30",
-  "precio": 14690,
+  "precio": 14990,
   "avisado": null
  },
  "falabella-157783575": {
@@ -28031,7 +28031,7 @@
  },
  "falabella-154862809": {
   "nombre": "PDRN Capsule Cream - Crema Facial",
-  "precio": 39990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-154862933": {
@@ -28046,7 +28046,7 @@
  },
  "falabella-113981338": {
   "nombre": "Crema Facial Con Acido Hialuronico",
-  "precio": 22990,
+  "precio": 16990,
   "avisado": null
  },
  "falabella-146884297": {
@@ -28071,7 +28071,7 @@
  },
  "falabella-157173650": {
   "nombre": "Eqqualberry Vitamin Illuminating Cream - Crema Facial-Coreana",
-  "precio": 39990,
+  "precio": 27990,
   "avisado": null
  },
  "falabella-7019024": {
@@ -28106,7 +28106,7 @@
  },
  "falabella-80530700": {
   "nombre": "Woman Body Oil 100 ml",
-  "precio": 10990,
+  "precio": 13190,
   "avisado": null
  },
  "falabella-159901382": {
@@ -28136,7 +28136,7 @@
  },
  "falabella-155745171": {
   "nombre": "Crema Facial y Corporal Hidratante de Niacinamida y Ceramidas",
-  "precio": 34990,
+  "precio": 27990,
   "avisado": null
  },
  "falabella-148446730": {
@@ -28151,7 +28151,7 @@
  },
  "falabella-147862137": {
   "nombre": "Crema Facial Antienvejecimiento con Baba de Caracol",
-  "precio": 29990,
+  "precio": 18990,
   "avisado": null
  },
  "falabella-157893745": {
@@ -28186,7 +28186,7 @@
  },
  "falabella-50386965": {
   "nombre": "Sérum Anti Manchas Mela B3 30 Ml",
-  "precio": 23990,
+  "precio": 25690,
   "avisado": null
  },
  "falabella-140444486": {
@@ -28296,12 +28296,12 @@
  },
  "falabella-80627247": {
   "nombre": "Revitalift Laser Sérum Triple Acción L'Oréal Paris",
-  "precio": 18990,
+  "precio": 13290,
   "avisado": null
  },
  "falabella-8458618": {
   "nombre": "Sérum L'Oréal Revitalift Ácido Hialurónico Antiedad 30ml Hidratante",
-  "precio": 14390,
+  "precio": 10090,
   "avisado": null
  },
  "falabella-80123404": {
@@ -28311,7 +28311,7 @@
  },
  "falabella-50279196": {
   "nombre": "Sérum Express Aclara Anti Imperfecciones Antimanchas 30ml",
-  "precio": 10490,
+  "precio": 7390,
   "avisado": null
  },
  "falabella-14946789": {
@@ -28831,7 +28831,7 @@
  },
  "falabella-145052795": {
   "nombre": "Sérums Soondy Centella Asiatica Essence",
-  "precio": 29185,
+  "precio": 44900,
   "avisado": null
  },
  "falabella-150753070": {
@@ -29341,7 +29341,7 @@
  },
  "falabella-80526941": {
   "nombre": "Parlante Bluetooth Onyx 9 Gris",
-  "precio": 139990,
+  "precio": 159990,
   "avisado": null
  },
  "falabella-144410199": {
@@ -29351,17 +29351,17 @@
  },
  "falabella-80526942": {
   "nombre": "Parlante Bluetooth Charge 6",
-  "precio": 129990,
+  "precio": 139990,
   "avisado": null
  },
  "falabella-80726603": {
   "nombre": "Parlante Bluetooth Grip",
-  "precio": 44990,
+  "precio": 46990,
   "avisado": null
  },
  "falabella-80669946": {
   "nombre": "Parlante Bluetooth Boombox 4",
-  "precio": 339990,
+  "precio": 349990,
   "avisado": null
  },
  "falabella-17188061": {
@@ -29391,7 +29391,7 @@
  },
  "falabella-17452894": {
   "nombre": "Parlante Hi-Fi Era 300",
-  "precio": 479990,
+  "precio": 484990,
   "avisado": null
  },
  "falabella-17285688": {
@@ -29541,7 +29541,7 @@
  },
  "falabella-80725380": {
   "nombre": "Parlante Era 100 SL",
-  "precio": 179990,
+  "precio": 174990,
   "avisado": null
  },
  "falabella-153717053": {
@@ -29746,7 +29746,7 @@
  },
  "falabella-151908731": {
   "nombre": "Parlante Grip Azul",
-  "precio": 39990,
+  "precio": 76990,
   "avisado": null
  },
  "falabella-154971772": {
@@ -29851,7 +29851,7 @@
  },
  "falabella-17193282": {
   "nombre": "Parlante Bluetooth Inalambrico Ult Tower 10",
-  "precio": 649990,
+  "precio": 669990,
   "avisado": null
  },
  "falabella-151450266": {
@@ -29866,7 +29866,7 @@
  },
  "falabella-151908739": {
   "nombre": "Parlante Grip Negro",
-  "precio": 39990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-143053868": {
@@ -29991,12 +29991,12 @@
  },
  "falabella-80505635": {
   "nombre": "Parlante Bluetooth Bounce Amexlbk",
-  "precio": 109990,
+  "precio": 119990,
   "avisado": null
  },
  "falabella-80541043": {
   "nombre": "Parlante Bluetooth Inalambrico Ult Tower 9Ac",
-  "precio": 459990,
+  "precio": 479990,
   "avisado": null
  },
  "falabella-80680465": {
@@ -31021,7 +31021,7 @@
  },
  "falabella-132016465": {
   "nombre": "Velador 1 Cajón(es) 1 Cajones 34x54x30 cm Blanco",
-  "precio": 25990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-142115544": {
@@ -31241,7 +31241,7 @@
  },
  "falabella-110464384": {
   "nombre": "Velador 1 Puerta 1 Cajón 40x62x36 cm Blanco",
-  "precio": 64990,
+  "precio": 44990,
   "avisado": null
  },
  "falabella-158458852": {
@@ -31411,7 +31411,7 @@
  },
  "falabella-139297846": {
   "nombre": "Escritorio + Estante Santana Madera/Negro 100X130X45 Cm",
-  "precio": 99990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-135444284": {
@@ -31526,7 +31526,7 @@
  },
  "falabella-117733493": {
   "nombre": "Escritorio en L Esquinero Palermo Blanco 151.5x80x115 cm",
-  "precio": 89990,
+  "precio": 99990,
   "avisado": null
  },
  "falabella-146328680": {
@@ -31731,7 +31731,7 @@
  },
  "falabella-150698641": {
   "nombre": "Escritorio en L Axis Milan 151.5x76.5x116.5 cm",
-  "precio": 120990,
+  "precio": 124990,
   "avisado": null
  },
  "falabella-139923390": {
@@ -31936,7 +31936,7 @@
  },
  "falabella-110062310": {
   "nombre": "Escritorio Tripoli Negro 120x76x60 cm",
-  "precio": 99990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-121159728": {
@@ -32201,7 +32201,7 @@
  },
  "falabella-110051204": {
   "nombre": "Escritorio Canis 135x75,5x46,5 cm Blanco",
-  "precio": 64990,
+  "precio": 95990,
   "avisado": null
  },
  "falabella-122174646": {
@@ -32256,7 +32256,7 @@
  },
  "falabella-112825383": {
   "nombre": "Escritorio 2 repisas 123x53x80 cm blanco",
-  "precio": 99990,
+  "precio": 44990,
   "avisado": null
  },
  "falabella-151089012": {
@@ -33277,7 +33277,7 @@
  "falabella-124279812": {
   "nombre": "Mini Ventilador Portátil Recargable Jet 5 W Batería 4.000 mAh USB 4 Velocidades",
   "precio": 21990,
-  "avisado": 21990
+  "avisado": null
  },
  "falabella-159773300": {
   "nombre": "Ventilador Solar Recargable 6 Gdtimes + Panel + Ampollet",
@@ -34536,7 +34536,7 @@
  },
  "falabella-17649594": {
   "nombre": "Billetera Mediana Mini Abalorio Mujer",
-  "precio": 10990,
+  "precio": 19990,
   "avisado": null
  },
  "falabella-152202468": {
@@ -34551,7 +34551,7 @@
  },
  "falabella-17740268": {
   "nombre": "Aros Mujer",
-  "precio": 12900,
+  "precio": 8990,
   "avisado": null
  },
  "falabella-155103411": {
@@ -34566,22 +34566,22 @@
  },
  "falabella-17730429": {
   "nombre": "Collar Mujer",
-  "precio": 19900,
+  "precio": 13990,
   "avisado": null
  },
  "falabella-17636997": {
   "nombre": "Collar Mujer",
-  "precio": 14900,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-17740124": {
   "nombre": "Collar Mujer",
-  "precio": 16900,
+  "precio": 11990,
   "avisado": null
  },
  "falabella-17614652": {
   "nombre": "Collar Mujer",
-  "precio": 14900,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-154772312": {
@@ -34591,7 +34591,7 @@
  },
  "falabella-17467859": {
   "nombre": "Collar Mujer",
-  "precio": 19900,
+  "precio": 13990,
   "avisado": null
  },
  "falabella-17614740": {
@@ -35496,7 +35496,7 @@
  },
  "falabella-17740196": {
   "nombre": "Aros Mujer",
-  "precio": 9900,
+  "precio": 6990,
   "avisado": null
  },
  "falabella-140299729": {
@@ -35551,7 +35551,7 @@
  },
  "falabella-50162595": {
   "nombre": "Labial Líquido NY Super Stay Vinyl Ink Tono Coy Labios",
-  "precio": 10990,
+  "precio": 7190,
   "avisado": null
  },
  "falabella-152379655": {
@@ -35821,7 +35821,7 @@
  },
  "falabella-158239017": {
   "nombre": "Tapado Abierto Mujer Negro",
-  "precio": 27990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-155324278": {
@@ -36166,7 +36166,7 @@
  },
  "falabella-17614207": {
   "nombre": "Cartera Mujer",
-  "precio": 59900,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-17669309": {
@@ -36176,7 +36176,7 @@
  },
  "falabella-17614225": {
   "nombre": "Cartera Mujer",
-  "precio": 59900,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-152389021": {
@@ -37446,7 +37446,7 @@
  },
  "falabella-155373383": {
   "nombre": "Cartera Mujer",
-  "precio": 24990,
+  "precio": 36990,
   "avisado": null
  },
  "falabella-158019589": {
@@ -37456,7 +37456,7 @@
  },
  "falabella-17669162": {
   "nombre": "Cartera Mujer",
-  "precio": 64900,
+  "precio": 38990,
   "avisado": null
  },
  "falabella-148618735": {
@@ -37491,7 +37491,7 @@
  },
  "falabella-142194435": {
   "nombre": "Tote Victoria Nude Essentials",
-  "precio": 21990,
+  "precio": 36990,
   "avisado": null
  },
  "falabella-148618715": {
@@ -37651,7 +37651,7 @@
  },
  "falabella-152376035": {
   "nombre": "Redmi Buds 8 Pro Audífonos Bluetooth In-Ear Inalámbricos Cancelación Active de Ruido Azul",
-  "precio": 66990,
+  "precio": 61990,
   "avisado": null
  },
  "falabella-80704484": {
@@ -37861,7 +37861,7 @@
  },
  "falabella-80121569": {
   "nombre": "Labial Afterglow Sensual Shine Lipstick",
-  "precio": 23990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-113405841": {
@@ -37917,7 +37917,7 @@
  "falabella-155894134": {
   "nombre": "Casaca Entallada Denim Beige Mujer",
   "precio": 21990,
-  "avisado": 21990
+  "avisado": null
  },
  "falabella-149432036": {
   "nombre": "Blazer Mujer Lino",
@@ -38206,7 +38206,7 @@
  },
  "falabella-152599787": {
   "nombre": "Zapatillas Padel Speed Mujer",
-  "precio": 59990,
+  "precio": 47990,
   "avisado": null
  },
  "falabella-160207211": {
@@ -38661,7 +38661,7 @@
  },
  "falabella-17730443": {
   "nombre": "Aros Mujer",
-  "precio": 14900,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-157533788": {
@@ -38731,7 +38731,7 @@
  },
  "falabella-113213544": {
   "nombre": "Velador 2 Cajón(es) Concept Duna 45x57x34.8 cm Wengue",
-  "precio": 79990,
+  "precio": 89990,
   "avisado": null
  },
  "falabella-117081867": {
@@ -39251,7 +39251,7 @@
  },
  "falabella-126795445": {
   "nombre": "Crema Facial Antiedad Vitamina C Ácido Hialurónico",
-  "precio": 23990,
+  "precio": 18990,
   "avisado": null
  },
  "falabella-143716945": {
@@ -39406,7 +39406,7 @@
  },
  "falabella-159369445": {
   "nombre": "Chaqueta Mujer Café",
-  "precio": 45490,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-154464176": {
@@ -39466,7 +39466,7 @@
  },
  "falabella-17690672": {
   "nombre": "Billetera Pequeña Textura Mujer",
-  "precio": 12990,
+  "precio": 19990,
   "avisado": null
  },
  "falabella-157283457": {
@@ -39616,7 +39616,7 @@
  },
  "falabella-17636977": {
   "nombre": "Cartera Mujer",
-  "precio": 64900,
+  "precio": 31990,
   "avisado": null
  },
  "falabella-156958473": {
@@ -39997,7 +39997,7 @@
  "falabella-155894150": {
   "nombre": "Casaca con Cuello Cotelé Denim Azul Mujer",
   "precio": 21990,
-  "avisado": 21990
+  "avisado": null
  },
  "falabella-80707498": {
   "nombre": "Chaqueta Pluma Nuptse Mujer",
@@ -40251,7 +40251,7 @@
  },
  "falabella-14530500": {
   "nombre": "Charm Sol, Estrellas Y Luna En Filigrana Mujer",
-  "precio": 23800,
+  "precio": 34000,
   "avisado": null
  },
  "falabella-148387090": {
@@ -41391,7 +41391,7 @@
  },
  "falabella-17614209": {
   "nombre": "Cartera Mujer",
-  "precio": 54900,
+  "precio": 37990,
   "avisado": null
  },
  "falabella-883925540": {
@@ -41726,7 +41726,7 @@
  },
  "falabella-157072176": {
   "nombre": "Zapatillas Vapor Lite 3 Rosado Unisex adulto",
-  "precio": 89990,
+  "precio": 58990,
   "avisado": null
  },
  "falabella-152547015": {
@@ -41736,7 +41736,7 @@
  },
  "falabella-152597116": {
   "nombre": "Zapatillas Padel Speed Mujer",
-  "precio": 59990,
+  "precio": 47990,
   "avisado": null
  },
  "falabella-158466867": {
@@ -42711,7 +42711,7 @@
  },
  "falabella-150173124": {
   "nombre": "Tote Michigan Black",
-  "precio": 36990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-80835575": {
@@ -42726,12 +42726,12 @@
  },
  "falabella-148629464": {
   "nombre": "Tote Victoria Black Mini Essentials",
-  "precio": 22990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-152385138": {
   "nombre": "Tote Victoria Marine Mini Essentials",
-  "precio": 20990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-142387265": {
@@ -42886,7 +42886,7 @@
  },
  "falabella-152376043": {
   "nombre": "REDMI Buds 8 Pro Audífonos Bluetooth In-Ear Inalámbricos Cancelación Active de Ruido Negro Obsidiana",
-  "precio": 66990,
+  "precio": 61990,
   "avisado": null
  },
  "falabella-80746282": {
@@ -43086,7 +43086,7 @@
  },
  "falabella-143774540": {
   "nombre": "Zapatilla Urbana Mujer Grand Court Alpha 00s Cuero",
-  "precio": 39990,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-141105550": {
@@ -43751,7 +43751,7 @@
  },
  "falabella-50162596": {
   "nombre": "Labial Super Stay Vinyl Ink Larga Duracion Witty",
-  "precio": 10990,
+  "precio": 7190,
   "avisado": null
  },
  "falabella-158497798": {
@@ -43916,8 +43916,8 @@
  },
  "falabella-156199372": {
   "nombre": "Blazer Un Botón Mujer Beige",
-  "precio": 41990,
-  "avisado": null
+  "precio": 21990,
+  "avisado": 21990
  },
  "falabella-80833272": {
   "nombre": "Carna Base Zapatilla Urbana Mujer Cuero Blanco",
@@ -44296,7 +44296,7 @@
  },
  "falabella-143774483": {
   "nombre": "Zapatillas Tekwen Mujer",
-  "precio": 29990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-157894511": {
@@ -44371,7 +44371,7 @@
  },
  "falabella-80614186": {
   "nombre": "Aros Mujer",
-  "precio": 151200,
+  "precio": 235000,
   "avisado": null
  },
  "falabella-80852186": {
@@ -44601,7 +44601,7 @@
  },
  "falabella-146719362": {
   "nombre": "Lámpara colgante Nala 1l E27 nat/negro",
-  "precio": 14990,
+  "precio": 19990,
   "avisado": null
  },
  "falabella-157153282": {
@@ -44781,7 +44781,7 @@
  },
  "falabella-7243901": {
   "nombre": "Superstay Matte Ink City 12O Artist",
-  "precio": 9490,
+  "precio": 6690,
   "avisado": null
  },
  "falabella-116922766": {
@@ -44821,7 +44821,7 @@
  },
  "falabella-132160203": {
   "nombre": "Zapatillas X_PLR Path",
-  "precio": 24990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-130490805": {
@@ -44872,6 +44872,171 @@
  "falabella-123032186": {
   "nombre": "Ventilador Pedestal 16\" Con Control Remoto V16p6r",
   "precio": 48990,
+  "avisado": null
+ },
+ "falabella-151544241": {
+  "nombre": "Jeans Elasticado Para Mujer - Pantalon Wide Leg Tiro Alto Con Cinturon",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-160278314": {
+  "nombre": "Jeans Elasticado De Algodon - Pantalon Wide Leg Tiro Alto Para Mujer",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-160276527": {
+  "nombre": "Jeans Elasticado Para Mujer Diseño Rasgado - Pantalon Tipo Skinny",
+  "precio": 20990,
+  "avisado": null
+ },
+ "falabella-160282954": {
+  "nombre": "Jeans Elasticado De Algodon Para Mujer - Pantalon Flare - Tiro Alto",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-156825469": {
+  "nombre": "Gilet Mujer",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-156907197": {
+  "nombre": "Gilet Mujer",
+  "precio": 22390,
+  "avisado": null
+ },
+ "falabella-156831800": {
+  "nombre": "Gilet Mujer",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-150853598": {
+  "nombre": "Zapatilla Mujer Mayo Negro",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-144621352": {
+  "nombre": "ZAPATILLA MUJER CENIZA NEGRO",
+  "precio": 19800,
+  "avisado": null
+ },
+ "falabella-80795128": {
+  "nombre": "Zapatilla Urbana Mujer Camel",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-80795119": {
+  "nombre": "Zapatilla Urbana Mujer Blanco",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-159555223": {
+  "nombre": "Zapatillas Mujer Venture Runner Blancas CK2948111",
+  "precio": 79990,
+  "avisado": null
+ },
+ "falabella-144799797": {
+  "nombre": "Mochila Mujer Ecocuero Mediana",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-157435111": {
+  "nombre": "Billetera naira pequeña café",
+  "precio": 10990,
+  "avisado": null
+ },
+ "falabella-159394256": {
+  "nombre": "Aros Mujer Essential",
+  "precio": 124990,
+  "avisado": null
+ },
+ "falabella-151859378": {
+  "nombre": "VELA VIDRIO COLORES 7CM ARO",
+  "precio": 2790,
+  "avisado": null
+ },
+ "falabella-153851249": {
+  "nombre": "Aros Mujer Magic",
+  "precio": 94990,
+  "avisado": null
+ },
+ "falabella-157975562": {
+  "nombre": "Collar Mujer Dancing Swan",
+  "precio": 189990,
+  "avisado": null
+ },
+ "falabella-142374995": {
+  "nombre": "Lámpara de pared moderna estilo cristal metálica - Dorado",
+  "precio": 38990,
+  "avisado": null
+ },
+ "falabella-143953479": {
+  "nombre": "Lip shimmer-peonía-paquete de 3-burts bees-009oz",
+  "precio": 33990,
+  "avisado": null
+ },
+ "falabella-160224739": {
+  "nombre": "Nat Labial Líquido Mate Cipi",
+  "precio": 1316,
+  "avisado": null
+ },
+ "falabella-50070585": {
+  "nombre": "Máscara De Pestañas Macstack Mascara / Mini",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-80604817": {
+  "nombre": "Brown Explosive",
+  "precio": 5990,
+  "avisado": null
+ },
+ "falabella-159154410": {
+  "nombre": "Paleta de sombras de ojos Pin Point - 01 Melocotón más Coral de Colorgram 10 ml",
+  "precio": 37990,
+  "avisado": null
+ },
+ "falabella-146143642": {
+  "nombre": "Crema Facial Enriquecida Reafirmante Antiedad 50 Ml",
+  "precio": 100990,
+  "avisado": null
+ },
+ "falabella-155789495": {
+  "nombre": "Crema para el Contorno de Ojos Reafirmante Cellmazing",
+  "precio": 20720,
+  "avisado": null
+ },
+ "falabella-148446564": {
+  "nombre": "Sérum facial Age Bright Clearing Serum",
+  "precio": 89990,
+  "avisado": null
+ },
+ "falabella-144267558": {
+  "nombre": "Audifono Inalambrico Pulse Elite para PS5 Negro",
+  "precio": 119990,
+  "avisado": null
+ },
+ "falabella-17452892": {
+  "nombre": "Parlante Hi-Fi Era 100",
+  "precio": 224990,
+  "avisado": null
+ },
+ "falabella-113763564": {
+  "nombre": "Velador John Negro Form",
+  "precio": 89900,
+  "avisado": null
+ },
+ "falabella-149089004": {
+  "nombre": "Velador 2 Cajón(es) Luna 54x56x45 cm Vainilla",
+  "precio": 79990,
+  "avisado": null
+ },
+ "falabella-156994815": {
+  "nombre": "Escritorio Ciriaca Forma L Con Bolsillo Y Estantes Laterales",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-158109405": {
+  "nombre": "Escritorio Gamer PC 9424 120 cm Negro/Azul 120x54x76 cm",
+  "precio": 55199,
   "avisado": null
  }
 }
