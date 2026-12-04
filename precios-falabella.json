@@ -15731,7 +15731,7 @@
  },
  "falabella-146469351": {
   "nombre": "Bolso Mujer Cuero PU",
-  "precio": 8990,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-883839482": {
@@ -16261,7 +16261,7 @@
  },
  "falabella-139816291": {
   "nombre": "Bolso Mujer",
-  "precio": 29990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-17018759": {
@@ -23461,7 +23461,7 @@
  },
  "falabella-140913867": {
   "nombre": "Base de maquillaje cushion Tir Tir 17N Vanilla",
-  "precio": 27920,
+  "precio": 34900,
   "avisado": null
  },
  "falabella-151659033": {
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara De Pestañas Hidratante",
+  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
   "precio": 13591,
   "avisado": null
  },
@@ -27766,7 +27766,7 @@
  },
  "falabella-132930230": {
   "nombre": "Crema Facial Antiarrugas 200 GR",
-  "precio": 8990,
+  "precio": 7390,
   "avisado": null
  },
  "falabella-132930402": {
@@ -29331,7 +29331,7 @@
  },
  "falabella-146398398": {
   "nombre": "Audifonos Bluetooth Inalámbricos Air500 Negros 30 hrs",
-  "precio": 9990,
+  "precio": 10990,
   "avisado": null
  },
  "falabella-149156941": {
@@ -32376,7 +32376,7 @@
  },
  "falabella-158304221": {
   "nombre": "Ventilador de Torre Silencioso Sin Aspas Wifi 102 cm Nordan",
-  "precio": 99990,
+  "precio": 109990,
   "avisado": null
  },
  "falabella-149778183": {
@@ -35331,7 +35331,7 @@
  },
  "falabella-154490855": {
   "nombre": "Zapatilla Mujer Runfalcon 6",
-  "precio": 36990,
+  "precio": 40990,
   "avisado": null
  },
  "falabella-80764832": {
@@ -35766,7 +35766,7 @@
  },
  "falabella-149676956": {
   "nombre": "Ventilador Escritorio Silencioso 4velocidades Thor Flex Ifan",
-  "precio": 38690,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-150772606": {
@@ -39240,7 +39240,7 @@
   "avisado": null
  },
  "falabella-148387074": {
-  "nombre": "Máscara De Pestañas Crystal Gel Prosa",
+  "nombre": "Rimel Mascara Para Pestañas Transparente Crystal Gel Prosa",
   "precio": 13591,
   "avisado": null
  },
@@ -51901,7 +51901,7 @@
  },
  "falabella-110448053": {
   "nombre": "Sérum Facial Hidratante Intenso Ceramidas 30ml..-",
-  "precio": 24990,
+  "precio": 17490,
   "avisado": null
  },
  "falabella-80725295": {
@@ -56107,6 +56107,46 @@
  "falabella-151497818": {
   "nombre": "Secador De Pelo Profesional 5000w Potencia Y Estilo Plateado",
   "precio": 15790,
+  "avisado": null
+ },
+ "falabella-883931079": {
+  "nombre": "Cartera Tote Mujer",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-17669190": {
+  "nombre": "Cartera Mujer",
+  "precio": 59900,
+  "avisado": null
+ },
+ "falabella-130754886": {
+  "nombre": "Collar Cadena Hombre Acero Inoxidable Grumet 3mm 50cm 60cm",
+  "precio": 10990,
+  "avisado": null
+ },
+ "falabella-142671047": {
+  "nombre": "Serum Facial Anti-envejecimiento & Colageno 30 ml",
+  "precio": 4790,
+  "avisado": null
+ },
+ "falabella-132930412": {
+  "nombre": "Gold Lift Serúm Facial 27 ML",
+  "precio": 17490,
+  "avisado": null
+ },
+ "falabella-158601521": {
+  "nombre": "Serum - PDRN Pink Peptide Serum [30ml]",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-140993440": {
+  "nombre": "Pack 2 Veladores Wood Claro (Mesa de Noche)",
+  "precio": 119990,
+  "avisado": null
+ },
+ "falabella-127989328": {
+  "nombre": "Kit plancha 25mm y secador 1850w celeste Babylisspro",
+  "precio": 108590,
   "avisado": null
  }
 }
