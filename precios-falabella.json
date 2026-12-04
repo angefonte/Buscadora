@@ -2596,7 +2596,7 @@
  },
  "falabella-138719616": {
   "nombre": "Audífonos Redmi Buds 6 Play Pink",
-  "precio": 14990,
+  "precio": 11990,
   "avisado": null
  },
  "falabella-135615501": {
@@ -13646,7 +13646,7 @@
  },
  "falabella-159600153": {
   "nombre": "Zapatillas SL 72 de running",
-  "precio": 117990,
+  "precio": 110990,
   "avisado": null
  },
  "falabella-159596862": {
@@ -18181,7 +18181,7 @@
  },
  "falabella-80841400": {
   "nombre": "Mochila De Mujer Albury Sc7 Mediana Negra Mujer",
-  "precio": 26990,
+  "precio": 37990,
   "avisado": null
  },
  "falabella-150436007": {
@@ -36346,8 +36346,8 @@
  },
  "falabella-80665707": {
   "nombre": "Set Ojos Impactantes",
-  "precio": 17490,
-  "avisado": 17490
+  "precio": 34890,
+  "avisado": null
  },
  "falabella-148429932": {
   "nombre": "Pack Rimel Maxi Volumen 4 en 1 + Silicon Profesional Prosa",
@@ -50777,7 +50777,7 @@
  "falabella-17573404": {
   "nombre": "Jeans Straight Mujer",
   "precio": 11990,
-  "avisado": 11990
+  "avisado": null
  },
  "falabella-17724444": {
   "nombre": "Jeans 100% Algodón Mujer",
@@ -53172,6 +53172,26 @@
  "falabella-80865613": {
   "nombre": "Liftactiv Collagen Specialist 16 Set Sérum Navidad 2026",
   "precio": 49990,
+  "avisado": null
+ },
+ "falabella-146529064": {
+  "nombre": "Zapatillas Mujer Dc Court Graffik Plataforma Negro",
+  "precio": 69990,
+  "avisado": null
+ },
+ "falabella-145742176": {
+  "nombre": "Velador Con Cajones 3 Nivel 62x42x33",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-144460416": {
+  "nombre": "Secador Falco Italy Nano Titanium XL",
+  "precio": 209900,
+  "avisado": null
+ },
+ "falabella-143519739": {
+  "nombre": "Secador De Pelo 1 B7500UZ",
+  "precio": 159900,
   "avisado": null
  }
 }
