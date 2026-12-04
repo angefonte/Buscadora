@@ -11481,7 +11481,7 @@
  },
  "falabella-140433510": {
   "nombre": "Zapatillas Urbano Campus Unisex niño",
-  "precio": 45990,
+  "precio": 52990,
   "avisado": null
  },
  "falabella-157535184": {
@@ -13201,7 +13201,7 @@
  },
  "falabella-80649051": {
   "nombre": "Courtblock Bold Zapatilla Urbana Mujer Negro",
-  "precio": 35990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-80765156": {
@@ -22402,7 +22402,7 @@
  "falabella-883334385": {
   "nombre": "Espejo De Pared Redondo Decorativo",
   "precio": 24990,
-  "avisado": 24990
+  "avisado": null
  },
  "falabella-148200897": {
   "nombre": "Espejo Redondo Decorativo 60x60 cm Madera",
@@ -26381,7 +26381,7 @@
  },
  "falabella-152014344": {
   "nombre": "Privee Paleta de Sombras Rubor e Iluminador Nudes",
-  "precio": 11990,
+  "precio": 10790,
   "avisado": null
  },
  "falabella-155891703": {
@@ -35301,7 +35301,7 @@
  },
  "falabella-160230399": {
   "nombre": "Zapatilla Mujer Samba OG",
-  "precio": 71990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-140389051": {
@@ -38496,7 +38496,7 @@
  },
  "falabella-123317324": {
   "nombre": "Velador Flotante 1 Cajón - Gris 29.5x35.6x33.6 cm",
-  "precio": 63990,
+  "precio": 77990,
   "avisado": null
  },
  "falabella-140799860": {
@@ -55666,7 +55666,7 @@
  },
  "falabella-145435912": {
   "nombre": "Secador de Pelo SC8350",
-  "precio": 29990,
+  "precio": 22990,
   "avisado": null
  },
  "falabella-143309803": {
@@ -55998,5 +55998,80 @@
   "nombre": "Audífonos RM7 Pro Inalámbrico Blanco",
   "precio": 7990,
   "avisado": 7990
+ },
+ "falabella-80774449": {
+  "nombre": "Jeans Straight Tiro Medio Mujer",
+  "precio": 20990,
+  "avisado": null
+ },
+ "falabella-883839053": {
+  "nombre": "Vest Bordado Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-156199833": {
+  "nombre": "Blazer Un Botón Mujer Azul",
+  "precio": 41990,
+  "avisado": null
+ },
+ "falabella-155893018": {
+  "nombre": "Blazer Mujer",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-156199189": {
+  "nombre": "Blazer 1 Botón Bolsillos con Solapa Negro Mujer",
+  "precio": 41990,
+  "avisado": null
+ },
+ "falabella-156199246": {
+  "nombre": "Blazer 1 Botón Bolsillos con Solapa Rojo Mujer",
+  "precio": 41990,
+  "avisado": null
+ },
+ "falabella-158689306": {
+  "nombre": "Zapatillas Urbanas Unisex 574 Azules/Blanca",
+  "precio": 79990,
+  "avisado": null
+ },
+ "falabella-151875404": {
+  "nombre": "Zapatillas Urbanas Unisex 1906 R Multicolor",
+  "precio": 69990,
+  "avisado": null
+ },
+ "falabella-17283238": {
+  "nombre": "Cartera Mujer",
+  "precio": 49900,
+  "avisado": null
+ },
+ "falabella-883893474": {
+  "nombre": "Cartera 100% Cuero Mujer",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-17730266": {
+  "nombre": "Bolso Mujer",
+  "precio": 39900,
+  "avisado": null
+ },
+ "falabella-113070519": {
+  "nombre": "Aros Mujer Plata 925",
+  "precio": 15990,
+  "avisado": null
+ },
+ "falabella-110107058": {
+  "nombre": "Lámpara Mesa Touch HARLOW x38 cm",
+  "precio": 17990,
+  "avisado": null
+ },
+ "falabella-80650488": {
+  "nombre": "Labial Macximal Silky Matte/ Mini M·A·C",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-138466096": {
+  "nombre": "Ventilador Silent Coolwind Blanco Vp-1603bl",
+  "precio": 69990,
+  "avisado": null
  }
 }
