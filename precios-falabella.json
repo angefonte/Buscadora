@@ -10456,7 +10456,7 @@
  },
  "falabella-80766705": {
   "nombre": "Chaqueta Martina Marengo Mujer",
-  "precio": 69900,
+  "precio": 49000,
   "avisado": null
  },
  "falabella-883938939": {
@@ -26841,7 +26841,7 @@
  },
  "falabella-155892172": {
   "nombre": "Paleta de Sombras UCANBE 18 Colores Matte Shimmer",
-  "precio": 32990,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-145197795": {
@@ -39240,7 +39240,7 @@
   "avisado": null
  },
  "falabella-148387074": {
-  "nombre": "Máscara De Pestañas Crystal Gel Prosa",
+  "nombre": "Rimel Mascara Para Pestañas Transparente Crystal Gel Prosa",
   "precio": 15990,
   "avisado": null
  },
@@ -44696,7 +44696,7 @@
  },
  "falabella-146228866": {
   "nombre": "Zapatilla Mujer Urbano",
-  "precio": 23990,
+  "precio": 27990,
   "avisado": null
  },
  "falabella-136026924": {
@@ -48986,7 +48986,7 @@
  },
  "falabella-148753332": {
   "nombre": "Sérum Tensor Facial Algas + Colágeno Marino Novacell 30 ml",
-  "precio": 24490,
+  "precio": 19990,
   "avisado": null
  },
  "falabella-122201562": {
@@ -56857,6 +56857,11 @@
  "falabella-80849239": {
   "nombre": "Aros Mujer",
   "precio": 117000,
+  "avisado": null
+ },
+ "falabella-80614258": {
+  "nombre": "Aros Mujer",
+  "precio": 167000,
   "avisado": null
  }
 }
