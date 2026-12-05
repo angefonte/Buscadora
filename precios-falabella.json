@@ -11861,7 +11861,7 @@
  },
  "falabella-80673624": {
   "nombre": "204L Zapatilla Urbana Unisex Adulto Cuero Café",
-  "precio": 59990,
+  "precio": 99990,
   "avisado": null
  },
  "falabella-152500969": {
@@ -19805,7 +19805,7 @@
   "avisado": null
  },
  "falabella-157837527": {
-  "nombre": "Aros Tipo Aro de Plata 925 con Motivo Floral para Mujer",
+  "nombre": "Aros Mujer Plata 925",
   "precio": 99990,
   "avisado": null
  },
@@ -22481,7 +22481,7 @@
  },
  "falabella-148507892": {
   "nombre": "Espejo Decorativo Forma 70x70 cm Dorado",
-  "precio": 22490,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-141289050": {
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 24990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -27221,12 +27221,12 @@
  },
  "falabella-10099204": {
   "nombre": "Crema Antiedad Age Reverse Night Isdinceutics 50 gr",
-  "precio": 60990,
+  "precio": 42690,
   "avisado": null
  },
  "falabella-7390468": {
   "nombre": "Crema Facial Age Reverse Day 50 Ml",
-  "precio": 59990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-149931325": {
@@ -27311,7 +27311,7 @@
  },
  "falabella-150423801": {
   "nombre": "Crema Facial Coreana Hidratante Reafirmante 110ml",
-  "precio": 39490,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-6316161": {
@@ -27646,7 +27646,7 @@
  },
  "falabella-15603027": {
   "nombre": "Crema Hidratante Toleriane Dermallergo Contorno Ojos 20 Ml",
-  "precio": 17990,
+  "precio": 23990,
   "avisado": null
  },
  "falabella-123893514": {
@@ -39240,7 +39240,7 @@
   "avisado": null
  },
  "falabella-148387074": {
-  "nombre": "Rimel Mascara Para Pestañas Transparente Crystal Gel Prosa",
+  "nombre": "Máscara De Pestañas Crystal Gel Prosa",
   "precio": 15990,
   "avisado": null
  },
@@ -48371,7 +48371,7 @@
  },
  "falabella-14484220": {
   "nombre": "Fortalecedor de Uñas 2.5ml",
-  "precio": 19990,
+  "precio": 15790,
   "avisado": null
  },
  "falabella-80145326": {
@@ -50256,7 +50256,7 @@
  },
  "falabella-7390481": {
   "nombre": "Crema Corporal Piel Atopica Nutratopic Pro AMP Crema Emoliente 200ml",
-  "precio": 23990,
+  "precio": 16790,
   "avisado": null
  },
  "falabella-156862099": {
@@ -52066,7 +52066,7 @@
  },
  "falabella-159715610": {
   "nombre": "Zapatillas Copa Pure 2 Elite de fútbol para terreno firme",
-  "precio": 131990,
+  "precio": 180990,
   "avisado": null
  },
  "falabella-160195904": {
@@ -56598,5 +56598,35 @@
   "nombre": "Secador De Pelo 1800w Uso Profesional Mod18187",
   "precio": 17890,
   "avisado": 17890
+ },
+ "falabella-122114959": {
+  "nombre": "Set De Collar Y Aros Para Dama Dorado",
+  "precio": 12990,
+  "avisado": null
+ },
+ "falabella-50386966": {
+  "nombre": "Mela B3 Spf30 Crema Anti-Manchas 40Ml",
+  "precio": 37990,
+  "avisado": null
+ },
+ "falabella-6316237": {
+  "nombre": "Crema Antiedad Liftactiv Supreme Noche 50 ml",
+  "precio": 43490,
+  "avisado": null
+ },
+ "falabella-80019672": {
+  "nombre": "Crema Pro Descamación Toleriane Kerium Concentrado 40 Ml",
+  "precio": 25990,
+  "avisado": null
+ },
+ "falabella-6316259": {
+  "nombre": "Tratamiento Facial Hombre Hidratante Hydra Mag C+ 50 Ml",
+  "precio": 35990,
+  "avisado": null
+ },
+ "falabella-15351599": {
+  "nombre": "Serum Reparador Minéral 89 Probiotic Fractions 30 Ml",
+  "precio": 43990,
+  "avisado": null
  }
 }
