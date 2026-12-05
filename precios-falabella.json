@@ -10031,7 +10031,7 @@
  },
  "falabella-150286351": {
   "nombre": "Chaqueta Mujer",
-  "precio": 35990,
+  "precio": 44990,
   "avisado": null
  },
  "falabella-143328650": {
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
+  "nombre": "Mascara De Pestañas Hidratante",
   "precio": 15990,
   "avisado": null
  },
@@ -33867,7 +33867,7 @@
  "falabella-17205492": {
   "nombre": "Secador De Pelo Sapphire Luxee 2200 Watts",
   "precio": 19990,
-  "avisado": 19990
+  "avisado": null
  },
  "falabella-151705323": {
   "nombre": "Secador de Alta Potencia 5 en 1 con Función de Succión",
@@ -36351,7 +36351,7 @@
  },
  "falabella-148429932": {
   "nombre": "Pack Rimel Maxi Volumen 4 en 1 + Silicon Profesional Prosa",
-  "precio": 25592,
+  "precio": 31990,
   "avisado": null
  },
  "falabella-145349339": {
@@ -38791,7 +38791,7 @@
  },
  "falabella-80113031": {
   "nombre": "Sérum Facial Antiedad Age Absolu B 30 Ml",
-  "precio": 30590,
+  "precio": 50990,
   "avisado": null
  },
  "falabella-80113022": {
@@ -51291,7 +51291,7 @@
  },
  "falabella-152379649": {
   "nombre": "Pack x 2 Rimel Para Pestañas Profesional Silicon Cafe Prosa",
-  "precio": 25592,
+  "precio": 31990,
   "avisado": null
  },
  "falabella-152379560": {
@@ -56252,6 +56252,21 @@
  "falabella-150798902": {
   "nombre": "Ventilador De Pie TH-16BNP Gris Oscilante 50W 145 cm",
   "precio": 69990,
+  "avisado": null
+ },
+ "falabella-125257732": {
+  "nombre": "Aros Flor Margarita Plateados",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-80059651": {
+  "nombre": "Máscara De Pestañas Sky High Burgundy Haze",
+  "precio": 14190,
+  "avisado": null
+ },
+ "falabella-152687466": {
+  "nombre": "Velador Velia Rattan con Cajones y Diseño Natural",
+  "precio": 61990,
   "avisado": null
  }
 }
