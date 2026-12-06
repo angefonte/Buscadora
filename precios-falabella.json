@@ -33425,7 +33425,7 @@
   "avisado": null
  },
  "falabella-144020149": {
-  "nombre": "Secador De Pelo Sg-3047 Violeta",
+  "nombre": "Secador 1 Unidad SG-3047",
   "precio": 28500,
   "avisado": null
  },
@@ -37541,7 +37541,7 @@
  },
  "falabella-126231205": {
   "nombre": "Mochila Mujer Mini",
-  "precio": 199990,
+  "precio": 299990,
   "avisado": null
  },
  "falabella-80663868": {
@@ -57057,6 +57057,26 @@
  "falabella-153809750": {
   "nombre": "Lámpara De Araña Con Jaula De Hierro Negro E27",
   "precio": 23990,
+  "avisado": null
+ },
+ "falabella-157582614": {
+  "nombre": "Zapatilla Mujer DC Court Graffik Sd Verde",
+  "precio": 41990,
+  "avisado": null
+ },
+ "falabella-7201898": {
+  "nombre": "Accesorio Joya Grandes Straight Disco De Plata Mujer",
+  "precio": 167000,
+  "avisado": null
+ },
+ "falabella-80658689": {
+  "nombre": "Aros Motivo Flor de Plata Motivos Mujer",
+  "precio": 83000,
+  "avisado": null
+ },
+ "falabella-80310020": {
+  "nombre": "Aretes Siempre Mujer",
+  "precio": 66000,
   "avisado": null
  }
 }
