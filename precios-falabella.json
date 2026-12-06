@@ -2746,7 +2746,7 @@
  },
  "falabella-151919753": {
   "nombre": "Audífonos Redmi Buds 8 Pro Azul",
-  "precio": 78990,
+  "precio": 72990,
   "avisado": null
  },
  "falabella-143437211": {
@@ -33425,7 +33425,7 @@
   "avisado": null
  },
  "falabella-144020149": {
-  "nombre": "Secador 1 Unidad SG-3047",
+  "nombre": "Secador De Pelo Sg-3047 Violeta",
   "precio": 28500,
   "avisado": null
  },
@@ -48300,7 +48300,7 @@
   "avisado": null
  },
  "falabella-140007984": {
-  "nombre": "Mascara de Pestañas Clasica Negro 14gr Prosa",
+  "nombre": "Mascara de Pestañas Clasica",
   "precio": 13990,
   "avisado": null
  },
@@ -57078,5 +57078,20 @@
   "nombre": "Aretes Siempre Mujer",
   "precio": 66000,
   "avisado": null
+ },
+ "falabella-148092683": {
+  "nombre": "Cartera Sling Bag Zola 3.6L",
+  "precio": 7990,
+  "avisado": 7990
+ },
+ "falabella-80561001": {
+  "nombre": "Labial Lip Oil Moon Shifted Wednesday Mystry",
+  "precio": 2990,
+  "avisado": 2990
+ },
+ "falabella-80078186": {
+  "nombre": "Duck Plump Plumping Gloss. Quazy Silver",
+  "precio": 3690,
+  "avisado": 3690
  }
 }
