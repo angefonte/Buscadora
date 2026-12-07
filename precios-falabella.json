@@ -16296,8 +16296,8 @@
  },
  "falabella-141500380": {
   "nombre": "Mochila Mujer Cuero PU",
-  "precio": 4990,
-  "avisado": 4990
+  "precio": 11490,
+  "avisado": null
  },
  "falabella-80129847": {
   "nombre": "Banano Originals Classic Onyx Mujer Bag",
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 26990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -27311,7 +27311,7 @@
  },
  "falabella-150423801": {
   "nombre": "Crema Facial Coreana Hidratante Reafirmante 110ml",
-  "precio": 39490,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-6316161": {
@@ -48310,7 +48310,7 @@
   "avisado": null
  },
  "falabella-148387100": {
-  "nombre": "Máscara de Pestañas",
+  "nombre": "Rimel Mascara de Pestañas Clásica Azul 14g Prosa",
   "precio": 13990,
   "avisado": null
  },
@@ -57587,6 +57587,11 @@
  "falabella-138527378": {
   "nombre": "Secador De Pelo Iq Lite Ultra Light Color Negro",
   "precio": 130000,
+  "avisado": null
+ },
+ "falabella-129130378": {
+  "nombre": "Basurero Pedal NewIcon 5 Lt Blanco",
+  "precio": 48990,
   "avisado": null
  }
 }
