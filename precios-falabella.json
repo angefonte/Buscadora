@@ -21917,7 +21917,7 @@
  "falabella-137338815": {
   "nombre": "Lámpara Colgar Fiori 3 Luces E27 Negro",
   "precio": 21990,
-  "avisado": 21990
+  "avisado": null
  },
  "falabella-139667637": {
   "nombre": "Lámpara de Techo Harper x2 Blanco Form",
@@ -21942,7 +21942,7 @@
  "falabella-110154173": {
   "nombre": "Lámpara de colgar Vidrio Wolf Blanca",
   "precio": 5990,
-  "avisado": 5990
+  "avisado": null
  },
  "falabella-142371667": {
   "nombre": "Lámpara Colgante de Techo Vidiro Lotus Leaf ø30cm - Púrpura",
@@ -21972,7 +21972,7 @@
  "falabella-145402128": {
   "nombre": "Lámpara de Mesa VERONA x21 cm",
   "precio": 8990,
-  "avisado": 8990
+  "avisado": null
  },
  "falabella-142373542": {
   "nombre": "Lámparas de techo LED acrílica moderno 24cm 3 colores - Dorado",
@@ -30851,7 +30851,7 @@
  },
  "falabella-128247673": {
   "nombre": "Pack de 2 Veladores Nordic",
-  "precio": 64990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-150389911": {
@@ -32011,7 +32011,7 @@
  },
  "falabella-141471443": {
   "nombre": "Escritorio Bicicleta Negro 50x76x50 cm",
-  "precio": 39990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-136624557": {
@@ -44626,7 +44626,7 @@
  },
  "falabella-146346072": {
   "nombre": "Audífonos Clip MAX LE302 TWS Bluetooth 6.0",
-  "precio": 21490,
+  "precio": 22490,
   "avisado": null
  },
  "falabella-156690141": {
@@ -44646,7 +44646,7 @@
  },
  "falabella-155041840": {
   "nombre": "Escritorio 100cm Con Soporte Repisa Bolsa Gancho Lateral Estructura Metálica",
-  "precio": 46990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-151043616": {
@@ -45191,7 +45191,7 @@
  },
  "falabella-160010982": {
   "nombre": "Escritorio 120 x 60 cm Estructura Metálica Gruesa Con Cajón Gabinete",
-  "precio": 64990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-142570971": {
@@ -52066,7 +52066,7 @@
  },
  "falabella-159715610": {
   "nombre": "Zapatillas Copa Pure 2 Elite de fútbol para terreno firme",
-  "precio": 131990,
+  "precio": 138990,
   "avisado": null
  },
  "falabella-160195904": {
@@ -58437,6 +58437,91 @@
  "falabella-154504907": {
   "nombre": "Combo Secador de Pelo y Alisadora Avocado",
   "precio": 47990,
+  "avisado": null
+ },
+ "falabella-158062683": {
+  "nombre": "Mochila Rhea Washed Denim",
+  "precio": 269990,
+  "avisado": null
+ },
+ "falabella-128832333": {
+  "nombre": "Monedero 310 Azul",
+  "precio": 18000,
+  "avisado": null
+ },
+ "falabella-111634120": {
+  "nombre": "Monedero Mujer Cuero",
+  "precio": 22100,
+  "avisado": null
+ },
+ "falabella-145525533": {
+  "nombre": "Audífonos Anti Ruido Invisibles Para Autista O No",
+  "precio": 8990,
+  "avisado": null
+ },
+ "falabella-148369165": {
+  "nombre": "Audifonos Bluetooth compatible con air po 4rta Gen Con Cancelación De Ruido",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-148974365": {
+  "nombre": "Audifonos Anti Ruido 35db Invisibles Autismo 3 Tallas",
+  "precio": 8590,
+  "avisado": 8590
+ },
+ "falabella-129684000": {
+  "nombre": "Audifono Ortopedico Recargable Para Sordos Sordera Adulto Mayor",
+  "precio": 49990,
+  "avisado": null
+ },
+ "falabella-17169819": {
+  "nombre": "Auriculares Inalm Pulse Elite Ps5",
+  "precio": 119990,
+  "avisado": null
+ },
+ "falabella-145292757": {
+  "nombre": "VR Auriculares 3D Gafas De Realidad Virtual para NIÑOS",
+  "precio": 68990,
+  "avisado": null
+ },
+ "falabella-127089978": {
+  "nombre": "Audífono Ortopédico Recargable 4 Eliminadores De Ruido",
+  "precio": 37900,
+  "avisado": null
+ },
+ "falabella-121754169": {
+  "nombre": "Audífono para Sordos - Sordera Ortopedicos Recargables",
+  "precio": 114990,
+  "avisado": null
+ },
+ "falabella-8383144": {
+  "nombre": "Audífonos Tipo C Negro",
+  "precio": 11990,
+  "avisado": null
+ },
+ "falabella-144119562": {
+  "nombre": "Audífonos inalámbricos con noise cancelling WH-1000XM6",
+  "precio": 359990,
+  "avisado": null
+ },
+ "falabella-80704787": {
+  "nombre": "Audífonos FreeBuds Pro 5 Azul Pre",
+  "precio": 179990,
+  "avisado": null
+ },
+ "falabella-139490313": {
+  "nombre": "Audífonos Bluetooth OpenRun Pro 2 Mini Black",
+  "precio": 159990,
+  "avisado": null
+ },
+ "falabella-138729831": {
+  "nombre": "Audífonos Antiruido Para Niños Y Jóvenes Con Autismo",
+  "precio": 15990,
+  "avisado": null
+ },
+ "falabella-151294424": {
+  "nombre": "Escritorio Con Cajones 100cm Gabinete Pata Metálica Oficina",
+  "precio": 59990,
   "avisado": null
  }
 }
