@@ -16122,7 +16122,7 @@
  "falabella-138333676": {
   "nombre": "Cartera Mujer Tote Mediana",
   "precio": 23990,
-  "avisado": 23990
+  "avisado": null
  },
  "falabella-150173229": {
   "nombre": "Tote Travel Thunder Black",
@@ -17912,7 +17912,7 @@
  "falabella-138333700": {
   "nombre": "Mochila Mujer Grande",
   "precio": 23990,
-  "avisado": 23990
+  "avisado": null
  },
  "falabella-133887718": {
   "nombre": "Mochila Mujer Grande",
@@ -17922,7 +17922,7 @@
  "falabella-136091928": {
   "nombre": "Mochila Mujer Mediana Ecocuero",
   "precio": 22990,
-  "avisado": 22990
+  "avisado": null
  },
  "falabella-150583208": {
   "nombre": "Mochila Mujer Kawaii Twist Block Negro",
@@ -18007,7 +18007,7 @@
  "falabella-142109033": {
   "nombre": "Mochila ale grande negro",
   "precio": 21990,
-  "avisado": 21990
+  "avisado": null
  },
  "falabella-139707563": {
   "nombre": "Mochila Mujer Grande",
@@ -18022,7 +18022,7 @@
  "falabella-142109013": {
   "nombre": "Mochila Mujer Mediana",
   "precio": 21990,
-  "avisado": 21990
+  "avisado": null
  },
  "falabella-883864859": {
   "nombre": "Mochila Mujer",
@@ -31841,7 +31841,7 @@
  },
  "falabella-151509307": {
   "nombre": "Escritorio Gamer Computadora En L Moderno Minimalista Negro 120x73x50Cm",
-  "precio": 108990,
+  "precio": 107990,
   "avisado": null
  },
  "falabella-150967521": {
@@ -36731,7 +36731,7 @@
  },
  "falabella-160695672": {
   "nombre": "Paleta de Sombras de Ojos FARMASi Oasis Rose Dune Sands",
-  "precio": 78229,
+  "precio": 82972,
   "avisado": null
  },
  "falabella-80542735": {
@@ -39246,7 +39246,7 @@
  },
  "falabella-14428717": {
   "nombre": "Crema Hidratante Anti Edad Revitalizing Supreme+ 50 Ml Estée Lauder",
-  "precio": 85790,
+  "precio": 142990,
   "avisado": null
  },
  "falabella-126795445": {
@@ -39287,7 +39287,7 @@
  "falabella-158107146": {
   "nombre": "Mochila ingrid mediana negro especial",
   "precio": 22990,
-  "avisado": 22990
+  "avisado": null
  },
  "falabella-157420212": {
   "nombre": "Bolso Tote Convertible en Mochila para Mujer, Ligero e Impermeable para Trabajo y Viaje",
@@ -52681,7 +52681,7 @@
  },
  "falabella-145942641": {
   "nombre": "Lámpara De Mesa Recargable Lámpara Inalámbrica LED-Blanco",
-  "precio": 11990,
+  "precio": 12990,
   "avisado": null
  },
  "falabella-142435738": {
@@ -56477,7 +56477,7 @@
  "falabella-158207964": {
   "nombre": "Billetera nacha pequeña rojo",
   "precio": 10990,
-  "avisado": 10990
+  "avisado": null
  },
  "falabella-157434850": {
   "nombre": "Billetera corcega mediana camel",
@@ -57677,6 +57677,36 @@
  "falabella-129130444": {
   "nombre": "Secaplatos plegable grande SinkSide Blanco",
   "precio": 81990,
+  "avisado": null
+ },
+ "falabella-146469442": {
+  "nombre": "Billetera Compacta Anti Clonación Robo Tarjetero CueroMarrón",
+  "precio": 5990,
+  "avisado": null
+ },
+ "falabella-147937302": {
+  "nombre": "Billetera Amorette Slg Med Zip Around Negro",
+  "precio": 29940,
+  "avisado": null
+ },
+ "falabella-113143552": {
+  "nombre": "Aros Argolla 50mm Enchapado Oro 18K",
+  "precio": 31410,
+  "avisado": null
+ },
+ "falabella-146766898": {
+  "nombre": "Lámpara De Mesa Recargable Lámpara USB Ajuste de tres colores",
+  "precio": 12990,
+  "avisado": null
+ },
+ "falabella-158935320": {
+  "nombre": "Crema Calmante Facial Azuleno 80ml",
+  "precio": 27000,
+  "avisado": null
+ },
+ "falabella-129130724": {
+  "nombre": "Tendedero HangOn con barra 25 Mt White",
+  "precio": 137690,
   "avisado": null
  }
 }
