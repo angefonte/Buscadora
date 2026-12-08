@@ -13471,7 +13471,7 @@
  },
  "falabella-143784275": {
   "nombre": "Zapatillas Taekwondo",
-  "precio": 79990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-157969326": {
@@ -22401,8 +22401,8 @@
  },
  "falabella-883334385": {
   "nombre": "Espejo De Pared Redondo Decorativo",
-  "precio": 54990,
-  "avisado": null
+  "precio": 24990,
+  "avisado": 24990
  },
  "falabella-148200897": {
   "nombre": "Espejo Redondo Decorativo 60x60 cm Madera",
@@ -24826,7 +24826,7 @@
  },
  "falabella-153993839": {
   "nombre": "Tinte Labial Péptido Hidratante",
-  "precio": 37990,
+  "precio": 36990,
   "avisado": null
  },
  "falabella-133347048": {
@@ -39240,7 +39240,7 @@
   "avisado": null
  },
  "falabella-148387074": {
-  "nombre": "Máscara De Pestañas Crystal Gel Prosa",
+  "nombre": "Rimel Mascara Para Pestañas Transparente Crystal Gel Prosa",
   "precio": 15990,
   "avisado": null
  },
@@ -45936,7 +45936,7 @@
  },
  "falabella-145206705": {
   "nombre": "Blazer Fiorella Estructura Beige Mujer",
-  "precio": 69990,
+  "precio": 62990,
   "avisado": null
  },
  "falabella-144233260": {
@@ -45981,7 +45981,7 @@
  },
  "falabella-158979464": {
   "nombre": "Blazer Asimétrico Mujer Negro Corte Sastre Velka",
-  "precio": 79990,
+  "precio": 71990,
   "avisado": null
  },
  "falabella-155309367": {
@@ -48300,7 +48300,7 @@
   "avisado": null
  },
  "falabella-140007984": {
-  "nombre": "Mascara de Pestañas Clasica Negro 14gr Prosa",
+  "nombre": "Mascara de Pestañas Clasica",
   "precio": 13990,
   "avisado": null
  },
@@ -61112,6 +61112,26 @@
  "falabella-152688737": {
   "nombre": "Velador Blanco Con 2 Cajones Y Nichos Abiertos Para Libros, Mesita De Noche Con Patas 50x30x63 cm",
   "precio": 44990,
+  "avisado": null
+ },
+ "falabella-6460461": {
+  "nombre": "Chuck Taylor Zapatilla Urbana Mujer Cuero Negro",
+  "precio": 74990,
+  "avisado": null
+ },
+ "falabella-161029206": {
+  "nombre": "Paleta de sombras de ojos Tease Me",
+  "precio": 49972,
+  "avisado": null
+ },
+ "falabella-145197618": {
+  "nombre": "Crema Antiedad Benefiance Suavizante Arrugas -",
+  "precio": 88990,
+  "avisado": null
+ },
+ "falabella-158686342": {
+  "nombre": "Velador Con Cajón De Frente Tejido, Dos Perillas Y Nicho Abierto Inferior, Mesita 42x35x50 cm",
+  "precio": 50990,
   "avisado": null
  }
 }
