@@ -2361,7 +2361,7 @@
  },
  "falabella-80616043": {
   "nombre": "Audífono True Wireless A25I",
-  "precio": 12990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-80717551": {
@@ -22401,7 +22401,7 @@
  },
  "falabella-883334385": {
   "nombre": "Espejo De Pared Redondo Decorativo",
-  "precio": 24990,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-148200897": {
@@ -24782,7 +24782,7 @@
  "falabella-prod80763980": {
   "nombre": "Fabulous Kiss Lipstick Matte",
   "precio": 19790,
-  "avisado": 19790
+  "avisado": null
  },
  "falabella-80125550": {
   "nombre": "Dramalips Glassy Lipstick Barra De Labios Brillante",
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara De Pestañas Hidratante",
+  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
   "precio": 15990,
   "avisado": null
  },
@@ -29476,7 +29476,7 @@
  },
  "falabella-152487470": {
   "nombre": "Parlante Bluetooth Emberton III",
-  "precio": 139990,
+  "precio": 144990,
   "avisado": null
  },
  "falabella-80763895": {
@@ -33507,7 +33507,7 @@
  "falabella-17080310": {
   "nombre": "Secador de Pelo Shine Therapy D13A",
   "precio": 22990,
-  "avisado": 22990
+  "avisado": null
  },
  "falabella-883613025": {
   "nombre": "Secador de Pelo Plegable Foldstyle",
@@ -45031,7 +45031,7 @@
  },
  "falabella-156994815": {
   "nombre": "Escritorio Ciriaca Forma L Con Bolsillo Y Estantes Laterales",
-  "precio": 74990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-158109405": {
@@ -50881,8 +50881,8 @@
  },
  "falabella-prod80763982": {
   "nombre": "Fabulous Kiss Lipstick Sheer",
-  "precio": 9890,
-  "avisado": 9890
+  "precio": 32990,
+  "avisado": null
  },
  "falabella-80568878": {
   "nombre": "Labial Matte Lip Cheek Pencil Royal",
@@ -52066,7 +52066,7 @@
  },
  "falabella-159715610": {
   "nombre": "Zapatillas Copa Pure 2 Elite de fútbol para terreno firme",
-  "precio": 131990,
+  "precio": 138990,
   "avisado": null
  },
  "falabella-160195904": {
@@ -53776,7 +53776,7 @@
  },
  "falabella-156995396": {
   "nombre": "Escritorio Moderno Ciriaca Ultra Resistente Forma L",
-  "precio": 139990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-151180147": {
@@ -57281,7 +57281,7 @@
  },
  "falabella-158291972": {
   "nombre": "Velador Nest 2c Tauarí",
-  "precio": 127990,
+  "precio": 229990,
   "avisado": null
  },
  "falabella-121236358": {
@@ -58642,6 +58642,16 @@
  "falabella-147022112": {
   "nombre": "Crema Antiedad Immortelle Divina",
   "precio": 119990,
+  "avisado": null
+ },
+ "falabella-154827254": {
+  "nombre": "Lámpara Colgante De Oro Blanco De 6 Luces Con Casquillo E27",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-153809836": {
+  "nombre": "Lámpara De Araña De Hierro Forjado Con Forma Humana, Casquillo E27",
+  "precio": 27990,
   "avisado": null
  }
 }
