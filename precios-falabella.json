@@ -17401,7 +17401,7 @@
  },
  "falabella-17730395": {
   "nombre": "Bolso Mujer",
-  "precio": 41990,
+  "precio": 59900,
   "avisado": null
  },
  "falabella-17730387": {
@@ -19805,7 +19805,7 @@
   "avisado": null
  },
  "falabella-157837527": {
-  "nombre": "Aros Mujer Plata 925",
+  "nombre": "Aros Tipo Aro de Plata 925 con Motivo Floral para Mujer",
   "precio": 99990,
   "avisado": null
  },
@@ -22072,7 +22072,7 @@
  "falabella-143506873": {
   "nombre": "Lampara colgante Moscu 1 luz e27 negro",
   "precio": 8990,
-  "avisado": 8990
+  "avisado": null
  },
  "falabella-142374967": {
   "nombre": "LED Lámpara de Techo Moderna Ø30cm Regulable con control remoto Blanco",
@@ -29266,7 +29266,7 @@
  },
  "falabella-139720243": {
   "nombre": "Audífonos Inalámbricos Zeus H510-PRO",
-  "precio": 81990,
+  "precio": 57990,
   "avisado": null
  },
  "falabella-80850921": {
@@ -29546,7 +29546,7 @@
  },
  "falabella-153717053": {
   "nombre": "Parlante Bluetooth GO 5 Portátil IP68 Resistente Agua y Polvo 10 Horas",
-  "precio": 59990,
+  "precio": 42990,
   "avisado": null
  },
  "falabella-145722961": {
@@ -29656,7 +29656,7 @@
  },
  "falabella-155338144": {
   "nombre": "Parlante Bluetooth Charge 6 - Turquesa",
-  "precio": 199990,
+  "precio": 179990,
   "avisado": null
  },
  "falabella-138428935": {
@@ -39240,7 +39240,7 @@
   "avisado": null
  },
  "falabella-148387074": {
-  "nombre": "Máscara De Pestañas Crystal Gel Prosa",
+  "nombre": "Rimel Mascara Para Pestañas Transparente Crystal Gel Prosa",
   "precio": 15990,
   "avisado": null
  },
@@ -42401,7 +42401,7 @@
  },
  "falabella-157333515": {
   "nombre": "Billetera Mujer Ecocuero",
-  "precio": 15990,
+  "precio": 19990,
   "avisado": null
  },
  "falabella-144115015": {
@@ -48300,7 +48300,7 @@
   "avisado": null
  },
  "falabella-140007984": {
-  "nombre": "Mascara de Pestañas Clasica Negro 14gr Prosa",
+  "nombre": "Mascara de Pestañas Clasica",
   "precio": 13990,
   "avisado": null
  },
@@ -55256,7 +55256,7 @@
  },
  "falabella-152486521": {
   "nombre": "Audifono Bluetooth Major IV",
-  "precio": 79990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-143323772": {
@@ -60642,6 +60642,56 @@
  "falabella-154969855": {
   "nombre": "Secador 1 iQ Lite 1500W Iónico",
   "precio": 129990,
+  "avisado": null
+ },
+ "falabella-17730208": {
+  "nombre": "Bolso Mujer",
+  "precio": 44900,
+  "avisado": null
+ },
+ "falabella-17730274": {
+  "nombre": "Bolso Mujer",
+  "precio": 49900,
+  "avisado": null
+ },
+ "falabella-156723670": {
+  "nombre": "Mochila Mujer",
+  "precio": 34990,
+  "avisado": null
+ },
+ "falabella-156723719": {
+  "nombre": "Mochila Mujer",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-17730329": {
+  "nombre": "Billetera Mujer",
+  "precio": 29900,
+  "avisado": null
+ },
+ "falabella-80737096": {
+  "nombre": "Base Maquillaje Make 'Em Wonder Soft Matte 17 Medium Olive",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-116370492": {
+  "nombre": "Tinte Labial Zero Velvet Tint Nerd Pink 25",
+  "precio": 15900,
+  "avisado": null
+ },
+ "falabella-145215381": {
+  "nombre": "Audifonos Deportivos de Conducción Ósea IPX8 BE20 Verde",
+  "precio": 44990,
+  "avisado": null
+ },
+ "falabella-153751284": {
+  "nombre": "Parlante Bluetooth Charge 6 - Rosado",
+  "precio": 194990,
+  "avisado": null
+ },
+ "falabella-150872172": {
+  "nombre": "Parlante Bluetooth Charge 6 Rojo",
+  "precio": 144990,
   "avisado": null
  }
 }
