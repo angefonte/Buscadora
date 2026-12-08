@@ -31381,7 +31381,7 @@
  },
  "falabella-151089015": {
   "nombre": "Escritorio De Madera Con Repisa Inferior 120x60x72cm Crown",
-  "precio": 69990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-147396681": {
@@ -31616,7 +31616,7 @@
  },
  "falabella-128471838": {
   "nombre": "Escritorio Madera Mesa Minimalista 120x60x74cm Negro",
-  "precio": 46990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-139478003": {
@@ -31911,7 +31911,7 @@
  },
  "falabella-128443752": {
   "nombre": "Escritorio Madera Mesa Minimalista 120x60x74cm Blanco",
-  "precio": 44990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-147933204": {
@@ -31940,7 +31940,7 @@
   "avisado": null
  },
  "falabella-121159728": {
-  "nombre": "Escritorio Con Cajones Estanteria Para Libros Y Organizador 80x45x115",
+  "nombre": "Escritorio Con Cajones Estanteria Para Libros Y Organizador 80x50x110",
   "precio": 49990,
   "avisado": null
  },
@@ -32480,7 +32480,7 @@
   "avisado": null
  },
  "falabella-149778179": {
-  "nombre": "Ventilador de pedestal V18P8R",
+  "nombre": "Ventilador de Pedestal Negro",
   "precio": 69990,
   "avisado": null
  },
@@ -45596,7 +45596,7 @@
  },
  "falabella-110680974": {
   "nombre": "Aros Mujer Plata Sakura",
-  "precio": 32900,
+  "precio": 36900,
   "avisado": null
  },
  "falabella-110680956": {
@@ -52066,7 +52066,7 @@
  },
  "falabella-159715610": {
   "nombre": "Zapatillas Copa Pure 2 Elite de fútbol para terreno firme",
-  "precio": 138990,
+  "precio": 180990,
   "avisado": null
  },
  "falabella-160195904": {
@@ -56901,7 +56901,7 @@
  },
  "falabella-131853066": {
   "nombre": "Silla Amia Ergonómica Silla De Escritorio Soporte Lumbar Elástico Giratoria Oficina",
-  "precio": 69990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-144225929": {
@@ -56911,12 +56911,12 @@
  },
  "falabella-126280175": {
   "nombre": "Termolaminadora Plastificadora Máquina Laminadora Cortador De Papel 300 Micas",
-  "precio": 25990,
+  "precio": 27990,
   "avisado": null
  },
  "falabella-153286855": {
   "nombre": "Mesa Laptop Plegable para Cama Ajustable Soporte Notebook Escritorio Portátil Multifuncional",
-  "precio": 21990,
+  "precio": 23990,
   "avisado": null
  },
  "falabella-145072972": {
@@ -56926,17 +56926,17 @@
  },
  "falabella-145715712": {
   "nombre": "Termolaminadora Plastificadora 8 En 1 Laminadora Frío Calor",
-  "precio": 29990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-137530972": {
   "nombre": "Silla Solana Ejecutiva Reclinable Con Masajeador Reposapies Silla De Oficina Cuero Giratorio-",
-  "precio": 89990,
+  "precio": 98990,
   "avisado": null
  },
  "falabella-135004723": {
   "nombre": "Silla Amia Ergonómica Silla De Escritorio Soporte Lumbar Elástico Giratoria Oficina",
-  "precio": 69990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-136550343": {
@@ -56961,7 +56961,7 @@
  },
  "falabella-139043567": {
   "nombre": "Silla Serena de Tela Acolchada Giratoria Ergonómica Silla de Escritorio Oficina",
-  "precio": 52990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-142001324": {
@@ -58567,6 +58567,46 @@
  "falabella-151705331": {
   "nombre": "Cepillo Secador 1",
   "precio": 47990,
+  "avisado": null
+ },
+ "falabella-113028998": {
+  "nombre": "Billetera Trifold",
+  "precio": 39900,
+  "avisado": null
+ },
+ "falabella-113027980": {
+  "nombre": "Billetera Zip-Around",
+  "precio": 39900,
+  "avisado": null
+ },
+ "falabella-112793016": {
+  "nombre": "Billetera Unisex Adulto Ecocuero",
+  "precio": 74900,
+  "avisado": null
+ },
+ "falabella-139864820": {
+  "nombre": "Billetera Zip-Around con protección RFID Gris",
+  "precio": 44900,
+  "avisado": null
+ },
+ "falabella-139926659": {
+  "nombre": "Billetera Bi-Fold con protección RFID Negro",
+  "precio": 44900,
+  "avisado": null
+ },
+ "falabella-155675985": {
+  "nombre": "Lámpara Espantacuco Bola De Nieve Pikachu",
+  "precio": 19980,
+  "avisado": null
+ },
+ "falabella-153287107": {
+  "nombre": "Mesa Laptop Cama Plegable 60x40 con Portavaso Soporte Tablet Escritorio Portátil Económico",
+  "precio": 8490,
+  "avisado": null
+ },
+ "falabella-158860075": {
+  "nombre": "Ventilador Mural V16M6R Control Remoto Timer de Muro 16\" Diametro",
+  "precio": 62990,
   "avisado": null
  }
 }
