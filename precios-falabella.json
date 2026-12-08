@@ -22401,8 +22401,8 @@
  },
  "falabella-883334385": {
   "nombre": "Espejo De Pared Redondo Decorativo",
-  "precio": 24990,
-  "avisado": 24990
+  "precio": 54990,
+  "avisado": null
  },
  "falabella-148200897": {
   "nombre": "Espejo Redondo Decorativo 60x60 cm Madera",
@@ -33940,7 +33940,7 @@
   "avisado": null
  },
  "falabella-144021660": {
-  "nombre": "Secador De Pelo Sg-3049 2000w Negrovioleta",
+  "nombre": "Secador De Pelo 1 Unidad SG-3049 2000w",
   "precio": 42990,
   "avisado": null
  },
@@ -61132,6 +61132,11 @@
  "falabella-158686342": {
   "nombre": "Velador Con Cajón De Frente Tejido, Dos Perillas Y Nicho Abierto Inferior, Mesita 42x35x50 cm",
   "precio": 50990,
+  "avisado": null
+ },
+ "falabella-145197095": {
+  "nombre": "Crema de Ojos Vital Perfection Edificante & Reafirmante -",
+  "precio": 105990,
   "avisado": null
  }
 }
