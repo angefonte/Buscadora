@@ -2712,7 +2712,7 @@
  "falabella-150895515": {
   "nombre": "Audífonos Tune 520C USB-C Blanco",
   "precio": 23990,
-  "avisado": 23990
+  "avisado": null
  },
  "falabella-153840349": {
   "nombre": "Audifonos bluetooth TUNE 530 C Negro",
@@ -10086,7 +10086,7 @@
  },
  "falabella-158382288": {
   "nombre": "Blazer Mujer Fucsia",
-  "precio": 59990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-80826812": {
@@ -10201,7 +10201,7 @@
  },
  "falabella-156387870": {
   "nombre": "Blazer Mujer Algodón",
-  "precio": 56240,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-151607103": {
@@ -10506,7 +10506,7 @@
  },
  "falabella-158304245": {
   "nombre": "Blazer Mujer Blanco",
-  "precio": 44990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-17702456": {
@@ -10716,7 +10716,7 @@
  },
  "falabella-156213671": {
   "nombre": "Blazer Mujer",
-  "precio": 52490,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-142282909": {
@@ -10796,7 +10796,7 @@
  },
  "falabella-157084370": {
   "nombre": "Blazer Mujer",
-  "precio": 48740,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-149426789": {
@@ -10811,7 +10811,7 @@
  },
  "falabella-157352931": {
   "nombre": "Blazer Mujer",
-  "precio": 48740,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-159710485": {
@@ -10826,12 +10826,12 @@
  },
  "falabella-155090564": {
   "nombre": "Blazer Mujer Cuello Clásico",
-  "precio": 48740,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-155090836": {
   "nombre": "Blazer Mujer Antelina",
-  "precio": 52490,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-148662905": {
@@ -10911,12 +10911,12 @@
  },
  "falabella-156039944": {
   "nombre": "Blazer Sin Solapa Mujer Amarillo",
-  "precio": 48740,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-155090487": {
   "nombre": "Blazer Con Corte En La Cintura Mujer Azul",
-  "precio": 56240,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-155892563": {
@@ -11086,7 +11086,7 @@
  },
  "falabella-156907235": {
   "nombre": "Blazer Mujer",
-  "precio": 29990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-146512825": {
@@ -12076,7 +12076,7 @@
  },
  "falabella-80063130": {
   "nombre": "Duramo SL2 Zapatilla Running Mujer Negro",
-  "precio": 32990,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-883810033": {
@@ -16296,7 +16296,7 @@
  },
  "falabella-141500380": {
   "nombre": "Mochila Mujer Cuero PU",
-  "precio": 11490,
+  "precio": 10990,
   "avisado": null
  },
  "falabella-80129847": {
@@ -16736,7 +16736,7 @@
  },
  "falabella-153134324": {
   "nombre": "Bolso Para Mujer Corneana Tipo Crossbody Pequeño Beige",
-  "precio": 11490,
+  "precio": 14690,
   "avisado": null
  },
  "falabella-155373361": {
@@ -16851,7 +16851,7 @@
  },
  "falabella-153134296": {
   "nombre": "Bolso Para Mujer Funty 3.0 Tipo Crossbody Pequeño Rosado",
-  "precio": 12590,
+  "precio": 20780,
   "avisado": null
  },
  "falabella-157758224": {
@@ -17171,7 +17171,7 @@
  },
  "falabella-152735217": {
   "nombre": "Bolso Pequeño Para Mujer Moxi Negro",
-  "precio": 12290,
+  "precio": 17090,
   "avisado": null
  },
  "falabella-138748206": {
@@ -17466,7 +17466,7 @@
  },
  "falabella-116198924": {
   "nombre": "Mochila de Cuero Pu Suave Juvenil Impermeable Gran Capacidad",
-  "precio": 17990,
+  "precio": 18990,
   "avisado": null
  },
  "falabella-119758789": {
@@ -17651,7 +17651,7 @@
  },
  "falabella-141161556": {
   "nombre": "Mochila Urbana Cuero Pu Suave Juvenil Gran Capacidad Impermeable",
-  "precio": 17990,
+  "precio": 18990,
   "avisado": null
  },
  "falabella-135826530": {
@@ -17881,7 +17881,7 @@
  },
  "falabella-152886546": {
   "nombre": "Mochila Universitaria Dragonar Porta PC 15\" Rosado Mujer",
-  "precio": 9690,
+  "precio": 14840,
   "avisado": null
  },
  "falabella-143917838": {
@@ -17896,7 +17896,7 @@
  },
  "falabella-148200275": {
   "nombre": "Mochila Universitario Porta Tablet 10 Suzuka Rosado Mujer",
-  "precio": 19190,
+  "precio": 24490,
   "avisado": null
  },
  "falabella-152337717": {
@@ -18176,7 +18176,7 @@
  },
  "falabella-152735172": {
   "nombre": "Mochila Universitario Savanha Porta Pc 13 Negro Mujer",
-  "precio": 22190,
+  "precio": 25890,
   "avisado": null
  },
  "falabella-80841400": {
@@ -22401,8 +22401,8 @@
  },
  "falabella-883334385": {
   "nombre": "Espejo De Pared Redondo Decorativo",
-  "precio": 54990,
-  "avisado": null
+  "precio": 24990,
+  "avisado": 24990
  },
  "falabella-148200897": {
   "nombre": "Espejo Redondo Decorativo 60x60 cm Madera",
@@ -22506,7 +22506,7 @@
  },
  "falabella-110313612": {
   "nombre": "Espejo Decorativo Rectangular Tachas 78x108cm Plateado",
-  "precio": 14990,
+  "precio": 18990,
   "avisado": null
  },
  "falabella-883661890": {
@@ -22866,7 +22866,7 @@
  },
  "falabella-153244847": {
   "nombre": "Espejo Decorativo Forma 45x45.5 cm Otro",
-  "precio": 24990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-149452451": {
@@ -22901,7 +22901,7 @@
  },
  "falabella-153244845": {
   "nombre": "Espejo Decorativo Forma 45x45 cm Otro",
-  "precio": 24990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-153244817": {
@@ -26401,7 +26401,7 @@
  },
  "falabella-123383235": {
   "nombre": "Paleta de Sombras Charming Beauty LA Colors",
-  "precio": 7990,
+  "precio": 8290,
   "avisado": null
  },
  "falabella-153606080": {
@@ -26726,12 +26726,12 @@
  },
  "falabella-117171119": {
   "nombre": "Paleta de Sombras Cali Slush de Kara Beauty",
-  "precio": 27790,
+  "precio": 28890,
   "avisado": null
  },
  "falabella-117171148": {
   "nombre": "Paleta de Sombras Queens Kush de Kara Beauty",
-  "precio": 27790,
+  "precio": 28890,
   "avisado": null
  },
  "falabella-112934883": {
@@ -26761,12 +26761,12 @@
  },
  "falabella-112955544": {
   "nombre": "Paleta de Sombras My Orange Squeeze BeBella Cosmetics",
-  "precio": 25890,
+  "precio": 26890,
   "avisado": null
  },
  "falabella-117107111": {
   "nombre": "Paleta de Sombras Adventures Of Rudeko",
-  "precio": 32490,
+  "precio": 33790,
   "avisado": null
  },
  "falabella-112961292": {
@@ -27206,7 +27206,7 @@
  },
  "falabella-7115070": {
   "nombre": "Crema Anti-Edad Liftactiv Collagen Specialist 50 ml",
-  "precio": 42890,
+  "precio": 42790,
   "avisado": null
  },
  "falabella-8493553": {
@@ -27216,17 +27216,17 @@
  },
  "falabella-6316184": {
   "nombre": "Crema Hidratante Toleriane Dermallergo Fluido 40 ml",
-  "precio": 24790,
+  "precio": 27490,
   "avisado": null
  },
  "falabella-10099204": {
   "nombre": "Crema Antiedad Age Reverse Night Isdinceutics 50 gr",
-  "precio": 43390,
+  "precio": 60990,
   "avisado": null
  },
  "falabella-7390468": {
   "nombre": "Crema Facial Age Reverse Day 50 Ml",
-  "precio": 42690,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-149931325": {
@@ -28186,7 +28186,7 @@
  },
  "falabella-50386965": {
   "nombre": "Sérum Anti Manchas Mela B3 30 Ml",
-  "precio": 38690,
+  "precio": 44990,
   "avisado": null
  },
  "falabella-140444486": {
@@ -29896,7 +29896,7 @@
  },
  "falabella-157963882": {
   "nombre": "Parlante Karaoke Revo Lite 8.000W PMPO Auracast",
-  "precio": 64990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-146788851": {
@@ -30931,7 +30931,7 @@
  },
  "falabella-158291980": {
   "nombre": "Velador Canoas 2 Cajones Canela",
-  "precio": 82990,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-145897047": {
@@ -33341,7 +33341,7 @@
  },
  "falabella-80617393": {
   "nombre": "Cepillo Secador Multistyler UniQ Vibrance 8 en 1",
-  "precio": 209990,
+  "precio": 169990,
   "avisado": null
  },
  "falabella-137814338": {
@@ -33391,7 +33391,7 @@
  },
  "falabella-17526202": {
   "nombre": "Secador De Pelo Mistral Tourmaline 2200W",
-  "precio": 22990,
+  "precio": 14990,
   "avisado": null
  },
  "falabella-138396705": {
@@ -33411,7 +33411,7 @@
  },
  "falabella-17087754": {
   "nombre": "Cepillo Secador Modelador SG-B2806",
-  "precio": 60990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-122257199": {
@@ -33476,12 +33476,12 @@
  },
  "falabella-158793700": {
   "nombre": "Multiestilizador y secador Airwrap Co-anda2x HS09",
-  "precio": 829990,
+  "precio": 864990,
   "avisado": null
  },
  "falabella-17225150": {
   "nombre": "Secador IQ Lite Max Red",
-  "precio": 99990,
+  "precio": 89990,
   "avisado": null
  },
  "falabella-153754952": {
@@ -33581,7 +33581,7 @@
  },
  "falabella-17107096": {
   "nombre": "Secador Eolic Mini",
-  "precio": 12990,
+  "precio": 11990,
   "avisado": null
  },
  "falabella-153701800": {
@@ -33936,7 +33936,7 @@
  },
  "falabella-5799709": {
   "nombre": "Secador Diamond Ceramic",
-  "precio": 18990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-144021660": {
@@ -35231,7 +35231,7 @@
  },
  "falabella-155090772": {
   "nombre": "Blazer Antelina Mujer Fucsia",
-  "precio": 52490,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-883590247": {
@@ -38281,12 +38281,12 @@
  },
  "falabella-152735091": {
   "nombre": "Bolso Pequeño Para Mujer Soul Tipo Mochila Verde/azul",
-  "precio": 16190,
+  "precio": 17490,
   "avisado": null
  },
  "falabella-152721561": {
   "nombre": "Mochila Universitario Raly Negro",
-  "precio": 13590,
+  "precio": 20780,
   "avisado": null
  },
  "falabella-152735231": {
@@ -38481,8 +38481,8 @@
  },
  "falabella-155094271": {
   "nombre": "Audífonos Bluetooth Neo Cancelación De Ruido 60H Crema",
-  "precio": 24990,
-  "avisado": null
+  "precio": 22990,
+  "avisado": 22990
  },
  "falabella-151450268": {
   "nombre": "Torre de sonido XBOOM RNC9 - Doble Woofer -Multi Bluetooth",
@@ -41621,7 +41621,7 @@
  },
  "falabella-152721563": {
   "nombre": "Mochila Universitario Flint Negro",
-  "precio": 10990,
+  "precio": 16820,
   "avisado": null
  },
  "falabella-157269973": {
@@ -42856,7 +42856,7 @@
  },
  "falabella-7390470": {
   "nombre": "Serum Vitamina C Antioxidante Isdinceutics Flavo-C 30 ml",
-  "precio": 30590,
+  "precio": 42990,
   "avisado": null
  },
  "falabella-50321193": {
@@ -44146,7 +44146,7 @@
  },
  "falabella-149844109": {
   "nombre": "Parlante Bluetooth Portátil Hypebass40 40W IPX5 8 Hrs Crema",
-  "precio": 39990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-155011569": {
@@ -45471,7 +45471,7 @@
  },
  "falabella-157964204": {
   "nombre": "Parlante Karaoke Revo Mini 16W con Micrófono",
-  "precio": 34990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-140797641": {
@@ -45571,7 +45571,7 @@
  },
  "falabella-153092015": {
   "nombre": "Portadocumentos Bel con RFID Blocker Negro",
-  "precio": 5390,
+  "precio": 8090,
   "avisado": null
  },
  "falabella-112908766": {
@@ -48310,7 +48310,7 @@
   "avisado": null
  },
  "falabella-148387100": {
-  "nombre": "Máscara de Pestañas",
+  "nombre": "Rimel Mascara de Pestañas Clásica Azul 14g Prosa",
   "precio": 13990,
   "avisado": null
  },
@@ -48371,7 +48371,7 @@
  },
  "falabella-14484220": {
   "nombre": "Fortalecedor de Uñas 2.5ml",
-  "precio": 15790,
+  "precio": 19990,
   "avisado": null
  },
  "falabella-80145326": {
@@ -49661,7 +49661,7 @@
  },
  "falabella-80785645": {
   "nombre": "Cepillo secador Multistyler Mod uniQ Styler Flow 4",
-  "precio": 99990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-153702877": {
@@ -50256,7 +50256,7 @@
  },
  "falabella-7390481": {
   "nombre": "Crema Corporal Piel Atopica Nutratopic Pro AMP Crema Emoliente 200ml",
-  "precio": 18990,
+  "precio": 23990,
   "avisado": null
  },
  "falabella-156862099": {
@@ -50376,7 +50376,7 @@
  },
  "falabella-158824058": {
   "nombre": "Cartera Dr. Seuss Grinch Navidad",
-  "precio": 88603,
+  "precio": 103268,
   "avisado": null
  },
  "falabella-153851228": {
@@ -54231,7 +54231,7 @@
  },
  "falabella-156965271": {
   "nombre": "Zapatillas Trail Mujer Dynasoft v6 Negra/Azules",
-  "precio": 49990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-157535563": {
@@ -56526,7 +56526,7 @@
  },
  "falabella-147571700": {
   "nombre": "Audifonos Bluetooth Aura950 Cancelación De Ruido 72H Cream",
-  "precio": 37990,
+  "precio": 32990,
   "avisado": null
  },
  "falabella-151825266": {
@@ -56562,7 +56562,7 @@
  "falabella-146084705": {
   "nombre": "Ventilador Portátil Recargable Hurricane con Soporte",
   "precio": 9790,
-  "avisado": 9790
+  "avisado": null
  },
  "falabella-149702395": {
   "nombre": "Mini Ventilador De Escitorio USB Silencioso En Forma De Luna",
@@ -56886,7 +56886,7 @@
  },
  "falabella-152721507": {
   "nombre": "Mochila Universitario Gammato 2.0 Porta Pc 13 Negro",
-  "precio": 11390,
+  "precio": 18800,
   "avisado": null
  },
  "falabella-145667775": {
@@ -58410,7 +58410,7 @@
   "avisado": null
  },
  "falabella-884002290": {
-  "nombre": "Polerón x One Dilemma Mujer",
+  "nombre": "Polerón Oversize Tachas x One Dilemma Mujer",
   "precio": 44990,
   "avisado": null
  },
@@ -60976,7 +60976,7 @@
  },
  "falabella-156691757": {
   "nombre": "Parlante Bluetooth Portátil Powerbass30 30W Crema",
-  "precio": 32990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-148970466": {
@@ -61406,7 +61406,7 @@
  },
  "falabella-152735105": {
   "nombre": "Mochila Universitario Corneana Porta Pc 14 Beige Mujer",
-  "precio": 19790,
+  "precio": 29690,
   "avisado": null
  },
  "falabella-159252724": {
@@ -61587,6 +61587,56 @@
  "falabella-160412043": {
   "nombre": "Mini ventilador portátil blanco plegable a 90°, 5 velocidades, pantalla digital, base y carga USB-C",
   "precio": 6990,
+  "avisado": null
+ },
+ "falabella-80777193": {
+  "nombre": "Promorph Zapatilla Outdoor Y Trekking Mujer Beige",
+  "precio": 129990,
+  "avisado": null
+ },
+ "falabella-80649039": {
+  "nombre": "Breaknet 3.0 Zapatilla Urbana Mujer Blanco",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-80765126": {
+  "nombre": "Response Runner 2 Zapatilla Running Unisex Adulto Negro",
+  "precio": 34990,
+  "avisado": null
+ },
+ "falabella-129009338": {
+  "nombre": "Zapatillas Urbanas Mujer Beige",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-883819021": {
+  "nombre": "Bolso Trenzada Mujer",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-157466602": {
+  "nombre": "Billetera acordeon villazon mediana beige",
+  "precio": 17990,
+  "avisado": null
+ },
+ "falabella-148898336": {
+  "nombre": "Collar Cristal Purpura Ovalado Dorado Rosa",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-125103674": {
+  "nombre": "Collar Plata 925 Hamsa Mano de Fatima",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-125098830": {
+  "nombre": "Collar Corazon Infinito Amor Plateado",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-50355425": {
+  "nombre": "Crema Lift Arrugas y Firmeza - Textura Rica Beevine Elixir",
+  "precio": 45900,
   "avisado": null
  }
 }
