@@ -9555,7 +9555,7 @@
   "avisado": null
  },
  "falabella-883827597": {
-  "nombre": "Jeans Wide leg Mujer",
+  "nombre": "Jeans Wide Leg Mujer",
   "precio": 19990,
   "avisado": null
  },
@@ -9666,7 +9666,7 @@
  },
  "falabella-116594177": {
   "nombre": "Chaqueta Foki Mujer Buffalo",
-  "precio": 67990,
+  "precio": 47600,
   "avisado": null
  },
  "falabella-882921722": {
@@ -9726,12 +9726,12 @@
  },
  "falabella-148530418": {
   "nombre": "Chaqueta Ficus Mujer Buffalo",
-  "precio": 64990,
+  "precio": 52000,
   "avisado": null
  },
  "falabella-119652008": {
   "nombre": "Chaqueta Foresta Mujer Buffalo",
-  "precio": 86990,
+  "precio": 65300,
   "avisado": null
  },
  "falabella-17707846": {
@@ -9841,7 +9841,7 @@
  },
  "falabella-117098704": {
   "nombre": "Chaqueta Corcovado Mujer Buffalo",
-  "precio": 142990,
+  "precio": 71500,
   "avisado": null
  },
  "falabella-159369350": {
@@ -9871,7 +9871,7 @@
  },
  "falabella-116594647": {
   "nombre": "Chaqueta Terrain Mujer Buffalo",
-  "precio": 67000,
+  "precio": 53600,
   "avisado": null
  },
  "falabella-883842081": {
@@ -10196,7 +10196,7 @@
  },
  "falabella-137719357": {
   "nombre": "Chaqueta Veris Mujer Buffalo",
-  "precio": 58990,
+  "precio": 41300,
   "avisado": null
  },
  "falabella-156387870": {
@@ -10216,7 +10216,7 @@
  },
  "falabella-116594884": {
   "nombre": "Chaqueta Pacha Mujer Buffalo",
-  "precio": 118990,
+  "precio": 83300,
   "avisado": null
  },
  "falabella-157082246": {
@@ -10656,7 +10656,7 @@
  },
  "falabella-156199332": {
   "nombre": "Blazer Un Botón Mujer Mostaza",
-  "precio": 46990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-158355764": {
@@ -10751,8 +10751,8 @@
  },
  "falabella-155893045": {
   "nombre": "Blazer Gilet Mujer Negro",
-  "precio": 36990,
-  "avisado": null
+  "precio": 21990,
+  "avisado": 21990
  },
  "falabella-156387747": {
   "nombre": "Blazer Mujer Mezclilla",
@@ -10991,8 +10991,8 @@
  },
  "falabella-152223947": {
   "nombre": "Blazer Cuadrille Mujer",
-  "precio": 49990,
-  "avisado": null
+  "precio": 16990,
+  "avisado": 16990
  },
  "falabella-158330849": {
   "nombre": "Blazer Lino Mujer Coral",
@@ -11071,7 +11071,7 @@
  },
  "falabella-145507905": {
   "nombre": "Blazer Lino Mujer Negro",
-  "precio": 54990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-157338270": {
@@ -11291,7 +11291,7 @@
  },
  "falabella-882430166": {
   "nombre": "Court7 Zapatilla Urbana Mujer",
-  "precio": 29990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-152594816": {
@@ -12170,7 +12170,7 @@
   "avisado": null
  },
  "falabella-80784173": {
-  "nombre": "9060 Zapatilla Urbana Mujer Cuero Café",
+  "nombre": "9060 Zapatilla Urbana Unisex Adulto Cuero Café",
   "precio": 154990,
   "avisado": null
  },
@@ -13801,7 +13801,7 @@
  },
  "falabella-80766791": {
   "nombre": "Grand Court Minnie El K Zapatilla Urbana Unisex Adulto Blanco",
-  "precio": 29990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-137905663": {
@@ -13895,7 +13895,7 @@
   "avisado": null
  },
  "falabella-80673630": {
-  "nombre": "204L Zapatilla Urbana Mujer Cuero Café",
+  "nombre": "204L Zapatilla Urbana Unisex Adulto Cuero Café",
   "precio": 99990,
   "avisado": null
  },
@@ -14305,7 +14305,7 @@
   "avisado": null
  },
  "falabella-80784149": {
-  "nombre": "9060 Zapatilla Urbana Mujer Cuero Beige",
+  "nombre": "9060 Zapatilla Urbana Unisex Adulto Cuero Beige",
   "precio": 154990,
   "avisado": null
  },
@@ -14325,7 +14325,7 @@
   "avisado": null
  },
  "falabella-80784148": {
-  "nombre": "740 Zapatilla Urbana Mujer Negro",
+  "nombre": "740 Zapatilla Urbana Unisex Adulto Negro",
   "precio": 104990,
   "avisado": null
  },
@@ -14340,7 +14340,7 @@
   "avisado": null
  },
  "falabella-80784151": {
-  "nombre": "530 Zapatilla Urbana Mujer Café",
+  "nombre": "530 Zapatilla Urbana Unisex Adulto Café",
   "precio": 99990,
   "avisado": null
  },
@@ -14350,7 +14350,7 @@
   "avisado": null
  },
  "falabella-80784147": {
-  "nombre": "530 Zapatilla Urbana Mujer Beige",
+  "nombre": "530 Zapatilla Urbana Unisex Adulto Beige",
   "precio": 99990,
   "avisado": null
  },
@@ -14360,7 +14360,7 @@
   "avisado": null
  },
  "falabella-80784157": {
-  "nombre": "740 Zapatilla Urbana Mujer Blanco",
+  "nombre": "740 Zapatilla Urbana Unisex Adulto Blanco",
   "precio": 104990,
   "avisado": null
  },
@@ -14370,22 +14370,22 @@
   "avisado": null
  },
  "falabella-80784167": {
-  "nombre": "530 Zapatilla Urbana Mujer Café",
+  "nombre": "530 Zapatilla Urbana Unisex Adulto Café",
   "precio": 99990,
   "avisado": null
  },
  "falabella-80784162": {
-  "nombre": "530 Zapatilla Urbana Mujer Plateado",
+  "nombre": "530 Zapatilla Urbana Unisex Adulto Plateado",
   "precio": 99990,
   "avisado": null
  },
  "falabella-80784172": {
-  "nombre": "9060 Zapatilla Urbana Mujer Cuero Verde",
+  "nombre": "9060 Zapatilla Urbana Unisex Adulto Cuero Verde",
   "precio": 154990,
   "avisado": null
  },
  "falabella-80784159": {
-  "nombre": "9060 Zapatilla Urbana Mujer Cuero Gris",
+  "nombre": "9060 Zapatilla Urbana Unisex Adulto Cuero Gris",
   "precio": 154990,
   "avisado": null
  },
@@ -14410,7 +14410,7 @@
   "avisado": null
  },
  "falabella-80784158": {
-  "nombre": "9060 Zapatilla Urbana Mujer Cuero Beige",
+  "nombre": "9060 Zapatilla Urbana Unisex Adulto Cuero Beige",
   "precio": 154990,
   "avisado": null
  },
@@ -14460,7 +14460,7 @@
   "avisado": null
  },
  "falabella-80784150": {
-  "nombre": "530 Zapatilla Urbana Mujer Blanco",
+  "nombre": "530 Zapatilla Urbana Unisex Adulto Blanco",
   "precio": 99990,
   "avisado": null
  },
@@ -14685,7 +14685,7 @@
   "avisado": null
  },
  "falabella-80784164": {
-  "nombre": "740 Zapatilla Urbana Mujer Gris",
+  "nombre": "740 Zapatilla Urbana Unisex Adulto Gris",
   "precio": 99990,
   "avisado": null
  },
@@ -16831,7 +16831,7 @@
  },
  "falabella-153090355": {
   "nombre": "Bolso Para Mujer Savanha Tipo Crossbody Pequeño Beige",
-  "precio": 12590,
+  "precio": 18890,
   "avisado": null
  },
  "falabella-153134320": {
@@ -17166,7 +17166,7 @@
  },
  "falabella-152735089": {
   "nombre": "Bolso Pequeño Para Mujer Soul Tipo Mochila Negro/verde",
-  "precio": 16190,
+  "precio": 17490,
   "avisado": null
  },
  "falabella-152735217": {
@@ -17916,7 +17916,7 @@
  },
  "falabella-133887718": {
   "nombre": "Mochila Mujer Grande",
-  "precio": 30990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-136091928": {
@@ -19805,7 +19805,7 @@
   "avisado": null
  },
  "falabella-157837527": {
-  "nombre": "Aros Mujer Plata 925",
+  "nombre": "Aros Tipo Aro de Plata 925 con Motivo Floral para Mujer",
   "precio": 99990,
   "avisado": null
  },
@@ -22402,7 +22402,7 @@
  "falabella-883334385": {
   "nombre": "Espejo De Pared Redondo Decorativo",
   "precio": 24990,
-  "avisado": 24990
+  "avisado": null
  },
  "falabella-148200897": {
   "nombre": "Espejo Redondo Decorativo 60x60 cm Madera",
@@ -26756,7 +26756,7 @@
  },
  "falabella-117106528": {
   "nombre": "Paleta de Sombras Cat Girl Chronicles",
-  "precio": 32490,
+  "precio": 33790,
   "avisado": null
  },
  "falabella-112955544": {
@@ -30076,7 +30076,7 @@
  },
  "falabella-135840802": {
   "nombre": "Parlante Bluetooth Portátil Bass400 160W IPX7 12 Hrs",
-  "precio": 119990,
+  "precio": 139990,
   "avisado": null
  },
  "falabella-142486536": {
@@ -30161,7 +30161,7 @@
  },
  "falabella-149833003": {
   "nombre": "Parlante Bluetooth Portátil Hypebass40 40W IPX5 8 Hrs",
-  "precio": 39990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-157467380": {
@@ -30176,7 +30176,7 @@
  },
  "falabella-150799158": {
   "nombre": "Parlante Bluetooth Portátil Hypebox 100W IPX5 10 Hrs",
-  "precio": 69990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-154080892": {
@@ -30461,7 +30461,7 @@
  },
  "falabella-146607650": {
   "nombre": "Velador 2 Cajón(es) Rustico 68x63x40 cm Café/Gris",
-  "precio": 79990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-151500093": {
@@ -30841,7 +30841,7 @@
  },
  "falabella-140624553": {
   "nombre": "Velador con Rattan Top Living Jakarta con Cajón y Estante",
-  "precio": 49990,
+  "precio": 52990,
   "avisado": null
  },
  "falabella-128247659": {
@@ -31301,7 +31301,7 @@
  },
  "falabella-139449031": {
   "nombre": "Velador Top Living Tromso Con Cajón Negro y Madera",
-  "precio": 29990,
+  "precio": 32990,
   "avisado": null
  },
  "falabella-140624639": {
@@ -31491,7 +31491,7 @@
  },
  "falabella-112823559": {
   "nombre": "Escritorio 2 repisas 123x53x80 cm blanco- olmo alpino",
-  "precio": 45890,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-154597715": {
@@ -31526,7 +31526,7 @@
  },
  "falabella-117733493": {
   "nombre": "Escritorio en L Esquinero Palermo Blanco 151.5x80x115 cm",
-  "precio": 89990,
+  "precio": 91690,
   "avisado": null
  },
  "falabella-146328680": {
@@ -31636,7 +31636,7 @@
  },
  "falabella-151567539": {
   "nombre": "Escritorio Esquinero Estilo Industrial Desk-11 Simil Madera y Metal",
-  "precio": 49847,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-149353733": {
@@ -31731,7 +31731,7 @@
  },
  "falabella-150698641": {
   "nombre": "Escritorio en L Axis Milan 151.5x76.5x116.5 cm",
-  "precio": 124990,
+  "precio": 134990,
   "avisado": null
  },
  "falabella-139923390": {
@@ -31806,7 +31806,7 @@
  },
  "falabella-113598053": {
   "nombre": "Escritorio en L Esquinero Estantería Blanco 120x144x53 cm",
-  "precio": 96390,
+  "precio": 91890,
   "avisado": null
  },
  "falabella-113598061": {
@@ -32396,7 +32396,7 @@
  },
  "falabella-110010098": {
   "nombre": "Ventilador Box 12\" Piso Inox",
-  "precio": 40890,
+  "precio": 40290,
   "avisado": null
  },
  "falabella-110009313": {
@@ -32416,7 +32416,7 @@
  },
  "falabella-110009406": {
   "nombre": "Ventilador de 16\" Pedestal Multicolor",
-  "precio": 52990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-147575335": {
@@ -32476,7 +32476,7 @@
  },
  "falabella-110008929": {
   "nombre": "Ventilador 20\" Industrial Negro",
-  "precio": 83990,
+  "precio": 88990,
   "avisado": null
  },
  "falabella-149778179": {
@@ -32791,7 +32791,7 @@
  },
  "falabella-110008543": {
   "nombre": "Ventilador Piso Blanco",
-  "precio": 79990,
+  "precio": 94990,
   "avisado": null
  },
  "falabella-110541927": {
@@ -33376,7 +33376,7 @@
  },
  "falabella-143094553": {
   "nombre": "Secador BabylissPro Falco",
-  "precio": 186990,
+  "precio": 275000,
   "avisado": null
  },
  "falabella-883613029": {
@@ -34231,7 +34231,7 @@
  },
  "falabella-141763311": {
   "nombre": "Secador Babylisspro Stellato",
-  "precio": 157490,
+  "precio": 209900,
   "avisado": null
  },
  "falabella-116410759": {
@@ -36041,8 +36041,8 @@
  },
  "falabella-155563135": {
   "nombre": "Chaqueta Mujer Suede",
-  "precio": 51990,
-  "avisado": null
+  "precio": 21990,
+  "avisado": 21990
  },
  "falabella-153128918": {
   "nombre": "Chaqueta Deportiva Mujer Regular Fit Manga Larga Cremallera",
@@ -37691,7 +37691,7 @@
  },
  "falabella-80864540": {
   "nombre": "Parlante ULT Tower Max",
-  "precio": 999990,
+  "precio": 1099990,
   "avisado": null
  },
  "falabella-152718549": {
@@ -37716,7 +37716,7 @@
  },
  "falabella-110062249": {
   "nombre": "Escritorio 2 cajones blanco 76x121x43 cm",
-  "precio": 52590,
+  "precio": 50990,
   "avisado": null
  },
  "falabella-112824801": {
@@ -38066,7 +38066,7 @@
  },
  "falabella-883864343": {
   "nombre": "Set Reloj + Billetera Hombre",
-  "precio": 19990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-145782935": {
@@ -38836,7 +38836,7 @@
  },
  "falabella-80144639": {
   "nombre": "Goal Pis Zapatilla Urbana Mujer Verde",
-  "precio": 59990,
+  "precio": 89990,
   "avisado": null
  },
  "falabella-80765117": {
@@ -39210,7 +39210,7 @@
   "avisado": null
  },
  "falabella-80673615": {
-  "nombre": "204L Zapatilla Urbana Mujer Cuero Beige",
+  "nombre": "204L Zapatilla Urbana Unisex Adulto Cuero Beige",
   "precio": 99990,
   "avisado": null
  },
@@ -39426,7 +39426,7 @@
  },
  "falabella-80066499": {
   "nombre": "Goal FRS Zapatilla Urbana Mujer Rojo",
-  "precio": 59990,
+  "precio": 89990,
   "avisado": null
  },
  "falabella-146222052": {
@@ -42986,7 +42986,7 @@
  },
  "falabella-80066495": {
   "nombre": "Goal GRN Zapatilla Urbana Mujer Verde",
-  "precio": 59990,
+  "precio": 89990,
   "avisado": null
  },
  "falabella-160215510": {
@@ -44896,12 +44896,12 @@
  },
  "falabella-156825469": {
   "nombre": "Gilet Mujer",
-  "precio": 23990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-156907197": {
   "nombre": "Gilet Mujer",
-  "precio": 22390,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-156831800": {
@@ -48310,7 +48310,7 @@
   "avisado": null
  },
  "falabella-148387100": {
-  "nombre": "Rimel Mascara de Pestañas Clásica Azul 14g Prosa",
+  "nombre": "Máscara de Pestañas",
   "precio": 13990,
   "avisado": null
  },
@@ -49186,7 +49186,7 @@
  },
  "falabella-131889501": {
   "nombre": "Parlante karaoke bluetooth 6.5\" x2 20w rms Luxor",
-  "precio": 32990,
+  "precio": 31990,
   "avisado": null
  },
  "falabella-130689133": {
@@ -49276,12 +49276,12 @@
  },
  "falabella-110469561": {
   "nombre": "Velador 2 Cajón(es) Charles 31x70x49 cm Café",
-  "precio": 129990,
+  "precio": 109990,
   "avisado": null
  },
  "falabella-113215050": {
   "nombre": "Velador 3 Cajón(es) Dolce 49x64.7x47 cm Café",
-  "precio": 129990,
+  "precio": 109990,
   "avisado": null
  },
  "falabella-146410480": {
@@ -49291,7 +49291,7 @@
  },
  "falabella-110243227": {
   "nombre": "Velador 1 Cajón(es) Ferrara 32x62x41 cm Nogal",
-  "precio": 69990,
+  "precio": 58990,
   "avisado": null
  },
  "falabella-110560685": {
@@ -49396,7 +49396,7 @@
  },
  "falabella-112823694": {
   "nombre": "Velador 2 Cajón(es) Anna 49x70x37 cm Marron",
-  "precio": 124490,
+  "precio": 109990,
   "avisado": null
  },
  "falabella-146416581": {
@@ -50296,7 +50296,7 @@
  },
  "falabella-146607654": {
   "nombre": "Velador 3 Cajón(es) Cottage 48x61.5x35 cm Taupe",
-  "precio": 59990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-148752428": {
@@ -51741,7 +51741,7 @@
  },
  "falabella-6376551": {
   "nombre": "Spray Secante Espinillas Acniben Body Para Cuerpo 150 Ml",
-  "precio": 13290,
+  "precio": 16590,
   "avisado": null
  },
  "falabella-149693169": {
@@ -53691,7 +53691,7 @@
  },
  "falabella-110270980": {
   "nombre": "Velador 3 Cajón(es) BRERA 52x72x41 cm Café",
-  "precio": 222290,
+  "precio": 219990,
   "avisado": null
  },
  "falabella-145241232": {
@@ -56516,7 +56516,7 @@
  },
  "falabella-143436729": {
   "nombre": "Audífonos inalámbricos con noise cancelling WF-C710N",
-  "precio": 62990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-142507779": {
@@ -58576,7 +58576,7 @@
  },
  "falabella-113027980": {
   "nombre": "Billetera Zip-Around",
-  "precio": 39900,
+  "precio": 27930,
   "avisado": null
  },
  "falabella-112793016": {
@@ -60931,7 +60931,7 @@
  },
  "falabella-156925478": {
   "nombre": "Billetera Texture Twi Con Rfid Blocker Morada",
-  "precio": 8190,
+  "precio": 14840,
   "avisado": null
  },
  "falabella-157493826": {
@@ -61576,7 +61576,7 @@
  },
  "falabella-110222765": {
   "nombre": "Velador 1 Puerta 1 Cajón(es) MILAN 35x63.5x45 cm Caramelo",
-  "precio": 65990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-129913691": {
@@ -61637,6 +61637,96 @@
  "falabella-50355425": {
   "nombre": "Crema Lift Arrugas y Firmeza - Textura Rica Beevine Elixir",
   "precio": 45900,
+  "avisado": null
+ },
+ "falabella-80792134": {
+  "nombre": "Chaqueta Mujer",
+  "precio": 64900,
+  "avisado": null
+ },
+ "falabella-80792161": {
+  "nombre": "Chaqueta Mujer",
+  "precio": 64900,
+  "avisado": null
+ },
+ "falabella-160512962": {
+  "nombre": "Gilet Mujer Negro",
+  "precio": 49990,
+  "avisado": null
+ },
+ "falabella-153512706": {
+  "nombre": "Zapatillas Flex Train Negro Unisex adulto",
+  "precio": 82990,
+  "avisado": null
+ },
+ "falabella-144562801": {
+  "nombre": "Billetera Mujer Cuero",
+  "precio": 35990,
+  "avisado": null
+ },
+ "falabella-156857478": {
+  "nombre": "Aros Argolla Mara 17mm Plata Fina 925",
+  "precio": 26910,
+  "avisado": null
+ },
+ "falabella-158005087": {
+  "nombre": "Aros Clásicos Baño Oro 18K con Perla Barroca Rosada de Agua Dulce | Aros Aurora",
+  "precio": 56900,
+  "avisado": null
+ },
+ "falabella-125257204": {
+  "nombre": "Aros Mujer Plata Atrapasueños",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-158005486": {
+  "nombre": "Aros Clásicos Perlas de Río Naturales broche tipo Gancho con Micro Circones | Aros Gala",
+  "precio": 30900,
+  "avisado": null
+ },
+ "falabella-156606749": {
+  "nombre": "Set Collar Y Aros Mujer Argolla Y Piedras",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-158532709": {
+  "nombre": "HD Skin Hydra Glow Base de maquillaje - 1N14 30ml",
+  "precio": 57990,
+  "avisado": null
+ },
+ "falabella-160819181": {
+  "nombre": "Base de maquillaje HD equilibrante y perfeccionadora - 214W0 Arena de - 30 ml",
+  "precio": 67990,
+  "avisado": null
+ },
+ "falabella-160819171": {
+  "nombre": "Base de maquillaje HD equilibrante y perfeccionadora - 106N Linen de - 30 ml",
+  "precio": 67990,
+  "avisado": null
+ },
+ "falabella-160819175": {
+  "nombre": "Base de maquillaje HD Skin Balancing and Perfecting - 108W Shell de - 30 ml",
+  "precio": 67990,
+  "avisado": null
+ },
+ "falabella-160467446": {
+  "nombre": "Paleta de sombras de ojos Luxury Bella",
+  "precio": 98756,
+  "avisado": null
+ },
+ "falabella-158531145": {
+  "nombre": "Paleta de Sombras Ombres G 4 Colores - 258 Wild Nudes 4 x2.2g",
+  "precio": 70990,
+  "avisado": null
+ },
+ "falabella-132930386": {
+  "nombre": "Gold Lift Crema Noche 50 G",
+  "precio": 17990,
+  "avisado": null
+ },
+ "falabella-133346967": {
+  "nombre": "Ventilador 3 en 1 Inox",
+  "precio": 59990,
   "avisado": null
  }
 }
