@@ -20636,7 +20636,7 @@
  },
  "falabella-80670274": {
   "nombre": "Collar Collier Trilogía de Corazones con Halo Mujer",
-  "precio": 93800,
+  "precio": 134000,
   "avisado": null
  },
  "falabella-17571115": {
@@ -22111,7 +22111,7 @@
  },
  "falabella-156589346": {
   "nombre": "Foco de techo KRUSNATE, 2 focos, blanco",
-  "precio": 3990,
+  "precio": 5990,
   "avisado": null
  },
  "falabella-142373398": {
@@ -23301,8 +23301,8 @@
  },
  "falabella-152034162": {
   "nombre": "Set de espejos redondos decorativos forma Rayos de Sol",
-  "precio": 15990,
-  "avisado": null
+  "precio": 8990,
+  "avisado": 8990
  },
  "falabella-114130082": {
   "nombre": "Espejo Vinilo Pared Adhesivo Jm339 Decorativo Acrílico",
@@ -33346,7 +33346,7 @@
  },
  "falabella-137814338": {
   "nombre": "Secador de Pelo Multistyler 8 en 1 - M10",
-  "precio": 159990,
+  "precio": 149990,
   "avisado": null
  },
  "falabella-153238421": {
@@ -33386,7 +33386,7 @@
  },
  "falabella-137814266": {
   "nombre": "Secador de Pelo Antifrizz H3",
-  "precio": 59990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-17526202": {
@@ -33441,7 +33441,7 @@
  },
  "falabella-137814204": {
   "nombre": "Secador de Pelo Antifrizz H6",
-  "precio": 79990,
+  "precio": 89990,
   "avisado": null
  },
  "falabella-153777377": {
@@ -33581,7 +33581,7 @@
  },
  "falabella-17107096": {
   "nombre": "Secador Eolic Mini",
-  "precio": 11990,
+  "precio": 12990,
   "avisado": null
  },
  "falabella-153701800": {
@@ -33936,7 +33936,7 @@
  },
  "falabella-5799709": {
   "nombre": "Secador Diamond Ceramic",
-  "precio": 17990,
+  "precio": 18990,
   "avisado": null
  },
  "falabella-144021660": {
@@ -45036,7 +45036,7 @@
  },
  "falabella-158109405": {
   "nombre": "Escritorio Gamer PC 9424 120 cm Negro/Azul 120x54x76 cm",
-  "precio": 106399,
+  "precio": 55199,
   "avisado": null
  },
  "falabella-160281100": {
@@ -49431,7 +49431,7 @@
  },
  "falabella-136907591": {
   "nombre": "Velador 2 Niveles 2 Cajones 53*40*34",
-  "precio": 25990,
+  "precio": 28990,
   "avisado": null
  },
  "falabella-146222710": {
@@ -51741,7 +51741,7 @@
  },
  "falabella-6376551": {
   "nombre": "Spray Secante Espinillas Acniben Body Para Cuerpo 150 Ml",
-  "precio": 16590,
+  "precio": 20990,
   "avisado": null
  },
  "falabella-149693169": {
@@ -62402,6 +62402,31 @@
  "falabella-147728543": {
   "nombre": "VENTILADOR SOBREMESA KVS-9DN NEGRO 9",
   "precio": 29990,
+  "avisado": null
+ },
+ "falabella-158433546": {
+  "nombre": "Chaqueta Roja de Mezclilla con Tachuelas Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-156311121": {
+  "nombre": "Chaqueta Mujer Gamuza Larga",
+  "precio": 69990,
+  "avisado": null
+ },
+ "falabella-158406101": {
+  "nombre": "Chaqueta Moto Marrón Chocolate Y Negro con Cinturón Mujer Oversize",
+  "precio": 45990,
+  "avisado": null
+ },
+ "falabella-158433466": {
+  "nombre": "Chaqueta Corta Blanca de Mezclilla Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-129130556": {
+  "nombre": "Bandeja secaplatos de silicona SinkSide Negro",
+  "precio": 27990,
   "avisado": null
  }
 }
