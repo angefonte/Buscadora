@@ -9681,7 +9681,7 @@
  },
  "falabella-150312225": {
   "nombre": "Chaqueta Denim Mujer",
-  "precio": 21990,
+  "precio": 33590,
   "avisado": null
  },
  "falabella-153164970": {
@@ -13391,7 +13391,7 @@
  },
  "falabella-140481378": {
   "nombre": "Zapatillas Grand Court Platforma",
-  "precio": 42990,
+  "precio": 38990,
   "avisado": null
  },
  "falabella-128180489": {
@@ -14336,7 +14336,7 @@
  },
  "falabella-150998722": {
   "nombre": "Zapatillas Running Mujer 520 v9 Rosada",
-  "precio": 69990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-80784151": {
@@ -16050,7 +16050,7 @@
   "avisado": null
  },
  "falabella-157350787": {
-  "nombre": "Cartera Mujer Cruzada",
+  "nombre": "Cartera Bandolera Mujer Boho Strap",
   "precio": 26390,
   "avisado": null
  },
@@ -19805,7 +19805,7 @@
   "avisado": null
  },
  "falabella-157837527": {
-  "nombre": "Aros Mujer Plata 925",
+  "nombre": "Aros Tipo Aro de Plata 925 con Motivo Floral para Mujer",
   "precio": 99990,
   "avisado": null
  },
@@ -20840,7 +20840,7 @@
   "avisado": null
  },
  "falabella-156508000": {
-  "nombre": "Collar Mujer Colgante",
+  "nombre": "Collar Mujer",
   "precio": 14990,
   "avisado": null
  },
@@ -22401,8 +22401,8 @@
  },
  "falabella-883334385": {
   "nombre": "Espejo De Pared Redondo Decorativo",
-  "precio": 54990,
-  "avisado": null
+  "precio": 24990,
+  "avisado": 24990
  },
  "falabella-148200897": {
   "nombre": "Espejo Redondo Decorativo 60x60 cm Madera",
@@ -23576,7 +23576,7 @@
  },
  "falabella-50165579": {
   "nombre": "YSL All Hours Foundation - Base de Maquillaje Mate Luminosa - Alta Duración 24 Horas",
-  "precio": 62990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-80139437": {
@@ -27761,7 +27761,7 @@
  },
  "falabella-132930186": {
   "nombre": "Crema Facial Aclaradora 100 GR",
-  "precio": 6990,
+  "precio": 4690,
   "avisado": null
  },
  "falabella-132930230": {
@@ -30861,7 +30861,7 @@
  },
  "falabella-115696722": {
   "nombre": "Velador España 45x60x31 cm Café",
-  "precio": 20690,
+  "precio": 27990,
   "avisado": null
  },
  "falabella-144405534": {
@@ -32776,7 +32776,7 @@
  },
  "falabella-110009843": {
   "nombre": "Ventilador 16\" Mural Inox",
-  "precio": 44990,
+  "precio": 42990,
   "avisado": null
  },
  "falabella-111262519": {
@@ -34416,7 +34416,7 @@
  },
  "falabella-156320763": {
   "nombre": "Zapatillas Running Mujer Dynasoft Nitrel V6",
-  "precio": 69990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-157894421": {
@@ -34506,7 +34506,7 @@
  },
  "falabella-150435941": {
   "nombre": "Mochila Mujer Microfibra",
-  "precio": 24990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-157175106": {
@@ -37106,7 +37106,7 @@
  },
  "falabella-156518585": {
   "nombre": "Zapatillas Running Mujer 680 v9 Negras/Blanco",
-  "precio": 79990,
+  "precio": 63990,
   "avisado": null
  },
  "falabella-154468510": {
@@ -42241,7 +42241,7 @@
  },
  "falabella-80626660": {
   "nombre": "Mochila Mujer",
-  "precio": 71940,
+  "precio": 119900,
   "avisado": null
  },
  "falabella-148629470": {
@@ -42251,7 +42251,7 @@
  },
  "falabella-150570506": {
   "nombre": "Mochila Mujer",
-  "precio": 21990,
+  "precio": 31990,
   "avisado": null
  },
  "falabella-141056036": {
@@ -43946,7 +43946,7 @@
  },
  "falabella-129310934": {
   "nombre": "Zapatilla Negro Mujer 48061",
-  "precio": 29990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-127064837": {
@@ -45936,7 +45936,7 @@
  },
  "falabella-145206705": {
   "nombre": "Blazer Fiorella Estructura Beige Mujer",
-  "precio": 62990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-144233260": {
@@ -56027,7 +56027,7 @@
  "falabella-156199246": {
   "nombre": "Blazer 1 Botón Bolsillos con Solapa Rojo Mujer",
   "precio": 21990,
-  "avisado": 21990
+  "avisado": null
  },
  "falabella-158689306": {
   "nombre": "Zapatillas Urbanas Unisex 574 Azules/Blanca",
@@ -61731,7 +61731,7 @@
  },
  "falabella-160498728": {
   "nombre": "Gilet Mujer Beige",
-  "precio": 39990,
+  "precio": 27990,
   "avisado": null
  },
  "falabella-160498263": {
@@ -62697,6 +62697,151 @@
  "falabella-157493426": {
   "nombre": "Zapatillas Urbanas Unisex 509 Blanca",
   "precio": 84990,
+  "avisado": null
+ },
+ "falabella-80614506": {
+  "nombre": "Mochila Mujer Notebook Alpha",
+  "precio": 34990,
+  "avisado": null
+ },
+ "falabella-139942269": {
+  "nombre": "Pack Bakan Escolar Mujer Emoticones Rosado",
+  "precio": 35990,
+  "avisado": null
+ },
+ "falabella-139760207": {
+  "nombre": "LONCHERA VARI 8 LT MUJER",
+  "precio": 17990,
+  "avisado": null
+ },
+ "falabella-139957181": {
+  "nombre": "Pack Atomico Escolar Mujer Mix Camo Cafe",
+  "precio": 36390,
+  "avisado": null
+ },
+ "falabella-80626598": {
+  "nombre": "Mochila Mujer",
+  "precio": 139900,
+  "avisado": null
+ },
+ "falabella-17466906": {
+  "nombre": "Mochila Mujer",
+  "precio": 54900,
+  "avisado": null
+ },
+ "falabella-17466904": {
+  "nombre": "Mochila Mujer",
+  "precio": 54900,
+  "avisado": null
+ },
+ "falabella-132459861": {
+  "nombre": "Mochila Mujer Delia Negro",
+  "precio": 139000,
+  "avisado": null
+ },
+ "falabella-80704914": {
+  "nombre": "Mochila Mujer",
+  "precio": 120000,
+  "avisado": null
+ },
+ "falabella-132460035": {
+  "nombre": "Mochila Mujer Seoul Rosa",
+  "precio": 120000,
+  "avisado": null
+ },
+ "falabella-141272197": {
+  "nombre": "Mochila Ejecutiva Mujer Boogy New Negro",
+  "precio": 35990,
+  "avisado": null
+ },
+ "falabella-139507869": {
+  "nombre": "Lonchera Stanley Negra",
+  "precio": 12990,
+  "avisado": null
+ },
+ "falabella-150583010": {
+  "nombre": "Mochila Mujer",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-155214291": {
+  "nombre": "Mochila De Mujer",
+  "precio": 47979,
+  "avisado": null
+ },
+ "falabella-153161880": {
+  "nombre": "Mochila Mujer",
+  "precio": 43990,
+  "avisado": null
+ },
+ "falabella-151120803": {
+  "nombre": "Mochila Mujer",
+  "precio": 120000,
+  "avisado": null
+ },
+ "falabella-150570504": {
+  "nombre": "Mochila Mujer",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-140143925": {
+  "nombre": "Mochila Mujer",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-80037521": {
+  "nombre": "Mochila Originals Matte Blossom Mini Mujer Bag",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-140020209": {
+  "nombre": "Mochila Ejecutiva Mujer Pulse Malva",
+  "precio": 30990,
+  "avisado": null
+ },
+ "falabella-139942179": {
+  "nombre": "Mochila Mujer",
+  "precio": 42990,
+  "avisado": null
+ },
+ "falabella-142387387": {
+  "nombre": "Mochilas De Piel Para Mujer Mochila Vintage",
+  "precio": 55990,
+  "avisado": null
+ },
+ "falabella-139970214": {
+  "nombre": "Mochila Mujer Urbana",
+  "precio": 19590,
+  "avisado": null
+ },
+ "falabella-150607270": {
+  "nombre": "Mochila Mujer Venza Kawaii Malva",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-144061516": {
+  "nombre": "Mochila Mujer Lona Vélez",
+  "precio": 97990,
+  "avisado": null
+ },
+ "falabella-142258037": {
+  "nombre": "Mochila Mujer",
+  "precio": 35990,
+  "avisado": null
+ },
+ "falabella-884008571": {
+  "nombre": "Billetera Mujer",
+  "precio": 9990,
+  "avisado": null
+ },
+ "falabella-117436416": {
+  "nombre": "Aros Argolla Barra 18mm Plata Fina 925",
+  "precio": 24210,
+  "avisado": null
+ },
+ "falabella-125079017": {
+  "nombre": "Aros Perla y Hojas Circones Plateado",
+  "precio": 11990,
   "avisado": null
  }
 }
