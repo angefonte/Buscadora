@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -29336,7 +29336,7 @@
  },
  "falabella-149156941": {
   "nombre": "Audífonos Inalámbricos Bluetooth Evo 2Gen",
-  "precio": 19990,
+  "precio": 23990,
   "avisado": 19990
  },
  "falabella-80526941": {
@@ -36766,7 +36766,7 @@
  },
  "falabella-80864541": {
   "nombre": "Parlante ULT Tower 7",
-  "precio": 369990,
+  "precio": 389990,
   "avisado": null
  },
  "falabella-156904496": {
@@ -42621,7 +42621,7 @@
  },
  "falabella-147216114": {
   "nombre": "Audifonos Inalambricos Bluetooth Pro 2da Generación Powerbank",
-  "precio": 19980,
+  "precio": 16990,
   "avisado": 16990
  },
  "falabella-146240887": {
@@ -45421,7 +45421,7 @@
  },
  "falabella-146295502": {
   "nombre": "Zapatilla Mujer Court-Graffik Plataforma - Negro",
-  "precio": 55990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-80722072": {
@@ -47121,7 +47121,7 @@
  },
  "falabella-156821318": {
   "nombre": "Billetera Stacey Slg Medium Zip Around",
-  "precio": 26940,
+  "precio": 44900,
   "avisado": null
  },
  "falabella-158055481": {
@@ -52841,7 +52841,7 @@
  },
  "falabella-143226839": {
   "nombre": "Audífonos Inalámbricos Zeus H510-PRO Blanco",
-  "precio": 81990,
+  "precio": 57990,
   "avisado": null
  },
  "falabella-110672647": {
@@ -63737,6 +63737,61 @@
  "falabella-157375846": {
   "nombre": "SKIN1004 MADAGASCAR CENTELLA HYALU-CICA FIRST AMPOULE 100 ML",
   "precio": 29990,
+  "avisado": null
+ },
+ "falabella-80064565": {
+  "nombre": "Zapatilla Urbana Mujer Blanco",
+  "precio": 49990,
+  "avisado": null
+ },
+ "falabella-882662242": {
+  "nombre": "Espejo De Baño Decorativo Dorado 19.5 x 12 x 27.5cm",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-151528710": {
+  "nombre": "Vinil Espejo Privacidad Papel Ventanas Pelicula Decorativo Pegatina Espejo Cristal Plata",
+  "precio": 8490,
+  "avisado": null
+ },
+ "falabella-159187436": {
+  "nombre": "Espejo Decorativo De Pared 14557cm",
+  "precio": 44990,
+  "avisado": null
+ },
+ "falabella-159187428": {
+  "nombre": "Espejo Decorativo De Pared 114cm",
+  "precio": 93990,
+  "avisado": null
+ },
+ "falabella-154357735": {
+  "nombre": "Espejo de Pared Decorativo",
+  "precio": 46990,
+  "avisado": null
+ },
+ "falabella-142722690": {
+  "nombre": "Espejo Decorativo de Muro",
+  "precio": 181990,
+  "avisado": null
+ },
+ "falabella-159501885": {
+  "nombre": "Suero Facial Efecto Lifting Líquido 5ml (La Prairie Skin Caviar Liquid Lift Serum)",
+  "precio": 50990,
+  "avisado": null
+ },
+ "falabella-145215236": {
+  "nombre": "Audifonos Deportivos de Conducción Ósea IPX8 BE20 Negro",
+  "precio": 44990,
+  "avisado": null
+ },
+ "falabella-142088491": {
+  "nombre": "Audifonos Deportivos de Conducción Ósea IPX8 BE17 Negro",
+  "precio": 49990,
+  "avisado": null
+ },
+ "falabella-151132926": {
+  "nombre": "Velador moderno Top living Crema 2 Cajones Amplios Patas metal reforzado",
+  "precio": 62990,
   "avisado": null
  }
 }
