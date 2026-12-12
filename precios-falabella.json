@@ -11321,7 +11321,7 @@
  },
  "falabella-80764835": {
   "nombre": "Samba OG Zapatilla Urbana Unisex Adulto Cuero Blanco",
-  "precio": 99990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-80765121": {
@@ -11631,7 +11631,7 @@
  },
  "falabella-80255252": {
   "nombre": "VL Court Bold Zapatilla Urbana Mujer Negro",
-  "precio": 79990,
+  "precio": 55990,
   "avisado": null
  },
  "falabella-6460453": {
@@ -11796,7 +11796,7 @@
  },
  "falabella-80764848": {
   "nombre": "Gazelle Bold W Zapatilla Urbana Mujer Cuero Café",
-  "precio": 99990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-157741237": {
@@ -11881,7 +11881,7 @@
  },
  "falabella-80764811": {
   "nombre": "Gazelle Bold W Zapatilla Urbana Mujer Cuero Verde",
-  "precio": 72990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-157907535": {
@@ -13411,7 +13411,7 @@
  },
  "falabella-80649063": {
   "nombre": "Terrex Anylander Mid RRDY Zapatilla Outdoor Mujer Gris",
-  "precio": 84990,
+  "precio": 58990,
   "avisado": null
  },
  "falabella-150588491": {
@@ -13616,7 +13616,7 @@
  },
  "falabella-80764847": {
   "nombre": "Gazelle Bold W Zapatilla Urbana Mujer Cuero Beige",
-  "precio": 99990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-144650671": {
@@ -13671,7 +13671,7 @@
  },
  "falabella-80764845": {
   "nombre": "Gazelle Bold W Zapatilla Urbana Mujer Cuero Rosado",
-  "precio": 79990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-159596230": {
@@ -16871,7 +16871,7 @@
  },
  "falabella-142387259": {
   "nombre": "Bolso Hombro Diagonal Cruz Lona Engrosada Ocio Diario",
-  "precio": 31990,
+  "precio": 32990,
   "avisado": null
  },
  "falabella-150144176": {
@@ -27201,7 +27201,7 @@
  },
  "falabella-7019026": {
   "nombre": "Crema Hidratante 454 gr",
-  "precio": 17990,
+  "precio": 20190,
   "avisado": null
  },
  "falabella-7115070": {
@@ -34306,7 +34306,7 @@
  },
  "falabella-153717418": {
   "nombre": "Gama Secador Tempo 5D Sensi Moon",
-  "precio": 31493,
+  "precio": 24690,
   "avisado": null
  },
  "falabella-153701866": {
@@ -34326,7 +34326,7 @@
  },
  "falabella-153701748": {
   "nombre": "Gama Secador Tempo Sensi 5d Gold",
-  "precio": 31493,
+  "precio": 24690,
   "avisado": null
  },
  "falabella-883918995": {
@@ -39240,7 +39240,7 @@
   "avisado": null
  },
  "falabella-148387074": {
-  "nombre": "Rimel Mascara Para Pestañas Transparente Crystal Gel Prosa",
+  "nombre": "Máscara De Pestañas Crystal Gel Prosa",
   "precio": 15990,
   "avisado": null
  },
@@ -46606,7 +46606,7 @@
  },
  "falabella-80259284": {
   "nombre": "Sambae Zapatilla Urbana Mujer Negro",
-  "precio": 99990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-50351067": {
@@ -46741,7 +46741,7 @@
  },
  "falabella-50308450": {
   "nombre": "Gazelle Bold Zapatilla Urbana Mujer Verde",
-  "precio": 99990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-80649045": {
@@ -46791,7 +46791,7 @@
  },
  "falabella-80764818": {
   "nombre": "Gazelle Indoor W Zapatilla Urbana Mujer Cuero Beige",
-  "precio": 99990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-80504526": {
@@ -64172,6 +64172,46 @@
  "falabella-125168308": {
   "nombre": "Ventilador 9\" Sobremesa Negro",
   "precio": 19990,
+  "avisado": null
+ },
+ "falabella-158663815": {
+  "nombre": "Zapatilla Junior Suede Xl Azul",
+  "precio": 46190,
+  "avisado": null
+ },
+ "falabella-160994463": {
+  "nombre": "Zapatilla Five-0 Unisex Blanco",
+  "precio": 89990,
+  "avisado": null
+ },
+ "falabella-160994485": {
+  "nombre": "Zapatilla Five-0 Unisex Gris",
+  "precio": 89990,
+  "avisado": null
+ },
+ "falabella-160994422": {
+  "nombre": "Zapatilla Five-0 Unisex Mono Negro",
+  "precio": 89990,
+  "avisado": null
+ },
+ "falabella-152221219": {
+  "nombre": "Le Pliage Xtra Bolso de mujer XS L1500 987 P55",
+  "precio": 694990,
+  "avisado": null
+ },
+ "falabella-152446766": {
+  "nombre": "Mochila Mujer",
+  "precio": 13990,
+  "avisado": null
+ },
+ "falabella-prod39597946": {
+  "nombre": "LE ROUGE DUO ULTRA TENUE Dúo para Labios de Larga Duración",
+  "precio": 54200,
+  "avisado": null
+ },
+ "falabella-122169877": {
+  "nombre": "Velador Nordic 2 Gavetas Blanco/Gris",
+  "precio": 49990,
   "avisado": null
  }
 }
