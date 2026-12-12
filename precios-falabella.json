@@ -18171,7 +18171,7 @@
  },
  "falabella-157400882": {
   "nombre": "Mochila de Mujer Albacete SC7 Mediana Negra",
-  "precio": 26990,
+  "precio": 18990,
   "avisado": null
  },
  "falabella-152735172": {
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -41956,7 +41956,7 @@
  },
  "falabella-156965236": {
   "nombre": "Zapatillas Urbanas Mujer 574 Beige/Multicolor",
-  "precio": 47990,
+  "precio": 79990,
   "avisado": null
  },
  "falabella-156479190": {
@@ -44611,7 +44611,7 @@
  },
  "falabella-159559031": {
   "nombre": "Base de maquillaje y corrector en formato cushion (Skin Caviar Concealer Foundation Cushion)",
-  "precio": 249990,
+  "precio": 199990,
   "avisado": null
  },
  "falabella-15239685": {
@@ -63847,6 +63847,56 @@
  "falabella-145652287": {
   "nombre": "Audifono Recargable Mejorar Capacidad Auditiva Para Sordos",
   "precio": 11623,
+  "avisado": null
+ },
+ "falabella-80893334": {
+  "nombre": "Optix Zapatilla Urbana Mujer Blanco",
+  "precio": 74990,
+  "avisado": null
+ },
+ "falabella-154872484": {
+  "nombre": "Zapatillas Urbanas Mujer Rebound Femme Blanco",
+  "precio": 64990,
+  "avisado": null
+ },
+ "falabella-80903647": {
+  "nombre": "Speedcat Go Zapatilla Urbana Mujer Negro",
+  "precio": 79990,
+  "avisado": null
+ },
+ "falabella-80903648": {
+  "nombre": "Speedcat Go Zapatilla Urbana Mujer Rojo",
+  "precio": 79990,
+  "avisado": null
+ },
+ "falabella-80903642": {
+  "nombre": "Speedcat Go Zapatilla Urbana Mujer Rosado",
+  "precio": 79990,
+  "avisado": null
+ },
+ "falabella-80903641": {
+  "nombre": "Speedcat Go Zapatilla Urbana Mujer Beige",
+  "precio": 79990,
+  "avisado": null
+ },
+ "falabella-80665075": {
+  "nombre": "Pounce Lite Zapatilla Running Mujer Negro",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-17055219": {
+  "nombre": "Velador España",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-149579290": {
+  "nombre": "Mini Ventilador Mesa - Escritorio Portatil Carga Con Usb color VERDE",
+  "precio": 6000,
+  "avisado": null
+ },
+ "falabella-158112224": {
+  "nombre": "Secador Bora Coconut Almond Active Oil 2200w",
+  "precio": 34990,
   "avisado": null
  }
 }
