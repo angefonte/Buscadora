@@ -25801,7 +25801,7 @@
  },
  "falabella-148434432": {
   "nombre": "Ultra Pack X 6 Rimel + Aceite Alargador Prosa",
-  "precio": 99990,
+  "precio": 89991,
   "avisado": null
  },
  "falabella-148429930": {
@@ -32461,7 +32461,7 @@
  },
  "falabella-136706515": {
   "nombre": "Pack 2 Ventiladores Lámpara LED",
-  "precio": 53990,
+  "precio": 51490,
   "avisado": null
  },
  "falabella-140016087": {
@@ -36351,12 +36351,12 @@
  },
  "falabella-148429932": {
   "nombre": "Pack Rimel Maxi Volumen 4 en 1 + Silicon Profesional Prosa",
-  "precio": 31990,
+  "precio": 28791,
   "avisado": null
  },
  "falabella-145349339": {
   "nombre": "Mascaras Profesional 4 en 1 + Silicon + Maxi Volumen Prosa",
-  "precio": 47990,
+  "precio": 43191,
   "avisado": null
  },
  "falabella-139338808": {
@@ -44531,7 +44531,7 @@
  },
  "falabella-139096183": {
   "nombre": "Bolso Mochila Viaje Maverick New Malva",
-  "precio": 41990,
+  "precio": 51990,
   "avisado": null
  },
  "falabella-158018805": {
@@ -44611,7 +44611,7 @@
  },
  "falabella-159559031": {
   "nombre": "Base de maquillaje y corrector en formato cushion (Skin Caviar Concealer Foundation Cushion)",
-  "precio": 249990,
+  "precio": 199990,
   "avisado": null
  },
  "falabella-15239685": {
@@ -55575,7 +55575,7 @@
   "avisado": null
  },
  "falabella-151852602": {
-  "nombre": "Secador De Pelo 1 Unidad FZ208",
+  "nombre": "Secador de pelo plegable para viaje",
   "precio": 17990,
   "avisado": null
  },
@@ -63431,8 +63431,8 @@
  },
  "falabella-149575019": {
   "nombre": "Serum Facial Peach 70 con Niacinamida – Despigmentante y Renovador",
-  "precio": 34990,
-  "avisado": null
+  "precio": 18990,
+  "avisado": 18990
  },
  "falabella-152587203": {
   "nombre": "Zapatilla Mujer Dropset Base",
@@ -64262,6 +64262,146 @@
  "falabella-129232517": {
   "nombre": "Aros Mujer Plata Fina 925",
   "precio": 16020,
+  "avisado": null
+ },
+ "falabella-156958541": {
+  "nombre": "Cartera Mujer Bandolera",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-127723803": {
+  "nombre": "Lonchera Termica Buffer Bolso Almuerzo y Mochila 2 en 1 - Beige",
+  "precio": 15990,
+  "avisado": null
+ },
+ "falabella-127723801": {
+  "nombre": "Lonchera Termica Buffer Bolso Almuerzo y Mochila 2 en 1 - Negro",
+  "precio": 15990,
+  "avisado": null
+ },
+ "falabella-5792692": {
+  "nombre": "Bolso Maternal Kaos",
+  "precio": 269000,
+  "avisado": null
+ },
+ "falabella-17558399": {
+  "nombre": "Bolso Shopper Doble Asa Mujer",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-140630168": {
+  "nombre": "Lonchera Termica Buffer Bolso Almuerzo y Mochila 2 en 1 - Purpura",
+  "precio": 15990,
+  "avisado": null
+ },
+ "falabella-146660449": {
+  "nombre": "Mochila Jester Unisex Negro",
+  "precio": 99990,
+  "avisado": null
+ },
+ "falabella-153161830": {
+  "nombre": "Bolso impermeable para mujer",
+  "precio": 28990,
+  "avisado": null
+ },
+ "falabella-153161820": {
+  "nombre": "Bolso impermeable para mujer",
+  "precio": 28990,
+  "avisado": null
+ },
+ "falabella-150144206": {
+  "nombre": "Bolso Mujer",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-150144226": {
+  "nombre": "Bolso Mujer",
+  "precio": 48990,
+  "avisado": null
+ },
+ "falabella-150143441": {
+  "nombre": "Bolso Mujer",
+  "precio": 38990,
+  "avisado": null
+ },
+ "falabella-150143811": {
+  "nombre": "Bolso Mujer",
+  "precio": 38990,
+  "avisado": null
+ },
+ "falabella-80887704": {
+  "nombre": "Bolso Mujer",
+  "precio": 319000,
+  "avisado": null
+ },
+ "falabella-80887482": {
+  "nombre": "Bolso Mujer",
+  "precio": 319000,
+  "avisado": null
+ },
+ "falabella-80887417": {
+  "nombre": "Bolso Mujer",
+  "precio": 421000,
+  "avisado": null
+ },
+ "falabella-80887401": {
+  "nombre": "Bolso Mujer",
+  "precio": 387000,
+  "avisado": null
+ },
+ "falabella-80887736": {
+  "nombre": "Bolso Mujer",
+  "precio": 269000,
+  "avisado": null
+ },
+ "falabella-80887630": {
+  "nombre": "Bolso Mujer",
+  "precio": 319000,
+  "avisado": null
+ },
+ "falabella-80887330": {
+  "nombre": "Bolso Mujer",
+  "precio": 421000,
+  "avisado": null
+ },
+ "falabella-80887352": {
+  "nombre": "Bolso Mujer",
+  "precio": 336000,
+  "avisado": null
+ },
+ "falabella-80887457": {
+  "nombre": "Bolso Mujer",
+  "precio": 319000,
+  "avisado": null
+ },
+ "falabella-80887501": {
+  "nombre": "Bolso Mujer",
+  "precio": 319000,
+  "avisado": null
+ },
+ "falabella-80852094": {
+  "nombre": "Bolso Mujer",
+  "precio": 387000,
+  "avisado": null
+ },
+ "falabella-80852107": {
+  "nombre": "Bolso Mujer",
+  "precio": 235000,
+  "avisado": null
+ },
+ "falabella-80852220": {
+  "nombre": "Bolso Mujer",
+  "precio": 421000,
+  "avisado": null
+ },
+ "falabella-80852052": {
+  "nombre": "Bolso Mujer",
+  "precio": 336000,
+  "avisado": null
+ },
+ "falabella-80851992": {
+  "nombre": "Bolso Mujer",
+  "precio": 336000,
   "avisado": null
  }
 }
