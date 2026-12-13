@@ -22401,7 +22401,7 @@
  },
  "falabella-883334385": {
   "nombre": "Espejo De Pared Redondo Decorativo",
-  "precio": 24990,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-148200897": {
@@ -42866,7 +42866,7 @@
  },
  "falabella-80707190": {
   "nombre": "Repair N Renew Night Serum",
-  "precio": 44990,
+  "precio": 31490,
   "avisado": null
  },
  "falabella-157296704": {
@@ -45941,7 +45941,7 @@
  },
  "falabella-144233260": {
   "nombre": "Blazer Mujer Cadena",
-  "precio": 70990,
+  "precio": 87990,
   "avisado": null
  },
  "falabella-152866443": {
@@ -55575,7 +55575,7 @@
   "avisado": null
  },
  "falabella-151852602": {
-  "nombre": "Secador de pelo plegable para viaje",
+  "nombre": "Secador De Pelo 1 Unidad FZ208",
   "precio": 17990,
   "avisado": null
  },
@@ -63432,7 +63432,7 @@
  "falabella-149575019": {
   "nombre": "Serum Facial Peach 70 con Niacinamida – Despigmentante y Renovador",
   "precio": 18990,
-  "avisado": 18990
+  "avisado": null
  },
  "falabella-152587203": {
   "nombre": "Zapatilla Mujer Dropset Base",
@@ -64402,6 +64402,31 @@
  "falabella-80851992": {
   "nombre": "Bolso Mujer",
   "precio": 336000,
+  "avisado": null
+ },
+ "falabella-80878111": {
+  "nombre": "Cartera Mujer",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-159756653": {
+  "nombre": "Mochila de Mujer Monaco SC7 Grande Negra",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-112745901": {
+  "nombre": "Aros Bebé Circón Blanco Enchapado Oro 18K",
+  "precio": 17010,
+  "avisado": null
+ },
+ "falabella-6551909": {
+  "nombre": "Mascara de Pestanas Monsieur Big 01 10 ml",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-155724529": {
+  "nombre": "Ventilador Mini Portátil De Mano Y De Escritorio Recargable",
+  "precio": 10990,
   "avisado": null
  }
 }
