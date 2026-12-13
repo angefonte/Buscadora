@@ -10686,7 +10686,7 @@
  },
  "falabella-154731821": {
   "nombre": "Blazer Mujer",
-  "precio": 49990,
+  "precio": 43190,
   "avisado": null
  },
  "falabella-154943941": {
@@ -10850,8 +10850,8 @@
   "avisado": null
  },
  "falabella-154731825": {
-  "nombre": "Blazer Afla Mujer Uva",
-  "precio": 49990,
+  "nombre": "Blazer Mujer",
+  "precio": 43190,
   "avisado": null
  },
  "falabella-157311080": {
@@ -13331,7 +13331,7 @@
  },
  "falabella-152601394": {
   "nombre": "Zapatillas Mujer Padel Speed",
-  "precio": 83990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-143772951": {
@@ -13431,7 +13431,7 @@
  },
  "falabella-155806956": {
   "nombre": "Zapatilla Mujer HANDBALL SPEZIAL LOAFER",
-  "precio": 64990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-80765148": {
@@ -13561,7 +13561,7 @@
  },
  "falabella-152636503": {
   "nombre": "Zapatillas Urbano Grand Court Mujer",
-  "precio": 50990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-152598340": {
@@ -13676,7 +13676,7 @@
  },
  "falabella-159596230": {
   "nombre": "Zapatillas Campus 00s",
-  "precio": 113990,
+  "precio": 120990,
   "avisado": null
  },
  "falabella-159998924": {
@@ -13686,7 +13686,7 @@
  },
  "falabella-159719164": {
   "nombre": "Zapatillas Sambae de running",
-  "precio": 113990,
+  "precio": 120990,
   "avisado": null
  },
  "falabella-159617308": {
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
+  "nombre": "Mascara De Pestañas Hidratante",
   "precio": 14391,
   "avisado": null
  },
@@ -34416,7 +34416,7 @@
  },
  "falabella-156320763": {
   "nombre": "Zapatillas Running Mujer Dynasoft Nitrel V6",
-  "precio": 49990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-157894421": {
@@ -39021,7 +39021,7 @@
  },
  "falabella-160073716": {
   "nombre": "Zapatillas Astir de running",
-  "precio": 79990,
+  "precio": 110990,
   "avisado": null
  },
  "falabella-160204198": {
@@ -41370,8 +41370,8 @@
   "avisado": null
  },
  "falabella-156260508": {
-  "nombre": "Blazer Afla Mujer Azul",
-  "precio": 49990,
+  "nombre": "Blazer Mujer",
+  "precio": 43190,
   "avisado": null
  },
  "falabella-151789477": {
@@ -43895,8 +43895,8 @@
   "avisado": null
  },
  "falabella-154731838": {
-  "nombre": "Blazer Afla Mujer Beige",
-  "precio": 49990,
+  "nombre": "Blazer Mujer Nelia",
+  "precio": 43190,
   "avisado": null
  },
  "falabella-157708971": {
@@ -46181,7 +46181,7 @@
  },
  "falabella-135526996": {
   "nombre": "Pack 2 Quita Carnosidades Frasco 15ml",
-  "precio": 53990,
+  "precio": 51490,
   "avisado": null
  },
  "falabella-80825264": {
@@ -50156,7 +50156,7 @@
  },
  "falabella-142966092": {
   "nombre": "Zapatillas Trail Running Mujer Nitrel V6 Ngr",
-  "precio": 69990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-50277329": {
@@ -50916,7 +50916,7 @@
  },
  "falabella-151818732": {
   "nombre": "Pack 3 Aceite Hongos Uñas 90ml",
-  "precio": 71990,
+  "precio": 68490,
   "avisado": null
  },
  "falabella-160792792": {
@@ -53701,7 +53701,7 @@
  },
  "falabella-134032985": {
   "nombre": "Velador Fantty 2 niveles Madera",
-  "precio": 72990,
+  "precio": 57990,
   "avisado": null
  },
  "falabella-156891256": {
@@ -64757,6 +64757,21 @@
  "falabella-129130546": {
   "nombre": "Contenedor para Almuerzo Make & Take Mediano Gris",
   "precio": 8990,
+  "avisado": null
+ },
+ "falabella-149937439": {
+  "nombre": "Zapatilla Mujer Escala Negro",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-147800255": {
+  "nombre": "Zapatilla Mujer Panal III Negro / Jade",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-50359723": {
+  "nombre": "Máscara De Pestañas Hyponse Drama 6,5Ml",
+  "precio": 41990,
   "avisado": null
  }
 }
