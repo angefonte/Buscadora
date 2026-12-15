@@ -13561,7 +13561,7 @@
  },
  "falabella-152636503": {
   "nombre": "Zapatillas Urbano Grand Court Mujer",
-  "precio": 50990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-152598340": {
@@ -23426,7 +23426,7 @@
  },
  "falabella-80736517": {
   "nombre": "Base de Maquillaje Natural Matte Longwear",
-  "precio": 56990,
+  "precio": 42990,
   "avisado": null
  },
  "falabella-155457352": {
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara De Pestañas Hidratante",
+  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
   "precio": 14391,
   "avisado": null
  },
@@ -27266,7 +27266,7 @@
  },
  "falabella-150768035": {
   "nombre": "Crema Facial Antiarrugas Hyaluron-Filler Día 50ml",
-  "precio": 23350,
+  "precio": 31169,
   "avisado": null
  },
  "falabella-150768490": {
@@ -30261,7 +30261,7 @@
  },
  "falabella-150990574": {
   "nombre": "Parlante Bluetooth Sound Party Portátil 30W IPX4 Luces RGB Fiesta Batería 12H",
-  "precio": 92990,
+  "precio": 84990,
   "avisado": null
  },
  "falabella-17193286": {
@@ -34416,7 +34416,7 @@
  },
  "falabella-156320763": {
   "nombre": "Zapatillas Running Mujer Dynasoft Nitrel V6",
-  "precio": 69990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-157894421": {
@@ -35536,7 +35536,7 @@
  },
  "falabella-16063627": {
   "nombre": "Base Ligth Reflecting Foundation",
-  "precio": 59990,
+  "precio": 44990,
   "avisado": null
  },
  "falabella-80836901": {
@@ -39240,7 +39240,7 @@
   "avisado": null
  },
  "falabella-148387074": {
-  "nombre": "Máscara De Pestañas Crystal Gel Prosa",
+  "nombre": "Rimel Mascara Para Pestañas Transparente Crystal Gel Prosa",
   "precio": 14391,
   "avisado": null
  },
@@ -48310,7 +48310,7 @@
   "avisado": null
  },
  "falabella-148387100": {
-  "nombre": "Máscara de Pestañas",
+  "nombre": "Rimel Mascara de Pestañas Clásica Azul 14g Prosa",
   "precio": 13990,
   "avisado": null
  },
@@ -50176,7 +50176,7 @@
  },
  "falabella-142111853": {
   "nombre": "Mochila de cuerina para mujer con bolsillo grande",
-  "precio": 15900,
+  "precio": 15990,
   "avisado": null
  },
  "falabella-153683899": {
@@ -51291,7 +51291,7 @@
  },
  "falabella-152379649": {
   "nombre": "Pack x 2 Rimel Para Pestañas Profesional Silicon Cafe Prosa",
-  "precio": 31990,
+  "precio": 28791,
   "avisado": null
  },
  "falabella-152379560": {
@@ -74651,8 +74651,8 @@
  },
  "falabella-161435941": {
   "nombre": "LOréal Paris Infaillible 32H Fresh Wear Base De Maquillaje 020 Neutral Neutre",
-  "precio": 195000,
-  "avisado": null
+  "precio": 14990,
+  "avisado": 14990
  },
  "falabella-150772443": {
   "nombre": "Ventilador De Mano Portátil Enfriador 5 Velocidades Blanco",
@@ -74687,6 +74687,56 @@
  "falabella-17779285": {
   "nombre": "Billetera Pequeña Efecto Cuero Mujer",
   "precio": 14990,
+  "avisado": null
+ },
+ "falabella-80504556": {
+  "nombre": "Samba OG Zapatilla Urbana Unisex Cuero Negro",
+  "precio": 77990,
+  "avisado": null
+ },
+ "falabella-153991220": {
+  "nombre": "Zapatillas Trekking Mujer",
+  "precio": 34990,
+  "avisado": null
+ },
+ "falabella-158660201": {
+  "nombre": "Billetera simple lima pequeña rosado claro",
+  "precio": 11990,
+  "avisado": null
+ },
+ "falabella-161441054": {
+  "nombre": "Paleta de sombras mate LAURA GELLER The Delectables 14 tonos",
+  "precio": 64859,
+  "avisado": null
+ },
+ "falabella-150812986": {
+  "nombre": "Elasticity Crema Día FPS30 + Crema Noche",
+  "precio": 62832,
+  "avisado": null
+ },
+ "falabella-150797302": {
+  "nombre": "Hyaluron Filler Crema Facial Día + Noche",
+  "precio": 59857,
+  "avisado": null
+ },
+ "falabella-150797300": {
+  "nombre": "Elasticity Crema Día FPS30 + Crema Noche + Sérum",
+  "precio": 94958,
+  "avisado": null
+ },
+ "falabella-150797298": {
+  "nombre": "Pack Elasticity Crema Día + Contorno Ojos Antiedad",
+  "precio": 58895,
+  "avisado": null
+ },
+ "falabella-150759007": {
+  "nombre": "Refill Crema Hyaluron-Filler+3x Effect Día FPS30 50m",
+  "precio": 22519,
+  "avisado": null
+ },
+ "falabella-154563654": {
+  "nombre": "Velador Estrecho Con 2 Cajones Negros Y Compartimento Lateral, Mesita De Noche Bicolor 25x30x65 cm",
+  "precio": 53990,
   "avisado": null
  }
 }
