@@ -10101,7 +10101,7 @@
  },
  "falabella-155892532": {
   "nombre": "Chaqueta Mujer Lino",
-  "precio": 69990,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-883646808": {
@@ -10921,7 +10921,7 @@
  },
  "falabella-155892563": {
   "nombre": "Blazer Mujer Lino",
-  "precio": 69990,
+  "precio": 55990,
   "avisado": null
  },
  "falabella-154471178": {
@@ -13561,7 +13561,7 @@
  },
  "falabella-152636503": {
   "nombre": "Zapatillas Urbano Grand Court Mujer",
-  "precio": 50990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-152598340": {
@@ -22716,7 +22716,7 @@
  },
  "falabella-883493940": {
   "nombre": "Espejo Rattan Redondo 70 Cm Negro Decorativo",
-  "precio": 62990,
+  "precio": 44990,
   "avisado": null
  },
  "falabella-149465944": {
@@ -22956,8 +22956,8 @@
  },
  "falabella-883493886": {
   "nombre": "Espejo Rattan 93X62 Cm Rectangular Decorativo",
-  "precio": 49990,
-  "avisado": null
+  "precio": 24990,
+  "avisado": 24990
  },
  "falabella-147668084": {
   "nombre": "Espejo Decorativo Metálico Color Dorado.",
@@ -33351,7 +33351,7 @@
  },
  "falabella-153238421": {
   "nombre": "Secador De Pelo multistyler Tecnología Iónica",
-  "precio": 51990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-80532569": {
@@ -33371,7 +33371,7 @@
  },
  "falabella-17387322": {
   "nombre": "Secador de Pelo SG 3031C01",
-  "precio": 16990,
+  "precio": 12990,
   "avisado": null
  },
  "falabella-143094553": {
@@ -33841,7 +33841,7 @@
  },
  "falabella-153701742": {
   "nombre": "Gama Profesional Secador Iq Lite Max Black",
-  "precio": 95994,
+  "precio": 87990,
   "avisado": null
  },
  "falabella-147348527": {
@@ -34111,7 +34111,7 @@
  },
  "falabella-4246706": {
   "nombre": "Secador De Pelo SG-3025S 2000 W",
-  "precio": 17990,
+  "precio": 12990,
   "avisado": null
  },
  "falabella-80737742": {
@@ -34126,7 +34126,7 @@
  },
  "falabella-5667191": {
   "nombre": "Secador De Pelo SG-3140 2200 W",
-  "precio": 35990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-883918475": {
@@ -34240,12 +34240,12 @@
   "avisado": null
  },
  "falabella-156692964": {
-  "nombre": "Secador Bora Coconut and Almond",
+  "nombre": "Secador de Pelo Gama Bora Coconut & Almond",
   "precio": 13490,
   "avisado": null
  },
  "falabella-153783068": {
-  "nombre": "Gama Secador Eolic Helios 220",
+  "nombre": "Secador de Pelo Gama Eolic Helios 220",
   "precio": 8190,
   "avisado": null
  },
@@ -50976,7 +50976,7 @@
  },
  "falabella-141466573": {
   "nombre": "Zapatilla Mujer Ligra 8 Indoor",
-  "precio": 62990,
+  "precio": 72990,
   "avisado": null
  },
  "falabella-155231090": {
@@ -76572,6 +76572,21 @@
  "falabella-160194211": {
   "nombre": "Paleta de Sombras de Ojos Basic But Not Basic 16.4 g",
   "precio": 54990,
+  "avisado": null
+ },
+ "falabella-143807767": {
+  "nombre": "Zapatillas Handball Spezial",
+  "precio": 99990,
+  "avisado": null
+ },
+ "falabella-80838234": {
+  "nombre": "Secador de Pelo Supersonic R Rose Gold",
+  "precio": 719990,
+  "avisado": null
+ },
+ "falabella-80838235": {
+  "nombre": "Secador de Pelo de viaje Supersonic Rose Gold",
+  "precio": 399990,
   "avisado": null
  }
 }
