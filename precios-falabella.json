@@ -10906,7 +10906,7 @@
  },
  "falabella-156376884": {
   "nombre": "Blazer Mujer Algodón Unicolor Solapa Casual Trabajo Colores 0077",
-  "precio": 36990,
+  "precio": 25990,
   "avisado": null
  },
  "falabella-156039944": {
@@ -17766,7 +17766,7 @@
  },
  "falabella-129756781": {
   "nombre": "Mochila Mujer Mediana",
-  "precio": 30990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-123568119": {
@@ -18706,7 +18706,7 @@
  },
  "falabella-148468381": {
   "nombre": "Monedero tarjetero dilian pequeña negro",
-  "precio": 8990,
+  "precio": 12990,
   "avisado": null
  },
  "falabella-130090585": {
@@ -21426,7 +21426,7 @@
  },
  "falabella-156589292": {
   "nombre": "Lámpara de pie RÖDFLIK, menta grisáceo",
-  "precio": 24990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-110108916": {
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -46906,8 +46906,8 @@
  },
  "falabella-160493482": {
   "nombre": "Bolso Tote Bag Mujer Estilo Playero Tejido Diseño Rayas Asas Largas Verano 7138",
-  "precio": 24990,
-  "avisado": null
+  "precio": 13990,
+  "avisado": 13990
  },
  "falabella-154938979": {
   "nombre": "Cartera O Bolso De Mujer Amplia, Cómoda, Ligera Versátil",
@@ -76596,7 +76596,7 @@
  },
  "falabella-146731564": {
   "nombre": "Blazer Corto Mujer Algodón Unicolor Solapa Casual Trabajo 0080",
-  "precio": 32990,
+  "precio": 23990,
   "avisado": null
  },
  "falabella-150926201": {
@@ -76627,6 +76627,26 @@
  "falabella-153758400": {
   "nombre": "Secador De Cabello Profesional 5000w Certificado Sec Negro",
   "precio": 17980,
+  "avisado": null
+ },
+ "falabella-160496201": {
+  "nombre": "Zapatilla Mujer Neblina Azul Marino",
+  "precio": 57990,
+  "avisado": null
+ },
+ "falabella-126292547": {
+  "nombre": "VENTILADOR TORRE VT02R C/CONTROL REMOTO",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-136358670": {
+  "nombre": "Pack X2 Ventilador Tipo Torre Vt02R",
+  "precio": 119981,
+  "avisado": null
+ },
+ "falabella-110009842": {
+  "nombre": "Ventilador Piso Inox",
+  "precio": 56990,
   "avisado": null
  }
 }
