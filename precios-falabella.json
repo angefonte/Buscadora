@@ -11856,7 +11856,7 @@
  },
  "falabella-80619189": {
   "nombre": "Terra Manta Zapatilla Urbana Mujer Rosado",
-  "precio": 44990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-80673624": {
@@ -12316,7 +12316,7 @@
  },
  "falabella-80681002": {
   "nombre": "Pacific Zapatilla Urbana Mujer Blanco",
-  "precio": 61990,
+  "precio": 46990,
   "avisado": null
  },
  "falabella-80789108": {
@@ -12486,7 +12486,7 @@
  },
  "falabella-50239101": {
   "nombre": "Winflo 10 Zapatilla Running Mujer Negro",
-  "precio": 80990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-80789105": {
@@ -12876,7 +12876,7 @@
  },
  "falabella-80681052": {
   "nombre": "Air Max Invigor Zapatilla Urbana Mujer Negro",
-  "precio": 76990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-159527655": {
@@ -13406,7 +13406,7 @@
  },
  "falabella-80649074": {
   "nombre": "Ligra 8 Zapatilla Indoor Mujer Verde",
-  "precio": 89990,
+  "precio": 61990,
   "avisado": null
  },
  "falabella-80649063": {
@@ -22957,7 +22957,7 @@
  "falabella-883493886": {
   "nombre": "Espejo Rattan 93X62 Cm Rectangular Decorativo",
   "precio": 24990,
-  "avisado": 24990
+  "avisado": null
  },
  "falabella-147668084": {
   "nombre": "Espejo Decorativo Metálico Color Dorado.",
@@ -23166,7 +23166,7 @@
  },
  "falabella-152008713": {
   "nombre": "SET ESPEJOS TREBOL DECORATIVOS",
-  "precio": 8990,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-113697643": {
@@ -23231,7 +23231,7 @@
  },
  "falabella-152020958": {
   "nombre": "SET ESPEJOS DECORATIVOS FORMA DE OJO TURCO",
-  "precio": 8990,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-147290881": {
@@ -23256,7 +23256,7 @@
  },
  "falabella-152020544": {
   "nombre": "Set de espejos redondos decorativos tipo Rayo",
-  "precio": 15990,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-155322561": {
@@ -32376,7 +32376,7 @@
  },
  "falabella-158304221": {
   "nombre": "Ventilador de Torre Silencioso Sin Aspas Wifi 102 cm Nordan.",
-  "precio": 109990,
+  "precio": 119990,
   "avisado": null
  },
  "falabella-149778183": {
@@ -41621,7 +41621,7 @@
  },
  "falabella-152721563": {
   "nombre": "Mochila Universitario Flint Negro",
-  "precio": 16820,
+  "precio": 10990,
   "avisado": null
  },
  "falabella-157269973": {
@@ -42201,7 +42201,7 @@
  },
  "falabella-80681037": {
   "nombre": "Terra Manta Zapatilla Urbana Mujer Violeta",
-  "precio": 57990,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-160207394": {
@@ -46686,7 +46686,7 @@
  },
  "falabella-80739616": {
   "nombre": "Air Max Invigor Zapatilla Urbana Mujer Violeta",
-  "precio": 99990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-157078464": {
@@ -46746,7 +46746,7 @@
  },
  "falabella-80649045": {
   "nombre": "Ligra 8 Zapatilla Indoor Mujer Blanco",
-  "precio": 89990,
+  "precio": 61990,
   "avisado": null
  },
  "falabella-150631339": {
@@ -50620,7 +50620,7 @@
   "avisado": null
  },
  "falabella-141289111": {
-  "nombre": "Espejo Decorativo Forma Rectangular 50x70 cm Dorado",
+  "nombre": "Espejo Decorativo Forma 50x70 cm Dorado",
   "precio": 24990,
   "avisado": null
  },
@@ -50811,7 +50811,7 @@
  },
  "falabella-80709685": {
   "nombre": "Scend Pro 2 Zapatilla Running Mujer Negro",
-  "precio": 39990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-80665064": {
@@ -59101,7 +59101,7 @@
  },
  "falabella-159756845": {
   "nombre": "Mochila de Mujer Albania SC7 Mediana Negra",
-  "precio": 31990,
+  "precio": 27990,
   "avisado": null
  },
  "falabella-156521378": {
@@ -64561,7 +64561,7 @@
  },
  "falabella-159756629": {
   "nombre": "Mochila Portalaptop 14\" Albania SC7 Negra",
-  "precio": 36990,
+  "precio": 31990,
   "avisado": null
  },
  "falabella-157400884": {
@@ -76587,6 +76587,11 @@
  "falabella-80838235": {
   "nombre": "Secador de Pelo de viaje Supersonic Rose Gold",
   "precio": 399990,
+  "avisado": null
+ },
+ "falabella-110367581": {
+  "nombre": "Espejo Decorativo Forma 60x120 cm De Pared",
+  "precio": 84990,
   "avisado": null
  }
 }
