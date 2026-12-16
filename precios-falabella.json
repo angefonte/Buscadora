@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 17990,
-  "avisado": 17990
+  "precio": 29990,
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -29336,7 +29336,7 @@
  },
  "falabella-149156941": {
   "nombre": "Audífonos Inalámbricos Bluetooth Evo 2Gen",
-  "precio": 19990,
+  "precio": 23990,
   "avisado": 19990
  },
  "falabella-80526941": {
@@ -46907,7 +46907,7 @@
  "falabella-160493482": {
   "nombre": "Bolso Tote Bag Mujer Estilo Playero Tejido Diseño Rayas Asas Largas Verano 7138",
   "precio": 13990,
-  "avisado": 13990
+  "avisado": null
  },
  "falabella-154938979": {
   "nombre": "Cartera O Bolso De Mujer Amplia, Cómoda, Ligera Versátil",
@@ -76647,6 +76647,11 @@
  "falabella-110009842": {
   "nombre": "Ventilador Piso Inox",
   "precio": 56990,
+  "avisado": null
+ },
+ "falabella-161511330": {
+  "nombre": "Paleta de Sombras FARMASi Violet Skies MateBrillo",
+  "precio": 82174,
   "avisado": null
  }
 }
