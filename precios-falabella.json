@@ -2881,7 +2881,7 @@
  },
  "falabella-142396693": {
   "nombre": "Audífonos Bluetooth WAVE 200TWS",
-  "precio": 27990,
+  "precio": 28990,
   "avisado": null
  },
  "falabella-148033150": {
@@ -6746,7 +6746,7 @@
  },
  "falabella-142398024": {
   "nombre": "Audífonos Bluetooth WAVE 200TWS",
-  "precio": 27990,
+  "precio": 28990,
   "avisado": null
  },
  "falabella-142395972": {
@@ -11506,7 +11506,7 @@
  },
  "falabella-156348280": {
   "nombre": "Zapatilla Mujer Amp Canvas Blanco",
-  "precio": 79990,
+  "precio": 47990,
   "avisado": null
  },
  "falabella-13794752": {
@@ -18126,7 +18126,7 @@
  },
  "falabella-156469225": {
   "nombre": "Mochila Mujer Ecocuero",
-  "precio": 22190,
+  "precio": 25890,
   "avisado": null
  },
  "falabella-139957179": {
@@ -24486,7 +24486,7 @@
  },
  "falabella-50162591": {
   "nombre": "Labial Super Stay Vinyl Ink Larga Duracion Royal",
-  "precio": 7190,
+  "precio": 10990,
   "avisado": null
  },
  "falabella-prod8820007": {
@@ -24582,7 +24582,7 @@
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
   "precio": 17990,
-  "avisado": 17990
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -27281,7 +27281,7 @@
  },
  "falabella-7315167": {
   "nombre": "Crema de Día Anti-Pigment Facial FPS30 50ml",
-  "precio": 42690,
+  "precio": 26590,
   "avisado": null
  },
  "falabella-80647398": {
@@ -29221,7 +29221,7 @@
  },
  "falabella-142401336": {
   "nombre": "Audífonos Bluetooth WAVE 200TWS - Negro y Estuche-P",
-  "precio": 27990,
+  "precio": 28990,
   "avisado": null
  },
  "falabella-145657155": {
@@ -29601,7 +29601,7 @@
  },
  "falabella-150621163": {
   "nombre": "Parlante Bluetooth SoundLink Revolve+ II",
-  "precio": 279990,
+  "precio": 299990,
   "avisado": null
  },
  "falabella-135836860": {
@@ -33476,7 +33476,7 @@
  },
  "falabella-158793700": {
   "nombre": "Multiestilizador y secador Airwrap Co-anda2x HS09",
-  "precio": 864990,
+  "precio": 889990,
   "avisado": null
  },
  "falabella-17225150": {
@@ -45541,7 +45541,7 @@
  },
  "falabella-156958647": {
   "nombre": "Cartera Bandolera Liviana",
-  "precio": 18990,
+  "precio": 19950,
   "avisado": null
  },
  "falabella-124151050": {
@@ -50156,7 +50156,7 @@
  },
  "falabella-142966092": {
   "nombre": "Zapatillas Trail Running Mujer Nitrel V6 Ngr",
-  "precio": 69990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-50277329": {
@@ -53741,7 +53741,7 @@
  },
  "falabella-158483821": {
   "nombre": "Velador Gris con 2 Cajones con Rieles, Apertura sin Tiradores Salientes y Ruedas, 40x30x40 cm",
-  "precio": 38990,
+  "precio": 40990,
   "avisado": null
  },
  "falabella-145867713": {
@@ -76472,6 +76472,61 @@
  "falabella-142162018": {
   "nombre": "Parlante Bluetooth 12w Radio Fm Luz Rgb Aw-kb61",
   "precio": 16990,
+  "avisado": null
+ },
+ "falabella-883894708": {
+  "nombre": "Jeans Fluido Mujer",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-154907334": {
+  "nombre": "Jeans Mujer Straight",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-142709183": {
+  "nombre": "Chaqueta Mujer Built To Move Waterproof Jacket Negro",
+  "precio": 92990,
+  "avisado": null
+ },
+ "falabella-158019733": {
+  "nombre": "Chaqueta Mujer Nightfall SL Windbreaker Hoody Jacket Vino",
+  "precio": 43990,
+  "avisado": null
+ },
+ "falabella-113850871": {
+  "nombre": "Cortaviento Deportivo Mujer",
+  "precio": 22490,
+  "avisado": null
+ },
+ "falabella-158205247": {
+  "nombre": "Zapatillas Urbanas Unisex 530 Café",
+  "precio": 99990,
+  "avisado": null
+ },
+ "falabella-154971698": {
+  "nombre": "Parlante Portátil Bluetooth SoundGo 10W IPX8 32H Bluetooth",
+  "precio": 25990,
+  "avisado": null
+ },
+ "falabella-158189571": {
+  "nombre": "Parlante Bluetooth Portátil Marvel Spiderman Black",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-150204824": {
+  "nombre": "Silla De Escritorio Con Apoyacabeza Grand Rosada",
+  "precio": 49990,
+  "avisado": null
+ },
+ "falabella-122236393": {
+  "nombre": "Silla de Oficina Mesh Ergonómica Ejecutiva Giratoria",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-149950726": {
+  "nombre": "Ventilador De Camping Portatil Recargable Solar Luz Con Luz",
+  "precio": 29990,
   "avisado": null
  }
 }
