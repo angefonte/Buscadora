@@ -36346,8 +36346,8 @@
  },
  "falabella-80665707": {
   "nombre": "Set Ojos Impactantes",
-  "precio": 17590,
-  "avisado": 17590
+  "precio": 34890,
+  "avisado": null
  },
  "falabella-148429932": {
   "nombre": "Pack Rimel Maxi Volumen 4 en 1 + Silicon Profesional Prosa",
@@ -47221,7 +47221,7 @@
  },
  "falabella-126788546": {
   "nombre": "Aros Tipo Argolla de Plata 925 - Tiare 13mm",
-  "precio": 15990,
+  "precio": 20990,
   "avisado": null
  },
  "falabella-16643399": {
@@ -74902,6 +74902,16 @@
  "falabella-145517095": {
   "nombre": "Cepillo Secador BaBylissPRO Desmontable 275″ BNTDHB275SR",
   "precio": 129990,
+  "avisado": null
+ },
+ "falabella-158055373": {
+  "nombre": "Billetera Tulum Coral",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-159471743": {
+  "nombre": "Secador De Pelo Titanium D3019 2000w + Ionizador",
+  "precio": 34490,
   "avisado": null
  }
 }
