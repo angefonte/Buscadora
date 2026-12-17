@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara De Pestañas Hidratante",
+  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
   "precio": 14391,
   "avisado": null
  },
@@ -27956,7 +27956,7 @@
  },
  "falabella-80832713": {
   "nombre": "Epigenetic Crema de Noche Hyaluron-Filler + Longevity Antiedad 50 ml",
-  "precio": 49490,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-14564024": {
@@ -29336,7 +29336,7 @@
  },
  "falabella-149156941": {
   "nombre": "Audífonos Inalámbricos Bluetooth Evo 2Gen",
-  "precio": 23990,
+  "precio": 19990,
   "avisado": 19990
  },
  "falabella-80526941": {
@@ -36096,7 +36096,7 @@
  },
  "falabella-155807092": {
   "nombre": "Zapatilla Mujer Zapatillas Barreda Beige",
-  "precio": 42990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-156265973": {
@@ -50976,7 +50976,7 @@
  },
  "falabella-141466573": {
   "nombre": "Zapatilla Mujer Ligra 8 Indoor",
-  "precio": 72990,
+  "precio": 62990,
   "avisado": null
  },
  "falabella-155231090": {
@@ -63436,7 +63436,7 @@
  },
  "falabella-152587203": {
   "nombre": "Zapatilla Mujer Dropset Base",
-  "precio": 59990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-143776708": {
@@ -77103,5 +77103,20 @@
   "nombre": "Cepillo Secador 1 Kennyexport",
   "precio": 9990,
   "avisado": 9990
+ },
+ "falabella-152407102": {
+  "nombre": "Zapatilla Mujer Barreda Decode",
+  "precio": 44990,
+  "avisado": null
+ },
+ "falabella-156510559": {
+  "nombre": "Zapatilla Mujer Zapatillas Speedcourt Indoor Blanco",
+  "precio": 51990,
+  "avisado": null
+ },
+ "falabella-156958491": {
+  "nombre": "Cartera Tote XL detalle Argollas Zappa",
+  "precio": 34990,
+  "avisado": null
  }
 }
