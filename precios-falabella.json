@@ -2231,7 +2231,7 @@
  },
  "falabella-17564271": {
   "nombre": "Airpods Pro 3-Ame",
-  "precio": 229990,
+  "precio": 219990,
   "avisado": null
  },
  "falabella-80717556": {
@@ -23501,8 +23501,8 @@
  },
  "falabella-16541086": {
   "nombre": "Base de Maquillaje Teint Idole Ultra Wear Care Glow 510N 30ml",
-  "precio": 17390,
-  "avisado": 17390
+  "precio": 57990,
+  "avisado": null
  },
  "falabella-80860569": {
   "nombre": "Pro Filt'r Soft'Lit Naturally Luminous Longwear Foundation Fenty",
@@ -24581,7 +24581,7 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 17990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-50410686": {
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 24990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -62585,7 +62585,7 @@
   "avisado": null
  },
  "falabella-80874143": {
-  "nombre": "Cortaviento Mujer",
+  "nombre": "Chaqueta Mujer",
   "precio": 49990,
   "avisado": null
  },
@@ -76641,7 +76641,7 @@
  },
  "falabella-136358670": {
   "nombre": "Pack X2 Ventilador Tipo Torre Vt02R",
-  "precio": 119981,
+  "precio": 102990,
   "avisado": null
  },
  "falabella-110009842": {
@@ -77017,6 +77017,16 @@
  "falabella-156919116": {
   "nombre": "Secador De Cabello Profesional 18187 Con Accesorios 1800w",
   "precio": 18990,
+  "avisado": null
+ },
+ "falabella-156734522": {
+  "nombre": "Cartera Bandolera Diseño Animal Print",
+  "precio": 34990,
+  "avisado": null
+ },
+ "falabella-80144281": {
+  "nombre": "Color Riche Satin Brun Cuivre",
+  "precio": 8790,
   "avisado": null
  }
 }
