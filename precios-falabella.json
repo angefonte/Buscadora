@@ -24582,7 +24582,7 @@
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
   "precio": 17990,
-  "avisado": 17990
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -30436,7 +30436,7 @@
  },
  "falabella-140624635": {
   "nombre": "Velador Top Living Moon con Cajón y Estante Blanco y Madera",
-  "precio": 30990,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-146130756": {
@@ -56510,7 +56510,7 @@
   "avisado": null
  },
  "falabella-138821277": {
-  "nombre": "Audífonos Bluetooth Aerofit2 Open Ear, Traducción En Tiempo Real, 42H Ip55, Ai Mic",
+  "nombre": "Aerofit2 Audífonos Bluetooth Open Ear, Traducción En Tiempo Real, 42H Ip55, Ai Mic",
   "precio": 76990,
   "avisado": null
  },
@@ -76967,6 +76967,11 @@
  "falabella-155814475": {
   "nombre": "Mini Ventilador Portátil De Mano Recargable Pantalla Digital",
   "precio": 8390,
+  "avisado": null
+ },
+ "falabella-151092660": {
+  "nombre": "Parlante Portátil Bluetooth 15w Impermeable Tws Aw-q260",
+  "precio": 24990,
   "avisado": null
  }
 }
