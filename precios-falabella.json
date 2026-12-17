@@ -2226,7 +2226,7 @@
  },
  "falabella-16813218": {
   "nombre": "Audífonos Inalámbricos WH-CH520/BZ UC",
-  "precio": 27990,
+  "precio": 25990,
   "avisado": null
  },
  "falabella-17564271": {
@@ -2356,7 +2356,7 @@
  },
  "falabella-80589065": {
   "nombre": "Audífono In-Ear Bluetooth Tune Buds 2 Black",
-  "precio": 59990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-80616043": {
@@ -2421,7 +2421,7 @@
  },
  "falabella-80864544": {
   "nombre": "Audífonos inalámbricos WH1000XM4",
-  "precio": 249990,
+  "precio": 219990,
   "avisado": null
  },
  "falabella-17431418": {
@@ -10601,7 +10601,7 @@
  },
  "falabella-158126555": {
   "nombre": "Blazer Mujer Verde",
-  "precio": 38490,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-156729002": {
@@ -10806,7 +10806,7 @@
  },
  "falabella-159150612": {
   "nombre": "Blazer Mujer Negro",
-  "precio": 48990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-157352931": {
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 26990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -27346,7 +27346,7 @@
  },
  "falabella-149523823": {
   "nombre": "Loreal Crema Facial Hidratante Antiarrugas Revitalift FPS30",
-  "precio": 13390,
+  "precio": 13690,
   "avisado": null
  },
  "falabella-80623071": {
@@ -44816,7 +44816,7 @@
  },
  "falabella-142937587": {
   "nombre": "Zapatillas Mujer Running Bondi 9 Black/White",
-  "precio": 135990,
+  "precio": 169990,
   "avisado": null
  },
  "falabella-132160203": {
@@ -77047,6 +77047,21 @@
  "falabella-154992078": {
   "nombre": "Crema Alisadora Anti-Rugosidades SA 340 grs",
   "precio": 22999,
+  "avisado": null
+ },
+ "falabella-124465702": {
+  "nombre": "Jeans Mujer Buffalo",
+  "precio": 33000,
+  "avisado": null
+ },
+ "falabella-116581433": {
+  "nombre": "Pantalon Palqui Mujer Buffalo",
+  "precio": 31200,
+  "avisado": null
+ },
+ "falabella-139141033": {
+  "nombre": "Ventilador Industrial Piso Metalico Turbo Fe-50 150w",
+  "precio": 84990,
   "avisado": null
  }
 }
