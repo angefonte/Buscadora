@@ -24582,7 +24582,7 @@
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
   "precio": 17990,
-  "avisado": 17990
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara De Pestañas Hidratante",
+  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
   "precio": 14391,
   "avisado": null
  },
@@ -39240,7 +39240,7 @@
   "avisado": null
  },
  "falabella-148387074": {
-  "nombre": "Máscara De Pestañas Crystal Gel Prosa",
+  "nombre": "Rimel Mascara Para Pestañas Transparente Crystal Gel Prosa",
   "precio": 14391,
   "avisado": null
  },
@@ -76767,6 +76767,11 @@
  "falabella-153651042": {
   "nombre": "Zapatilla Running Mujer CORRE VENTO 3 Arena/Negro",
   "precio": 59990,
+  "avisado": null
+ },
+ "falabella-80878113": {
+  "nombre": "Mochila Mujer",
+  "precio": 22990,
   "avisado": null
  }
 }
