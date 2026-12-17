@@ -23576,7 +23576,7 @@
  },
  "falabella-50165579": {
   "nombre": "YSL All Hours Foundation - Base de Maquillaje Mate Luminosa - Alta Duración 24 Horas",
-  "precio": 74990,
+  "precio": 62990,
   "avisado": null
  },
  "falabella-80139437": {
@@ -24581,7 +24581,7 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 17990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-50410686": {
@@ -43331,7 +43331,7 @@
  },
  "falabella-883851934": {
   "nombre": "Jeans Pañuelo Encaje Removible Mujer",
-  "precio": 29990,
+  "precio": 23990,
   "avisado": null
  },
  "falabella-80797339": {
@@ -44321,7 +44321,7 @@
  },
  "falabella-883886134": {
   "nombre": "Cartera Niña",
-  "precio": 5990,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-156469287": {
@@ -76772,6 +76772,31 @@
  "falabella-80878113": {
   "nombre": "Mochila Mujer",
   "precio": 22990,
+  "avisado": null
+ },
+ "falabella-883851205": {
+  "nombre": "Jeans Flare Tiro Bajo Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-152040726": {
+  "nombre": "Blazer Mujer Viscosa",
+  "precio": 51990,
+  "avisado": null
+ },
+ "falabella-156793450": {
+  "nombre": "Zapatilla Mujer Casual Beige",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-156793913": {
+  "nombre": "Zapatilla Mujer Casual Blanco",
+  "precio": 34990,
+  "avisado": null
+ },
+ "falabella-50244548": {
+  "nombre": "Recife Zapatilla Urbana Mujer Cuero Blanco",
+  "precio": 159990,
   "avisado": null
  }
 }
