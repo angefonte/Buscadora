@@ -10676,7 +10676,7 @@
  },
  "falabella-160191010": {
   "nombre": "Blazer Mujer Negro",
-  "precio": 41990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-156728244": {
@@ -29336,7 +29336,7 @@
  },
  "falabella-149156941": {
   "nombre": "Audífonos Inalámbricos Bluetooth Evo 2Gen",
-  "precio": 19990,
+  "precio": 23990,
   "avisado": 19990
  },
  "falabella-80526941": {
@@ -32380,7 +32380,7 @@
   "avisado": null
  },
  "falabella-149778183": {
-  "nombre": "Ventilador torre VT02R con control remoto",
+  "nombre": "Ventilador De torre Negro",
   "precio": 49990,
   "avisado": null
  },
@@ -50976,7 +50976,7 @@
  },
  "falabella-141466573": {
   "nombre": "Zapatilla Mujer Ligra 8 Indoor",
-  "precio": 62990,
+  "precio": 72990,
   "avisado": null
  },
  "falabella-155231090": {
@@ -59785,7 +59785,7 @@
   "avisado": null
  },
  "falabella-152106175": {
-  "nombre": "SUPER RETINAL SERUM 30 ML",
+  "nombre": "Sérum Facial Retinal 30 ML",
   "precio": 43990,
   "avisado": null
  },
@@ -65115,7 +65115,7 @@
   "avisado": null
  },
  "falabella-152105961": {
-  "nombre": "NIACINAMIDE 10% SERUM 30 ML",
+  "nombre": "Sérum Facial Niacinamida 10% 30 ML",
   "precio": 42990,
   "avisado": null
  },
@@ -66571,7 +66571,7 @@
  },
  "falabella-160906505": {
   "nombre": "Blazer Mujer Crudo",
-  "precio": 48990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-161419979": {
@@ -77117,6 +77117,16 @@
  "falabella-156958491": {
   "nombre": "Cartera Tote XL detalle Argollas Zappa",
   "precio": 34990,
+  "avisado": null
+ },
+ "falabella-160410425": {
+  "nombre": "Ventilador de mano recargable USB-C 3 velocidades verde",
+  "precio": 4390,
+  "avisado": null
+ },
+ "falabella-147545246": {
+  "nombre": "SECADOR BLACK ION 2000W",
+  "precio": 102990,
   "avisado": null
  }
 }
