@@ -11111,7 +11111,7 @@
  },
  "falabella-156903674": {
   "nombre": "Blazer Mujer Viscosa",
-  "precio": 32990,
+  "precio": 23090,
   "avisado": null
  },
  "falabella-140771615": {
@@ -13561,7 +13561,7 @@
  },
  "falabella-152636503": {
   "nombre": "Zapatillas Urbano Grand Court Mujer",
-  "precio": 50990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-152598340": {
@@ -28781,7 +28781,7 @@
  },
  "falabella-132516690": {
   "nombre": "Sérum Facial 10% Niacinamida Antimanchas e Imperfecciones con Ácido Hialurónico - 30ml",
-  "precio": 20990,
+  "precio": 19990,
   "avisado": null
  },
  "falabella-148446698": {
@@ -29336,7 +29336,7 @@
  },
  "falabella-149156941": {
   "nombre": "Audífonos Inalámbricos Bluetooth Evo 2Gen",
-  "precio": 23990,
+  "precio": 19990,
   "avisado": 19990
  },
  "falabella-80526941": {
@@ -61651,7 +61651,7 @@
  },
  "falabella-160512962": {
   "nombre": "Gilet Mujer Negro",
-  "precio": 34990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-153512706": {
@@ -65276,7 +65276,7 @@
  },
  "falabella-155887080": {
   "nombre": "Blazer Liso Mujer Verde Oliva",
-  "precio": 54990,
+  "precio": 38490,
   "avisado": null
  },
  "falabella-159154183": {
@@ -77127,6 +77127,21 @@
  "falabella-147545246": {
   "nombre": "SECADOR BLACK ION 2000W",
   "precio": 102990,
+  "avisado": null
+ },
+ "falabella-151315577": {
+  "nombre": "Audífonos Bluetooth Inalambricos Awtwsgm1d Ipx4",
+  "precio": 19990,
+  "avisado": 19990
+ },
+ "falabella-146055212": {
+  "nombre": "Cepillo de aire 2 en 1 con Infusión Hialurónica BC116BRB",
+  "precio": 44990,
+  "avisado": null
+ },
+ "falabella-146055674": {
+  "nombre": "Cepillo de Aire Multipack BC123CL",
+  "precio": 54990,
   "avisado": null
  }
 }
