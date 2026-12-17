@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
+  "nombre": "Mascara De Pestañas Hidratante",
   "precio": 14391,
   "avisado": null
  },
@@ -39721,7 +39721,7 @@
  },
  "falabella-129957224": {
   "nombre": "Parlante Bluetooth Portátil Distrikt Tws 7 Hr Azul",
-  "precio": 16990,
+  "precio": 14990,
   "avisado": null
  },
  "falabella-160101375": {
@@ -41651,7 +41651,7 @@
  },
  "falabella-160224391": {
   "nombre": "Nat Labial Efecto Mate Dark Berry",
-  "precio": 1316,
+  "precio": 2290,
   "avisado": null
  },
  "falabella-143972408": {
@@ -76802,6 +76802,171 @@
  "falabella-150811853": {
   "nombre": "Elasticity Crema Día FPS30 + Noche + Ojos + Sérum",
   "precio": 121844,
+  "avisado": null
+ },
+ "falabella-80816804": {
+  "nombre": "Jeans Denim Bordados Mujer Agua Bendita",
+  "precio": 84990,
+  "avisado": null
+ },
+ "falabella-883855504": {
+  "nombre": "Chaqueta Estampada Flores Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-17778583": {
+  "nombre": "Abrigo Largo Leopardo Mujer",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-883939110": {
+  "nombre": "Chaqueta Cruzada Cuello Mao Mujer",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-158330855": {
+  "nombre": "Casaca Camisera con Cinturón Denim 100% Algodón Azul Oscuro Mujer Lorenzo Di Pontti",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-157559099": {
+  "nombre": "Blazer Cuello Sin Solapa Rojo Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-157144177": {
+  "nombre": "Zapatillas Kikie Blanco Mujer",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-159689700": {
+  "nombre": "Zapatilla Chuck Taylor Lift D Stack Mujer B",
+  "precio": 49990,
+  "avisado": null
+ },
+ "falabella-80502050": {
+  "nombre": "Bobs Squad Chaos Zapatilla Urbana Mujer Beige",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-17669247": {
+  "nombre": "Cartera Mujer",
+  "precio": 54900,
+  "avisado": null
+ },
+ "falabella-883980280": {
+  "nombre": "Cartera Mujer",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-883980142": {
+  "nombre": "Cartera Mujer",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-80882068": {
+  "nombre": "Bolso Playa No Sand Mujer",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-150144096": {
+  "nombre": "Bolso Mujer Mediano",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-157285969": {
+  "nombre": "Mochila lima café",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-143501987": {
+  "nombre": "Mochila Cuero PU Alta Calidad Impermeable Mujer Gran Capacidad",
+  "precio": 18990,
+  "avisado": null
+ },
+ "falabella-148468917": {
+  "nombre": "Mochila Mujer Cuero PU Georgia Mediana",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-159498552": {
+  "nombre": "Billetera Breeze Terracota Essentials",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-157434256": {
+  "nombre": "Billetera metallique pequeña dorado medio",
+  "precio": 9990,
+  "avisado": null
+ },
+ "falabella-157533276": {
+  "nombre": "Aros Medianos Sena Plateado I-D",
+  "precio": 3490,
+  "avisado": null
+ },
+ "falabella-157533262": {
+  "nombre": "Aros Medianos Sole Plateado",
+  "precio": 4190,
+  "avisado": null
+ },
+ "falabella-157535987": {
+  "nombre": "Aros Argollas Ruth Plateado I-D",
+  "precio": 2990,
+  "avisado": null
+ },
+ "falabella-157533353": {
+  "nombre": "Aros Argollas Ruby Plateado I-D",
+  "precio": 3490,
+  "avisado": null
+ },
+ "falabella-151125724": {
+  "nombre": "Aros Atenea Negro",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-50036943": {
+  "nombre": "Set De Cremas Hidratante Día Y Noche Lift Up 100 Gr",
+  "precio": 13990,
+  "avisado": null
+ },
+ "falabella-80850923": {
+  "nombre": "Audífonos Bluetooth Tat2200Bk",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-158377470": {
+  "nombre": "Audifono Inalambrico TWS TAT1209 Rosado",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-150435481": {
+  "nombre": "Parlante Grip Bluetooth IP68 14 Horas con Luz Blanco",
+  "precio": 84990,
+  "avisado": null
+ },
+ "falabella-158109122": {
+  "nombre": "Parlante Karaoke Revo Go 8W con Micrófono",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-128406364": {
+  "nombre": "Velador Cajonera Solid 2 Cajones Madera Metal Tela",
+  "precio": 18990,
+  "avisado": null
+ },
+ "falabella-135678841": {
+  "nombre": "Velador 3 Niveles Con Cajones 40*36*60cm estilo europeo",
+  "precio": 49990,
+  "avisado": null
+ },
+ "falabella-116315777": {
+  "nombre": "Velador 2 Niveles Con Cargador Inalambrico 40*34*50 Doble",
+  "precio": 48990,
+  "avisado": null
+ },
+ "falabella-155814475": {
+  "nombre": "Mini Ventilador Portátil De Mano Recargable Pantalla Digital",
+  "precio": 8390,
   "avisado": null
  }
 }
