@@ -2456,7 +2456,7 @@
  },
  "falabella-152081470": {
   "nombre": "Audífonos TWS P40i NC Soundcore Negro",
-  "precio": 24990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-80746920": {
@@ -2671,7 +2671,7 @@
  },
  "falabella-152081773": {
   "nombre": "Audífono True Wireless P41i Soundcore",
-  "precio": 34990,
+  "precio": 111990,
   "avisado": null
  },
  "falabella-145646611": {
@@ -2786,7 +2786,7 @@
  },
  "falabella-149616280": {
   "nombre": "Audífonos TWS P41i NC con Power Bank Soundcore Negro",
-  "precio": 34990,
+  "precio": 111990,
   "avisado": null
  },
  "falabella-150913355": {
@@ -8811,7 +8811,7 @@
  },
  "falabella-153528750": {
   "nombre": "Audifono True Wireless Noise Cancelling Liberty 4 Soundcore",
-  "precio": 49990,
+  "precio": 161990,
   "avisado": null
  },
  "falabella-145647583": {
@@ -11241,7 +11241,7 @@
  },
  "falabella-141741459": {
   "nombre": "Zapatilla Mujer Hare Negro",
-  "precio": 36990,
+  "precio": 23990,
   "avisado": null
  },
  "falabella-3892545": {
@@ -11271,7 +11271,7 @@
  },
  "falabella-157298433": {
   "nombre": "Zapatilla Mujer Striker Elev8 Café",
-  "precio": 28990,
+  "precio": 23990,
   "avisado": null
  },
  "falabella-153086310": {
@@ -17281,7 +17281,7 @@
  },
  "falabella-153610053": {
   "nombre": "Bolso Mujer Tote",
-  "precio": 36990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-16361786": {
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -29256,7 +29256,7 @@
  },
  "falabella-80550716": {
   "nombre": "Audífonos Bluetooth Evo 2Gen",
-  "precio": 19990,
+  "precio": 22990,
   "avisado": null
  },
  "falabella-149866808": {
@@ -29706,7 +29706,7 @@
  },
  "falabella-152088289": {
   "nombre": "Parlante Bluetooth Portátil Kilburn III Negro",
-  "precio": 379990,
+  "precio": 478990,
   "avisado": null
  },
  "falabella-80768202": {
@@ -43606,7 +43606,7 @@
  },
  "falabella-120723651": {
   "nombre": "Parlante Bluetooth Acton Iii Negro",
-  "precio": 199990,
+  "precio": 402990,
   "avisado": null
  },
  "falabella-152859701": {
@@ -53071,7 +53071,7 @@
  },
  "falabella-136713040": {
   "nombre": "Zapatilla Mujer Ns 2 (Striker) Beige",
-  "precio": 24990,
+  "precio": 16990,
   "avisado": null
  },
  "falabella-156083909": {
@@ -65271,7 +65271,7 @@
  },
  "falabella-152081328": {
   "nombre": "Audífono Over Ear Q11i Soundcore",
-  "precio": 19990,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-155887080": {
@@ -77077,6 +77077,21 @@
  "falabella-150374445": {
   "nombre": "Crema gel ligera poremizante con centella de Madagascar 75 ml",
   "precio": 17985,
+  "avisado": null
+ },
+ "falabella-80650477": {
+  "nombre": "Labial Macximal Sleek Satin / Mini M·A·C",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-80067768": {
+  "nombre": "Paleta De Sombras Connect In Colour Eye Shadow Palette: Nude Board Cosmetics",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-115875181": {
+  "nombre": "Secador BabylissPro Black Star BAB6200 220V",
+  "precio": 69990,
   "avisado": null
  }
 }
