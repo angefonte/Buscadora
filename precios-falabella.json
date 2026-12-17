@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
+  "nombre": "Mascara De Pestañas Hidratante",
   "precio": 14391,
   "avisado": null
  },
@@ -33836,8 +33836,8 @@
  },
  "falabella-153783124": {
   "nombre": "Gama Salon Exclusive Secador Modena Ion System",
-  "precio": 29490,
-  "avisado": null
+  "precio": 23690,
+  "avisado": 23690
  },
  "falabella-153701742": {
   "nombre": "Gama Profesional Secador Iq Lite Max Black",
@@ -39240,7 +39240,7 @@
   "avisado": null
  },
  "falabella-148387074": {
-  "nombre": "Rimel Mascara Para Pestañas Transparente Crystal Gel Prosa",
+  "nombre": "Máscara De Pestañas Crystal Gel Prosa",
   "precio": 14391,
   "avisado": null
  },
@@ -41631,7 +41631,7 @@
  },
  "falabella-116139140": {
   "nombre": "Billetera con cierre exterior catriel mediana fucsia",
-  "precio": 16990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-116228162": {
@@ -76752,6 +76752,21 @@
  "falabella-153140194": {
   "nombre": "Pack Crema Hyaluron Dia + Gel Facial Booster",
   "precio": 56036,
+  "avisado": null
+ },
+ "falabella-157338275": {
+  "nombre": "Blazer Peplum Botones Blanco Mujer",
+  "precio": 41990,
+  "avisado": null
+ },
+ "falabella-153646529": {
+  "nombre": "Zapatilla Running Mujer CORRE VENTO 3 Algodón/Negro",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-153651042": {
+  "nombre": "Zapatilla Running Mujer CORRE VENTO 3 Arena/Negro",
+  "precio": 59990,
   "avisado": null
  }
 }
