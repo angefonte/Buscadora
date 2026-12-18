@@ -12426,7 +12426,7 @@
  },
  "falabella-80008550": {
   "nombre": "Air Max Nuaxis Zapatilla Urbana Mujer Negro",
-  "precio": 68990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-156011966": {
@@ -26941,7 +26941,7 @@
  },
  "falabella-155886127": {
   "nombre": "Paleta Sombras BestLand 12 Colores Nude Alta Pigmentacian Pack 2",
-  "precio": 44990,
+  "precio": 45990,
   "avisado": null
  },
  "falabella-159154087": {
@@ -28801,7 +28801,7 @@
  },
  "falabella-145052793": {
   "nombre": "Sérum PDRN con Péptidos Rosados",
-  "precio": 26320,
+  "precio": 32900,
   "avisado": null
  },
  "falabella-155514841": {
@@ -29336,7 +29336,7 @@
  },
  "falabella-149156941": {
   "nombre": "Audífonos Inalámbricos Bluetooth Evo 2Gen",
-  "precio": 19990,
+  "precio": 23990,
   "avisado": 19990
  },
  "falabella-80526941": {
@@ -39171,7 +39171,7 @@
  },
  "falabella-80681030": {
   "nombre": "Field General Zapatilla Urbana Mujer Violeta",
-  "precio": 116990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-159513044": {
@@ -47045,8 +47045,8 @@
   "avisado": null
  },
  "falabella-150092483": {
-  "nombre": "Mochila Mujer Tokio Nylon Bolsos Urbana Diseño clásico",
-  "precio": 14990,
+  "nombre": "Mochila Mujer Tokio Nylon Bolsos Urbana Diseño clásico A1909",
+  "precio": 15990,
   "avisado": null
  },
  "falabella-156439907": {
@@ -54301,7 +54301,7 @@
  },
  "falabella-142122354": {
   "nombre": "ZAPATILLA HOCKEY REACT VAPOR DRIVE 2",
-  "precio": 154990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-8325950": {
@@ -77142,6 +77142,31 @@
  "falabella-146055674": {
   "nombre": "Cepillo de Aire Multipack BC123CL",
   "precio": 54990,
+  "avisado": null
+ },
+ "falabella-153646122": {
+  "nombre": "Zapatilla Running Mujer CORRE VENTO 3 Celeste",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-139396912": {
+  "nombre": "ZAPATILLAS FITNESS ENOLA MUJER NEGRO Blanco",
+  "precio": 27743,
+  "avisado": null
+ },
+ "falabella-151355891": {
+  "nombre": "Secador De Cabello Profesional 5000w Certificado SEC con Difusor",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-150302466": {
+  "nombre": "Secador De Cabello Profesional 3000w Certificado SEC con Peines",
+  "precio": 29890,
+  "avisado": null
+ },
+ "falabella-159888612": {
+  "nombre": "Secador De Cabello 2000W Last Brilliance Celeste RVDR5294LA2",
+  "precio": 26990,
   "avisado": null
  }
 }
