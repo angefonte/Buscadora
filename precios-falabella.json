@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -43491,7 +43491,7 @@
  },
  "falabella-155565541": {
   "nombre": "Zapatilla Casual Mujer",
-  "precio": 39990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-160502735": {
@@ -79077,6 +79077,26 @@
  "falabella-130465627": {
   "nombre": "Secador De Ropa Plegable",
   "precio": 31990,
+  "avisado": null
+ },
+ "falabella-110720900": {
+  "nombre": "Set Ojo Turco Circón Plata 925",
+  "precio": 44910,
+  "avisado": null
+ },
+ "falabella-138466644": {
+  "nombre": "BASE TINTA MULTIVITAMINICA TONO GOLDEN",
+  "precio": 9190,
+  "avisado": null
+ },
+ "falabella-146244910": {
+  "nombre": "BASE SUEDE MATTE TONO BROWN",
+  "precio": 9190,
+  "avisado": null
+ },
+ "falabella-157363727": {
+  "nombre": "Centrifugador y Secador de vegetales",
+  "precio": 11025,
   "avisado": null
  }
 }
