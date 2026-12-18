@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 26990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -31416,7 +31416,7 @@
  },
  "falabella-135444284": {
   "nombre": "Escritorio Esquinero En Forma L 120cm Con Repisas Estantes Gamer",
-  "precio": 79990,
+  "precio": 84990,
   "avisado": null
  },
  "falabella-117715827": {
@@ -32081,7 +32081,7 @@
  },
  "falabella-150027237": {
   "nombre": "Escritorio Con Cajonera Móvil 120-140 Cm Pata Metálica Oficina",
-  "precio": 79990,
+  "precio": 89990,
   "avisado": null
  },
  "falabella-142683249": {
@@ -33876,7 +33876,7 @@
  },
  "falabella-110718972": {
   "nombre": "Secador 1 Unidad SG-3115",
-  "precio": 36990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-120474407": {
@@ -43861,7 +43861,7 @@
  },
  "falabella-113821679": {
   "nombre": "Chaqueta Jeans Mezclilla Colors Mujer",
-  "precio": 37990,
+  "precio": 25990,
   "avisado": null
  },
  "falabella-151788676": {
@@ -53816,7 +53816,7 @@
  },
  "falabella-154597486": {
   "nombre": "Escritorio 120cm Con Cajones Soporte Repisa Estructura Metálica",
-  "precio": 69990,
+  "precio": 72990,
   "avisado": null
  },
  "falabella-110062902": {
@@ -76756,7 +76756,7 @@
  },
  "falabella-157338275": {
   "nombre": "Blazer Peplum Botones Blanco Mujer",
-  "precio": 41990,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-153646529": {
@@ -77282,6 +77282,41 @@
  "falabella-159887313": {
   "nombre": "Secador De Cabello Profesional 1800W Potente y Liviano Hair Dryer",
   "precio": 17990,
+  "avisado": null
+ },
+ "falabella-157338265": {
+  "nombre": "Blazer Peplum Botones Negro Mujer",
+  "precio": 35990,
+  "avisado": null
+ },
+ "falabella-80873239": {
+  "nombre": "Cortaviento Mujer",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-152128434": {
+  "nombre": "Blazer Básico de Tope Negro Mujer",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-883980416": {
+  "nombre": "Cartera Tote Mujer",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-3647633": {
+  "nombre": "Labial Color Riche Rose Tendre",
+  "precio": 8790,
+  "avisado": null
+ },
+ "falabella-50265054": {
+  "nombre": "Labial Larga Duracion Lasting Matte Ink Majestic",
+  "precio": 4490,
+  "avisado": null
+ },
+ "falabella-159888618": {
+  "nombre": "Secador De Cabello 2000W Last Brilliance Celeste RVDR5294LA2",
+  "precio": 26990,
   "avisado": null
  }
 }
