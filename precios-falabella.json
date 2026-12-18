@@ -12331,7 +12331,7 @@
  },
  "falabella-156460367": {
   "nombre": "Zapatillas Pacific Leather Negro Unisex adulto",
-  "precio": 44990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-157077731": {
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 17990,
-  "avisado": 17990
+  "precio": 29990,
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara De Pestañas Hidratante",
+  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
   "precio": 14391,
   "avisado": null
  },
@@ -30966,7 +30966,7 @@
  },
  "falabella-143373582": {
   "nombre": "Velador Living Mesa De Noche 1 Cajon 40x30x53cm Mdf Blanco",
-  "precio": 18990,
+  "precio": 19980,
   "avisado": null
  },
  "falabella-132797239": {
@@ -77317,6 +77317,16 @@
  "falabella-159888618": {
   "nombre": "Secador De Cabello 2000W Last Brilliance Celeste RVDR5294LA2",
   "precio": 26990,
+  "avisado": null
+ },
+ "falabella-159547183": {
+  "nombre": "Billetera Travel Wallet RFID",
+  "precio": 41400,
+  "avisado": null
+ },
+ "falabella-150601480": {
+  "nombre": "Velador Figueroa Natural Amoblé",
+  "precio": 249900,
   "avisado": null
  }
 }
