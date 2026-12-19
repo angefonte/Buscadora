@@ -18650,7 +18650,7 @@
   "avisado": null
  },
  "falabella-157434619": {
-  "nombre": "Billetera Mujer Ecocuero",
+  "nombre": "Monedero etiopia pequeña negro",
   "precio": 12990,
   "avisado": null
  },
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -24865,7 +24865,7 @@
   "avisado": null
  },
  "falabella-143404333": {
-  "nombre": "Labial Velvet V02 Extra Bounce Coral Vivo",
+  "nombre": "Labial Tinta",
   "precio": 12900,
   "avisado": null
  },
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara De Pestañas Hidratante",
+  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
   "precio": 14391,
   "avisado": null
  },
@@ -30025,7 +30025,7 @@
   "avisado": null
  },
  "falabella-156893959": {
-  "nombre": "PARLANTE SOUNDBAR BLUETOOTH 2.0",
+  "nombre": "PARLANTE SOUNDBAR 2.0",
   "precio": 39990,
   "avisado": null
  },
@@ -39240,7 +39240,7 @@
   "avisado": null
  },
  "falabella-148387074": {
-  "nombre": "Máscara De Pestañas Crystal Gel Prosa",
+  "nombre": "Rimel Mascara Para Pestañas Transparente Crystal Gel Prosa",
   "precio": 14391,
   "avisado": null
  },
@@ -55756,7 +55756,7 @@
  },
  "falabella-148469411": {
   "nombre": "Monedero marina pequeña rojo",
-  "precio": 8990,
+  "precio": 12990,
   "avisado": null
  },
  "falabella-156723654": {
@@ -58576,12 +58576,12 @@
  },
  "falabella-113027980": {
   "nombre": "Billetera Zip-Around",
-  "precio": 27900,
+  "precio": 39900,
   "avisado": null
  },
  "falabella-112793016": {
   "nombre": "Billetera Unisex Adulto Ecocuero",
-  "precio": 59900,
+  "precio": 74900,
   "avisado": null
  },
  "falabella-139864820": {
@@ -58791,7 +58791,7 @@
  },
  "falabella-160212653": {
   "nombre": "Zapatillas Znchill de running",
-  "precio": 84990,
+  "precio": 124990,
   "avisado": null
  },
  "falabella-159596730": {
@@ -59325,7 +59325,7 @@
   "avisado": null
  },
  "falabella-152446932": {
-  "nombre": "Mochila de Mujer 15\" Amy 5XT Beige",
+  "nombre": "Mochila Notebook Amy 5XT Beige 15\"",
   "precio": 14990,
   "avisado": null
  },
@@ -79347,6 +79347,26 @@
  "falabella-150521537": {
   "nombre": "DERMAPEN MICRO AGUJAS TERAPIA FACIAL",
   "precio": 54990,
+  "avisado": null
+ },
+ "falabella-155725311": {
+  "nombre": "Cartera De Cuero Clémence Negra",
+  "precio": 38990,
+  "avisado": null
+ },
+ "falabella-158714581": {
+  "nombre": "Cartera De Cuero Clemont Negra",
+  "precio": 38990,
+  "avisado": null
+ },
+ "falabella-158476395": {
+  "nombre": "Cartera De Cuero Clémence Café",
+  "precio": 38990,
+  "avisado": null
+ },
+ "falabella-142210829": {
+  "nombre": "Cepillo secador BabylissPro 2 en 1",
+  "precio": 72000,
   "avisado": null
  }
 }
