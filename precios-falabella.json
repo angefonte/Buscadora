@@ -9780,7 +9780,7 @@
   "avisado": null
  },
  "falabella-125127724": {
-  "nombre": "Chaqueta Mujer Ecocuero",
+  "nombre": "Chaqueta Clasica Ecocuero Mujer",
   "precio": 21990,
   "avisado": null
  },
@@ -11070,7 +11070,7 @@
   "avisado": null
  },
  "falabella-145507905": {
-  "nombre": "Blazer Lino Mujer Negro",
+  "nombre": "Blazer Mujer Lino",
   "precio": 26990,
   "avisado": null
  },
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 24990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -25685,7 +25685,7 @@
   "avisado": null
  },
  "falabella-140007841": {
-  "nombre": "Mascara de Pestañas con Microfibras Multifuncion Prosa",
+  "nombre": "Mascara De Pestañas Hidratante",
   "precio": 14391,
   "avisado": null
  },
@@ -77460,7 +77460,7 @@
   "avisado": null
  },
  "falabella-157533715": {
-  "nombre": "Aros Medianos Evia Plateado",
+  "nombre": "Aros Mujer",
   "precio": 4190,
   "avisado": null
  },
@@ -79127,6 +79127,21 @@
  "falabella-156884395": {
   "nombre": "Secador de Zapatos     Portátil",
   "precio": 35990,
+  "avisado": null
+ },
+ "falabella-129867658": {
+  "nombre": "Aros Nudo de Bruja de Acero Inoxidable",
+  "precio": 9990,
+  "avisado": null
+ },
+ "falabella-148688487": {
+  "nombre": "Secador Se Azul",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-148447161": {
+  "nombre": "Secador de Zapatos Portátil",
+  "precio": 11900,
   "avisado": null
  }
 }
