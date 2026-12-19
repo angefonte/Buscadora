@@ -13646,7 +13646,7 @@
  },
  "falabella-159600153": {
   "nombre": "Zapatillas SL 72 de running",
-  "precio": 116990,
+  "precio": 124990,
   "avisado": null
  },
  "falabella-159596862": {
@@ -14191,7 +14191,7 @@
  },
  "falabella-160216393": {
   "nombre": "Zapatillas M1000 de running",
-  "precio": 103990,
+  "precio": 109990,
   "avisado": null
  },
  "falabella-80734144": {
@@ -14521,7 +14521,7 @@
  },
  "falabella-160215425": {
   "nombre": "Zapatillas 550 de básquetbol urbanas",
-  "precio": 113990,
+  "precio": 120990,
   "avisado": null
  },
  "falabella-153749482": {
@@ -14601,7 +14601,7 @@
  },
  "falabella-160191459": {
   "nombre": "Zapatillas M1000 de running",
-  "precio": 135990,
+  "precio": 143990,
   "avisado": null
  },
  "falabella-160190981": {
@@ -14616,7 +14616,7 @@
  },
  "falabella-160191347": {
   "nombre": "Zapatillas 530 de running",
-  "precio": 86990,
+  "precio": 91990,
   "avisado": null
  },
  "falabella-160215353": {
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -34911,12 +34911,12 @@
  },
  "falabella-160215489": {
   "nombre": "Zapatillas 574 urbanas",
-  "precio": 96990,
+  "precio": 102990,
   "avisado": null
  },
  "falabella-160216275": {
   "nombre": "Zapatillas Ellipse v1 de running",
-  "precio": 157990,
+  "precio": 166990,
   "avisado": null
  },
  "falabella-146468389": {
@@ -37516,7 +37516,7 @@
  },
  "falabella-156761800": {
   "nombre": "Bolso Mujer",
-  "precio": 27990,
+  "precio": 28990,
   "avisado": null
  },
  "falabella-151919071": {
@@ -39980,7 +39980,7 @@
   "avisado": null
  },
  "falabella-158007629": {
-  "nombre": "Ventilador Silencioso Orbit VM-45 Brisa Envolvente",
+  "nombre": "Ventilador Silencioso de Mesa Orbit VM-45 Brisa Envolvente",
   "precio": 59990,
   "avisado": null
  },
@@ -40136,7 +40136,7 @@
  },
  "falabella-148556265": {
   "nombre": "Velador Pixel con Estación de Carga Integrada (2 Enchufes + 2 USB) - Negro",
-  "precio": 51990,
+  "precio": 61990,
   "avisado": null
  },
  "falabella-147823078": {
@@ -43426,7 +43426,7 @@
  },
  "falabella-80579825": {
   "nombre": "YSL Loveshine Plumping Lip Oil Gloss - Brillo Voluminizador e Hidratante 8H",
-  "precio": 41990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-140007883": {
@@ -44446,7 +44446,7 @@
  },
  "falabella-883850803": {
   "nombre": "Falda Mini Denim Mujer",
-  "precio": 9990,
+  "precio": 14990,
   "avisado": null
  },
  "falabella-113203927": {
@@ -44761,7 +44761,7 @@
  },
  "falabella-160191360": {
   "nombre": "Zapatillas 574 Greens V2 de golf",
-  "precio": 86990,
+  "precio": 91990,
   "avisado": null
  },
  "falabella-160191089": {
@@ -45111,7 +45111,7 @@
  },
  "falabella-160224627": {
   "nombre": "Nat Labial Efecto Mate Feeling Red",
-  "precio": 1316,
+  "precio": 2290,
   "avisado": null
  },
  "falabella-158497929": {
@@ -48186,7 +48186,7 @@
  },
  "falabella-152055103": {
   "nombre": "Labial Lift Glaze Hidratante Hydra",
-  "precio": 5990,
+  "precio": 4200,
   "avisado": null
  },
  "falabella-50355448": {
@@ -58386,7 +58386,7 @@
  },
  "falabella-151337321": {
   "nombre": "Ventilador de sobremesa blanco 16 sin control remoto Oca",
-  "precio": 31059,
+  "precio": 33155,
   "avisado": null
  },
  "falabella-158581127": {
@@ -58796,7 +58796,7 @@
  },
  "falabella-159596730": {
   "nombre": "Zapatillas Hyperturf Adventure urbanas",
-  "precio": 87990,
+  "precio": 93990,
   "avisado": null
  },
  "falabella-80063122": {
@@ -64426,7 +64426,7 @@
  },
  "falabella-155724529": {
   "nombre": "Ventilador Mini Portátil De Mano Y De Escritorio Recargable",
-  "precio": 10990,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-120297840": {
@@ -65560,7 +65560,7 @@
   "avisado": null
  },
  "falabella-150797436": {
-  "nombre": "Anti-Pigment Spot Corrector 5ml",
+  "nombre": "Crema Correctora Anti-Pigment Hidratante",
   "precio": 14180,
   "avisado": null
  },
@@ -79462,6 +79462,201 @@
  "falabella-144923955": {
   "nombre": "Secador de Manos Automático Acero Inoxidable UBLOX UB2505AM 2300W",
   "precio": 89980,
+  "avisado": null
+ },
+ "falabella-80784612": {
+  "nombre": "Jeans Baggy Tiro Medio Camo Mujer",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-883984140": {
+  "nombre": "Chaqueta Mujer",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-159369379": {
+  "nombre": "Blazer Mujer Crudo",
+  "precio": 79990,
+  "avisado": null
+ },
+ "falabella-157582184": {
+  "nombre": "Blazer Cuello Sin Solapa Blanco Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-80861351": {
+  "nombre": "Air Zoom Bella 7 Zapatilla Training y Gimnasio Mujer Blanco",
+  "precio": 102990,
+  "avisado": null
+ },
+ "falabella-157597374": {
+  "nombre": "Zapatillas Air Max Fire Negro Unisex adulto",
+  "precio": 116990,
+  "avisado": null
+ },
+ "falabella-80784165": {
+  "nombre": "740 Zapatilla Urbana Unisex Adulto Beige",
+  "precio": 104990,
+  "avisado": null
+ },
+ "falabella-151265399": {
+  "nombre": "Bandolera Con Solapa Monogram Negro",
+  "precio": 87990,
+  "avisado": null
+ },
+ "falabella-883980251": {
+  "nombre": "Cartera Tote Mujer",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-883931067": {
+  "nombre": "Bolso de Playa fibras Mujer",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-142387279": {
+  "nombre": "Bolso Mujer Cuero",
+  "precio": 55990,
+  "avisado": null
+ },
+ "falabella-883980236": {
+  "nombre": "Mochila Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-152735116": {
+  "nombre": "Mochila Universitario Corneana Porta Pc 14 Negro Mujer",
+  "precio": 19790,
+  "avisado": null
+ },
+ "falabella-159756751": {
+  "nombre": "Mochila de Mujer Floriana SC7 Grande Leopardo",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-156597096": {
+  "nombre": "Mochila luz pequeña negro",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-159271358": {
+  "nombre": "Mochila Textil Mujer Carmin Back Verde",
+  "precio": 69990,
+  "avisado": null
+ },
+ "falabella-158055434": {
+  "nombre": "Billetera Mini Originals Matte Celeste",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-148468830": {
+  "nombre": "Billetera Roxanne Con Rfid Blocker Morada",
+  "precio": 8390,
+  "avisado": null
+ },
+ "falabella-17394402": {
+  "nombre": "Aros Mujer",
+  "precio": 14900,
+  "avisado": null
+ },
+ "falabella-157533381": {
+  "nombre": "Aros Argollas Uma Plateado I-D",
+  "precio": 2990,
+  "avisado": null
+ },
+ "falabella-157533800": {
+  "nombre": "Aros Mujer",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-17681459": {
+  "nombre": "Aro Mujer",
+  "precio": 14900,
+  "avisado": null
+ },
+ "falabella-17740154": {
+  "nombre": "Aros Mujer",
+  "precio": 12900,
+  "avisado": null
+ },
+ "falabella-121606769": {
+  "nombre": "Aro especial Mujer Modelo Araucano Oro 18k Joyas Modas Lillo",
+  "precio": 419990,
+  "avisado": null
+ },
+ "falabella-122142037": {
+  "nombre": "Aro Mujer Chatón Italiano Circón Oro 18k Joyas",
+  "precio": 249990,
+  "avisado": null
+ },
+ "falabella-151906894": {
+  "nombre": "Collar Mujer Borlas Marmoladas Charm Flor",
+  "precio": 12990,
+  "avisado": null
+ },
+ "falabella-157305929": {
+  "nombre": "Set De Collar Mist Dorado",
+  "precio": 7690,
+  "avisado": null
+ },
+ "falabella-14858797": {
+  "nombre": "Labial 2 Pasos Ultra Lasting 12 Hrs 5 ml Rojo Italiano Petrizio",
+  "precio": 4990,
+  "avisado": null
+ },
+ "falabella-14858800": {
+  "nombre": "Labial 2 Pasos Ultra Lasting 12 Hrs 5 ml Marsala Petrizio",
+  "precio": 4990,
+  "avisado": null
+ },
+ "falabella-80823062": {
+  "nombre": "Set Crema+Serum Col+Multipe N26",
+  "precio": 10990,
+  "avisado": null
+ },
+ "falabella-151912292": {
+  "nombre": "Audífonos Redmi Buds 8 Lite Blanco",
+  "precio": 25990,
+  "avisado": null
+ },
+ "falabella-152376001": {
+  "nombre": "REDMI Buds 8 Pro Audífonos Bluetooth In-Ear Inalámbricos Cancelación Active de Ruido Blanco",
+  "precio": 66990,
+  "avisado": null
+ },
+ "falabella-155293872": {
+  "nombre": "Audifonos Bluetooth Air Po 4rta Gen Con Cancelación D Ruido",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-153069151": {
+  "nombre": "Parlante Bluetooth 5.3 Waterproof Rise Up Solar Cream Marley",
+  "precio": 74990,
+  "avisado": null
+ },
+ "falabella-158092055": {
+  "nombre": "Parlante Bluetooth Portátil Recargable USB Con Correa Sonido Potente Compacto DVC",
+  "precio": 9990,
+  "avisado": null
+ },
+ "falabella-157535407": {
+  "nombre": "Parlante Bluetooth Portatil Recargable Asa Reforzada Antigolpes Camping Playa y casa",
+  "precio": 8990,
+  "avisado": null
+ },
+ "falabella-110050267": {
+  "nombre": "Escritorio 2 Cajones Negro MDP 76x121x43 cm",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-148983154": {
+  "nombre": "Mini Ventilador De Mano Portátil Soporte Plegable Y Pantalla",
+  "precio": 13990,
+  "avisado": null
+ },
+ "falabella-144420164": {
+  "nombre": "Secador Portofino con Tecnología de Iones y Nano titanium BabylissPro",
+  "precio": 109990,
   "avisado": null
  }
 }
