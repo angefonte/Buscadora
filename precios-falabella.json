@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -29336,7 +29336,7 @@
  },
  "falabella-149156941": {
   "nombre": "Audífonos Inalámbricos Bluetooth Evo 2Gen",
-  "precio": 23990,
+  "precio": 19990,
   "avisado": 19990
  },
  "falabella-80526941": {
@@ -48330,7 +48330,7 @@
   "avisado": null
  },
  "falabella-152379476": {
-  "nombre": "Pack x2 Mascara de Pestañas Con Microfibras Multifuncion Prosa",
+  "nombre": "Máscara De Pestañas Hidratante",
   "precio": 28791,
   "avisado": null
  },
@@ -80047,6 +80047,51 @@
  "falabella-150430976": {
   "nombre": "Ampolla de Cápsulas Iluminadora Cosmético Coreano 30ml",
   "precio": 15090,
+  "avisado": null
+ },
+ "falabella-80656763": {
+  "nombre": "Cloudswift 4 Zapatilla Running Mujer Gris",
+  "precio": 169990,
+  "avisado": null
+ },
+ "falabella-145407401": {
+  "nombre": "Zapatillas Mujer Go Walk Joy Negro BBK",
+  "precio": 54990,
+  "avisado": null
+ },
+ "falabella-156911358": {
+  "nombre": "Zapatillas Uproot Mujer Blanco",
+  "precio": 69990,
+  "avisado": null
+ },
+ "falabella-158105770": {
+  "nombre": "Cartera Mujer",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-156723733": {
+  "nombre": "Cartera Mujer",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-80841385": {
+  "nombre": "Cartera Bandolera Malaga Sc7 Mini Negra Mujer",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-883980555": {
+  "nombre": "Cartera Mujer",
+  "precio": 34990,
+  "avisado": null
+ },
+ "falabella-883980503": {
+  "nombre": "Cartera Tote Mujer",
+  "precio": 19990,
+  "avisado": null
+ },
+ "falabella-149918058": {
+  "nombre": "Ampolla Cápsulas Antimanchas",
+  "precio": 30190,
   "avisado": null
  }
 }
