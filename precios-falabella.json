@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 17990,
-  "avisado": 17990
+  "precio": 29990,
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 26990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -25756,7 +25756,7 @@
  },
  "falabella-140451068": {
   "nombre": "Pack Máscara de Pestañas Panorama WTP Labial Le Matte Paris",
-  "precio": 24990,
+  "precio": 28990,
   "avisado": null
  },
  "falabella-122903188": {
@@ -25781,12 +25781,12 @@
  },
  "falabella-159569399": {
   "nombre": "Set Máscaras de Pestañas L’Oréal Paris Extensionist Waterproof y Panorama Waterproof Black",
-  "precio": 25990,
+  "precio": 29990,
   "avisado": null
  },
  "falabella-159534377": {
   "nombre": "Pack Duplo Mascara de Pestanas Lash Sensational Sky High Waterproof",
-  "precio": 29990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-159569411": {
@@ -28291,7 +28291,7 @@
  },
  "falabella-131019332": {
   "nombre": "Pack Revitalift Ácido Hialurónico Serum Rostro + Serum Ojos",
-  "precio": 26990,
+  "precio": 30990,
   "avisado": null
  },
  "falabella-80627247": {
@@ -41666,7 +41666,7 @@
  },
  "falabella-159999082": {
   "nombre": "Zapatillas Megaride de running",
-  "precio": 152990,
+  "precio": 161990,
   "avisado": null
  },
  "falabella-160216407": {
@@ -52061,7 +52061,7 @@
  },
  "falabella-160099301": {
   "nombre": "Zapatillas Athletics II de básquetbol",
-  "precio": 166990,
+  "precio": 176990,
   "avisado": null
  },
  "falabella-159715610": {
@@ -79097,6 +79097,36 @@
  "falabella-157363727": {
   "nombre": "Centrifugador y Secador de vegetales",
   "precio": 11025,
+  "avisado": null
+ },
+ "falabella-157860167": {
+  "nombre": "Collar Crucifijo en Acero Inoxidable",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-118374953": {
+  "nombre": "Crema Contorno Ojos Coreana Antiedad Ácido Hialurónico 25 ml",
+  "precio": 15990,
+  "avisado": null
+ },
+ "falabella-132930385": {
+  "nombre": "Gold Lift Crema Dia 50 G",
+  "precio": 17990,
+  "avisado": null
+ },
+ "falabella-154428902": {
+  "nombre": "Secador de Zapatos Portátil",
+  "precio": 35990,
+  "avisado": null
+ },
+ "falabella-122813444": {
+  "nombre": "Secador y Calentador de Zapatos",
+  "precio": 12290,
+  "avisado": null
+ },
+ "falabella-156884395": {
+  "nombre": "Secador de Zapatos     Portátil",
+  "precio": 35990,
   "avisado": null
  }
 }
