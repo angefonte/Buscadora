@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 17990,
-  "avisado": 17990
+  "precio": 29990,
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 26990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -26841,7 +26841,7 @@
  },
  "falabella-155892172": {
   "nombre": "Paleta de Sombras UCANBE 18 Colores Matte Shimmer",
-  "precio": 35990,
+  "precio": 34990,
   "avisado": null
  },
  "falabella-145197795": {
@@ -31291,8 +31291,8 @@
  },
  "falabella-130152263": {
   "nombre": "Mesita de noche móvil con partición de cabecera",
-  "precio": 3990,
-  "avisado": 3990
+  "precio": 9990,
+  "avisado": null
  },
  "falabella-156588506": {
   "nombre": "Velador con 2 cajones STORKLINTA, blanco/con 2 cajones, 40x50x53 cm",
@@ -36746,7 +36746,7 @@
  },
  "falabella-80787131": {
   "nombre": "Estée Lauder Holiday 2026 Lip & Makeup Blockbuster Set",
-  "precio": 169990,
+  "precio": 109990,
   "avisado": null
  },
  "falabella-50259612": {
@@ -39240,7 +39240,7 @@
   "avisado": null
  },
  "falabella-148387074": {
-  "nombre": "Rimel Mascara Para Pestañas Transparente Crystal Gel Prosa",
+  "nombre": "Máscara De Pestañas Crystal Gel Prosa",
   "precio": 14391,
   "avisado": null
  },
@@ -43426,7 +43426,7 @@
  },
  "falabella-80579825": {
   "nombre": "YSL Loveshine Plumping Lip Oil Gloss - Brillo Voluminizador e Hidratante 8H",
-  "precio": 49990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-140007883": {
@@ -55575,7 +55575,7 @@
   "avisado": null
  },
  "falabella-151852602": {
-  "nombre": "Secador de pelo plegable para viaje",
+  "nombre": "Secador De Pelo 1 Unidad FZ208",
   "precio": 17990,
   "avisado": null
  },
@@ -64816,7 +64816,7 @@
  },
  "falabella-110393807": {
   "nombre": "Secador Black Star Babylisspro",
-  "precio": 75690,
+  "precio": 97000,
   "avisado": null
  },
  "falabella-157481630": {
@@ -79657,6 +79657,166 @@
  "falabella-144420164": {
   "nombre": "Secador Portofino con Tecnología de Iones y Nano titanium BabylissPro",
   "precio": 109990,
+  "avisado": null
+ },
+ "falabella-142110953": {
+  "nombre": "Mochilas Urbana Para Mujer Antirrobo Impermeable 2930 Grand",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-80123708": {
+  "nombre": "Joli Rouge Velvet 742V-Joli Rouge 3.5g",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-118375222": {
+  "nombre": "Sérum Facial Anti Manchas Vitamina C 30 ml.-",
+  "precio": 28490,
+  "avisado": null
+ },
+ "falabella-144620769": {
+  "nombre": "Lampara Led Uv Secador Uv Lampara Manicure Secador Uñas 288w",
+  "precio": 18990,
+  "avisado": null
+ },
+ "falabella-144620777": {
+  "nombre": "Lampara Led Uv Secador Uv Lampara Manicure Secador Uñas 288w",
+  "precio": 18990,
+  "avisado": null
+ },
+ "falabella-144620823": {
+  "nombre": "Lampara Led Uv Secador Uv Lampara Manicure Secador Uñas 288w",
+  "precio": 18990,
+  "avisado": null
+ },
+ "falabella-144620806": {
+  "nombre": "Lampara Led Uv Secador Uv Lampara Manicure Secador Uñas 288w",
+  "precio": 18990,
+  "avisado": null
+ },
+ "falabella-139399682": {
+  "nombre": "Secador De Pelo Iq Lite Ultra Liviano Profesional Rojo",
+  "precio": 114990,
+  "avisado": null
+ },
+ "falabella-129130464": {
+  "nombre": "Set organizador para Lavaplatos SinkSide Gris",
+  "precio": 28990,
+  "avisado": null
+ },
+ "falabella-135613229": {
+  "nombre": "Difusor De Secador De Pelo De Silicona Plegable",
+  "precio": 5990,
+  "avisado": null
+ },
+ "falabella-148198742": {
+  "nombre": "Secador BabylissPRO Falco BNT8550UZ",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-124830477": {
+  "nombre": "Escurridor Secador de Frutas y Verduras",
+  "precio": 11390,
+  "avisado": null
+ },
+ "falabella-150929927": {
+  "nombre": "SET MANICURE SECADOR UÑAS MANICURE",
+  "precio": 5000,
+  "avisado": null
+ },
+ "falabella-112782041": {
+  "nombre": "Secador Escurridor De Lozas Platos Vajillas",
+  "precio": 13990,
+  "avisado": null
+ },
+ "falabella-115264776": {
+  "nombre": "Lampara Manicure Led Secador Uñas Dos Manos Profesional 128w",
+  "precio": 19980,
+  "avisado": null
+ },
+ "falabella-113608543": {
+  "nombre": "Secador Escurridor De Loza Platos 2 Niveles",
+  "precio": 11990,
+  "avisado": 11990
+ },
+ "falabella-121357057": {
+  "nombre": "Secador Platos Escurridor Vajilla 2 Niveles.…",
+  "precio": 13990,
+  "avisado": null
+ },
+ "falabella-146078301": {
+  "nombre": "Secador De Uñas Led Profesional 48 Watts Led Uv Manicure",
+  "precio": 11490,
+  "avisado": null
+ },
+ "falabella-118544574": {
+  "nombre": "Lámpara Led Uv 180w Secador Profesional",
+  "precio": 17990,
+  "avisado": null
+ },
+ "falabella-142824602": {
+  "nombre": "ESCURRIDOR SECADOR ORGANIZADOR DE CUBIERTOS",
+  "precio": 10990,
+  "avisado": 10990
+ },
+ "falabella-152386129": {
+  "nombre": "Escurridor Secador Organizador De Cubiertos",
+  "precio": 9990,
+  "avisado": null
+ },
+ "falabella-132081568": {
+  "nombre": "Gancho Secador De Ropa Y Zapatos",
+  "precio": 16990,
+  "avisado": null
+ },
+ "falabella-144380510": {
+  "nombre": "Secador De Zapatos Portátil V755",
+  "precio": 31990,
+  "avisado": null
+ },
+ "falabella-156481064": {
+  "nombre": "Escurridor Secador Organizador de Cubiertos",
+  "precio": 12990,
+  "avisado": null
+ },
+ "falabella-143742238": {
+  "nombre": "ESCURRIDOR SECADOR ORGANIZADOR DE CUBIERTOS",
+  "precio": 7990,
+  "avisado": null
+ },
+ "falabella-152613159": {
+  "nombre": "Escurridor Secador Organizador de Cubiertos",
+  "precio": 7990,
+  "avisado": null
+ },
+ "falabella-131760930": {
+  "nombre": "Organizador De Ollas Platero Secador",
+  "precio": 9990,
+  "avisado": null
+ },
+ "falabella-157484211": {
+  "nombre": "Secador De Zapatillas Deshumidificador Esterilizador",
+  "precio": 15990,
+  "avisado": null
+ },
+ "falabella-151848175": {
+  "nombre": "Escurridor Secador y Organizador de Cubiertos",
+  "precio": 8990,
+  "avisado": null
+ },
+ "falabella-125062369": {
+  "nombre": "FILTRO SECADOR DE AC FREIGHTLINER",
+  "precio": 25560,
+  "avisado": null
+ },
+ "falabella-154782001": {
+  "nombre": "Escurridor Secador Organizador de Cubiertos",
+  "precio": 9990,
+  "avisado": null
+ },
+ "falabella-153771591": {
+  "nombre": "Secador Eléctrico Plegable para Zapatos",
+  "precio": 29990,
   "avisado": null
  }
 }
