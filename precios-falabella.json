@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 17990,
-  "avisado": 17990
+  "precio": 29990,
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -29336,7 +29336,7 @@
  },
  "falabella-149156941": {
   "nombre": "Audífonos Inalámbricos Bluetooth Evo 2Gen",
-  "precio": 19990,
+  "precio": 23990,
   "avisado": 19990
  },
  "falabella-80526941": {
@@ -33950,12 +33950,12 @@
   "avisado": null
  },
  "falabella-144020922": {
-  "nombre": "Secador De Pelo 1 Unidad SG-3031",
+  "nombre": "Secador De Pelo Sg-3031 Color Púrpura",
   "precio": 29990,
   "avisado": null
  },
  "falabella-144021892": {
-  "nombre": "Secador 1 Unidad SG-3049C01",
+  "nombre": "Secador De Pelo Sg-3049c01 Color Fucsia",
   "precio": 42990,
   "avisado": null
  },
@@ -41671,7 +41671,7 @@
  },
  "falabella-160216407": {
   "nombre": "Zapatillas Minimus Spikeless de golf",
-  "precio": 96990,
+  "precio": 102990,
   "avisado": null
  },
  "falabella-160216451": {
@@ -43426,7 +43426,7 @@
  },
  "falabella-80579825": {
   "nombre": "YSL Loveshine Plumping Lip Oil Gloss - Brillo Voluminizador e Hidratante 8H",
-  "precio": 41990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-140007883": {
@@ -62095,7 +62095,7 @@
   "avisado": null
  },
  "falabella-156891037": {
-  "nombre": "Tarjetero Unisex Adulto Ecocuero",
+  "nombre": "Funda Tarjetero Wallet Magnético Con Sujetador PU-56 Eco Cuero Beige",
   "precio": 7990,
   "avisado": null
  },
@@ -80032,6 +80032,21 @@
  "falabella-158747346": {
   "nombre": "Combo Secador Breeze + Aceite Argania 100 Ml",
   "precio": 11990,
+  "avisado": null
+ },
+ "falabella-156115665": {
+  "nombre": "Mascara De Cejas Go Brow Duo Transparente Cejas y Pestañas",
+  "precio": 7192,
+  "avisado": null
+ },
+ "falabella-147967676": {
+  "nombre": "Mascara De Pestañas Voluminizadora Efecto Alargador (Negra)",
+  "precio": 10990,
+  "avisado": null
+ },
+ "falabella-150430976": {
+  "nombre": "Ampolla de Cápsulas Iluminadora Cosmético Coreano 30ml",
+  "precio": 15090,
   "avisado": null
  }
 }
