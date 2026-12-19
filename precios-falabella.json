@@ -24582,7 +24582,7 @@
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
   "precio": 17990,
-  "avisado": 17990
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -57171,7 +57171,7 @@
  },
  "falabella-152125812": {
   "nombre": "Bolso Mujer Tote Star",
-  "precio": 17990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-155373377": {
@@ -79142,6 +79142,51 @@
  "falabella-148447161": {
   "nombre": "Secador de Zapatos Portátil",
   "precio": 11900,
+  "avisado": null
+ },
+ "falabella-155068260": {
+  "nombre": "Zapatilla Mujer Blissmove Slip On Negro",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-139643021": {
+  "nombre": "Zapatilla Mujer Comfort Negra",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-156723745": {
+  "nombre": "Cartera mujer off white beltbag",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-883544368": {
+  "nombre": "Bicicleta Niño Makalu Aro 20",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-883917293": {
+  "nombre": "Mountain Bike Urban Milano Aro 29",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-113056879": {
+  "nombre": "Aros Bebé Corazón 4mm Enchapado Oro 18K",
+  "precio": 15210,
+  "avisado": null
+ },
+ "falabella-145800045": {
+  "nombre": "Conjunto Collar y Pulsera Nácar",
+  "precio": 39000,
+  "avisado": null
+ },
+ "falabella-150119893": {
+  "nombre": "PARLANTE BT BLANCO",
+  "precio": 4990,
+  "avisado": null
+ },
+ "falabella-158848807": {
+  "nombre": "Ventilador de Sobremesa VST08 Turbo 360° 8 Pulgadas 45W 2 Velocidades",
+  "precio": 57990,
   "avisado": null
  }
 }
