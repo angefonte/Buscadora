@@ -18101,7 +18101,7 @@
  },
  "falabella-138333000": {
   "nombre": "Mochila zuleika pequeña negro especial",
-  "precio": 24990,
+  "precio": 28990,
   "avisado": null
  },
  "falabella-153040219": {
@@ -24840,7 +24840,7 @@
   "avisado": null
  },
  "falabella-143404319": {
-  "nombre": "Labial Velvet V15 Edge Boss Elegante",
+  "nombre": "Labial Tinta Hidratante",
   "precio": 12900,
   "avisado": null
  },
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 26990,
+  "precio": 24990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -25600,7 +25600,7 @@
   "avisado": null
  },
  "falabella-138729538": {
-  "nombre": "Máscara de Pestañas Efecto Volumen Negro",
+  "nombre": "Máscara De Pestañas Duradero",
   "precio": 19900,
   "avisado": null
  },
@@ -29066,7 +29066,7 @@
  },
  "falabella-150892503": {
   "nombre": "DERMAPEN MICRO AGUJAS TERAPIA FACIAL",
-  "precio": 44990,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-147836260": {
@@ -34746,7 +34746,7 @@
  },
  "falabella-148387078": {
   "nombre": "Pack x2 Delineador de Ojos Clasico Negro 10gr Prosa",
-  "precio": 27990,
+  "precio": 25191,
   "avisado": null
  },
  "falabella-152379415": {
@@ -58261,7 +58261,7 @@
  },
  "falabella-135826586": {
   "nombre": "Mochila con tapa odelia mediana beige oscuro",
-  "precio": 24990,
+  "precio": 31990,
   "avisado": null
  },
  "falabella-139311879": {
@@ -64945,7 +64945,7 @@
   "avisado": null
  },
  "falabella-157651755": {
-  "nombre": "Bolso Deportivo de Mujer Aerobic 3XT Grande Rosado",
+  "nombre": "Bolso Mujer",
   "precio": 25990,
   "avisado": null
  },
@@ -79327,6 +79327,26 @@
  "falabella-158954374": {
   "nombre": "Parlante Bluetooth para fiestas ULT TOWER MAX",
   "precio": 999990,
+  "avisado": null
+ },
+ "falabella-156506584": {
+  "nombre": "Zapatilla Mujer Voltage Ws Gris Claro",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-128770612": {
+  "nombre": "Mochila Mujer Cuero",
+  "precio": 149700,
+  "avisado": null
+ },
+ "falabella-159757769": {
+  "nombre": "Mochila Slater Cream",
+  "precio": 199990,
+  "avisado": null
+ },
+ "falabella-150521537": {
+  "nombre": "DERMAPEN MICRO AGUJAS TERAPIA FACIAL",
+  "precio": 54990,
   "avisado": null
  }
 }
