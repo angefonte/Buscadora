@@ -23576,7 +23576,7 @@
  },
  "falabella-50165579": {
   "nombre": "YSL All Hours Foundation - Base de Maquillaje Mate Luminosa - Alta Duración 24 Horas",
-  "precio": 62990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-80139437": {
@@ -24582,7 +24582,7 @@
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
   "precio": 17990,
-  "avisado": 17990
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -29256,7 +29256,7 @@
  },
  "falabella-80550716": {
   "nombre": "Audífonos Bluetooth Evo 2Gen",
-  "precio": 19990,
+  "precio": 22990,
   "avisado": null
  },
  "falabella-149866808": {
@@ -33715,7 +33715,7 @@
   "avisado": null
  },
  "falabella-129439483": {
-  "nombre": "SECADOR SENSI 5D ROSE 2300W",
+  "nombre": "Secador 1 Unidad Tempo 5D Sensi",
   "precio": 74500,
   "avisado": null
  },
@@ -48320,7 +48320,7 @@
   "avisado": null
  },
  "falabella-152379639": {
-  "nombre": "Mascara de Pestañas 2un Profesional Silicon Cafe 13g Prosa",
+  "nombre": "Mascara De Pestañas Hidratante",
   "precio": 28791,
   "avisado": null
  },
@@ -48335,7 +48335,7 @@
   "avisado": null
  },
  "falabella-152379480": {
-  "nombre": "Pack x 2 Rimel Mascara Para Pestañas con Microfibras Prosa",
+  "nombre": "Máscara De Pestañas Hidratante",
   "precio": 28791,
   "avisado": null
  },
@@ -80092,6 +80092,11 @@
  "falabella-149918058": {
   "nombre": "Ampolla Cápsulas Antimanchas",
   "precio": 30190,
+  "avisado": null
+ },
+ "falabella-80707189": {
+  "nombre": "Locion Humectante 236Ml",
+  "precio": 12990,
   "avisado": null
  }
 }
