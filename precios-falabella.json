@@ -2201,7 +2201,7 @@
  },
  "falabella-17776917": {
   "nombre": "AirPods 5",
-  "precio": 159990,
+  "precio": 149990,
   "avisado": null
  },
  "falabella-17284712": {
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 24990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -29256,7 +29256,7 @@
  },
  "falabella-80550716": {
   "nombre": "Audífonos Bluetooth Evo 2Gen",
-  "precio": 19990,
+  "precio": 22990,
   "avisado": null
  },
  "falabella-149866808": {
@@ -32241,7 +32241,7 @@
  },
  "falabella-135916191": {
   "nombre": "Escritorio Mesa Comedor Gamer Rain 120*60*75cm",
-  "precio": 84990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-110062194": {
@@ -36440,7 +36440,7 @@
   "avisado": null
  },
  "falabella-144020481": {
-  "nombre": "Secador De Pelo Sg-3043 1 Unidad",
+  "nombre": "Secador De Pelo Sg-3043 Color Café",
   "precio": 33990,
   "avisado": null
  },
@@ -43426,7 +43426,7 @@
  },
  "falabella-80579825": {
   "nombre": "YSL Loveshine Plumping Lip Oil Gloss - Brillo Voluminizador e Hidratante 8H",
-  "precio": 49990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-140007883": {
@@ -80427,6 +80427,21 @@
  "falabella-156652965": {
   "nombre": "Crema Rejuvenecedora y Reconstructora PDRN Reju 5000",
   "precio": 34900,
+  "avisado": null
+ },
+ "falabella-151605339": {
+  "nombre": "Crema Calmante y Aclarante 345 Relief Cream",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-146477339": {
+  "nombre": "147 Barrier 50ml Crema calmante e hidratante pieles sensibles",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-156436212": {
+  "nombre": "Crema PDRN Reju 5000 Calmante para Piel Seca Irritada con Centella - 20ml",
+  "precio": 23985,
   "avisado": null
  }
 }
