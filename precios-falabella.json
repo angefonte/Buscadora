@@ -27201,12 +27201,12 @@
  },
  "falabella-7019026": {
   "nombre": "Crema Hidratante 454 gr",
-  "precio": 20190,
+  "precio": 16190,
   "avisado": null
  },
  "falabella-7115070": {
   "nombre": "Crema Anti-Edad Liftactiv Collagen Specialist 50 ml",
-  "precio": 42990,
+  "precio": 39690,
   "avisado": null
  },
  "falabella-8493553": {
@@ -27216,7 +27216,7 @@
  },
  "falabella-6316184": {
   "nombre": "Crema Hidratante Toleriane Dermallergo Fluido 40 ml",
-  "precio": 27490,
+  "precio": 22390,
   "avisado": null
  },
  "falabella-10099204": {
@@ -27226,7 +27226,7 @@
  },
  "falabella-7390468": {
   "nombre": "Crema Facial Age Reverse Day 50 Ml",
-  "precio": 44990,
+  "precio": 42390,
   "avisado": null
  },
  "falabella-149931325": {
@@ -27281,7 +27281,7 @@
  },
  "falabella-7315167": {
   "nombre": "Crema de Día Anti-Pigment Facial FPS30 50ml",
-  "precio": 42690,
+  "precio": 26590,
   "avisado": null
  },
  "falabella-80647398": {
@@ -27321,7 +27321,7 @@
  },
  "falabella-80623070": {
   "nombre": "Hyalu B5 Crema Suractivada 50 ml La Roche-Posay",
-  "precio": 39990,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-7386971": {
@@ -27361,7 +27361,7 @@
  },
  "falabella-7019018": {
   "nombre": "Crema Reparadora Contorno De Ojos 15 Ml",
-  "precio": 16890,
+  "precio": 15590,
   "avisado": null
  },
  "falabella-126900305": {
@@ -28186,7 +28186,7 @@
  },
  "falabella-50386965": {
   "nombre": "Sérum Anti Manchas Mela B3 30 Ml",
-  "precio": 44990,
+  "precio": 38690,
   "avisado": null
  },
  "falabella-140444486": {
@@ -28226,7 +28226,7 @@
  },
  "falabella-15004693": {
   "nombre": "Serum Anti-Imperfecciones Effaclar Ultra Concentrado 30 ml",
-  "precio": 42990,
+  "precio": 36990,
   "avisado": null
  },
  "falabella-148493781": {
@@ -28286,7 +28286,7 @@
  },
  "falabella-8751330": {
   "nombre": "Serum Retinol B3 30 Ml",
-  "precio": 44490,
+  "precio": 35590,
   "avisado": null
  },
  "falabella-131019332": {
@@ -36440,7 +36440,7 @@
   "avisado": null
  },
  "falabella-144020481": {
-  "nombre": "Secador De Pelo Sg-3043 Color Café",
+  "nombre": "Secador De Pelo Sg-3043 1 Unidad",
   "precio": 33990,
   "avisado": null
  },
@@ -45970,7 +45970,7 @@
   "avisado": null
  },
  "falabella-156819795": {
-  "nombre": "Blazer Mujer Manga 3/4 Solapa",
+  "nombre": "Blazer Manga 3/4 Ajustado con Solapas Blanco Mujer",
   "precio": 37790,
   "avisado": null
  },
@@ -48806,7 +48806,7 @@
  },
  "falabella-50354604": {
   "nombre": "Serum Hidratante Con Ácido Hialurónico 30 Ml",
-  "precio": 18490,
+  "precio": 16690,
   "avisado": null
  },
  "falabella-133353482": {
@@ -51741,7 +51741,7 @@
  },
  "falabella-6376551": {
   "nombre": "Spray Secante Espinillas Acniben Body Para Cuerpo 150 Ml",
-  "precio": 16790,
+  "precio": 12690,
   "avisado": null
  },
  "falabella-149693169": {
@@ -75126,7 +75126,7 @@
  },
  "falabella-80048975": {
   "nombre": "Crema Hidratante Minéral 89 Matte Sorbet Hidrante 50 Ml",
-  "precio": 30990,
+  "precio": 28690,
   "avisado": null
  },
  "falabella-4048491": {
@@ -79351,7 +79351,7 @@
  },
  "falabella-155725311": {
   "nombre": "Cartera De Cuero Clémence Negra",
-  "precio": 38990,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-158714581": {
@@ -79361,7 +79361,7 @@
  },
  "falabella-158476395": {
   "nombre": "Cartera De Cuero Clémence Café",
-  "precio": 38990,
+  "precio": 35990,
   "avisado": null
  },
  "falabella-142210829": {
@@ -80412,6 +80412,11 @@
  "falabella-119965891": {
   "nombre": "Soundbar Parlante Tipo Barra AWSBH20",
   "precio": 39990,
+  "avisado": null
+ },
+ "falabella-158714607": {
+  "nombre": "Cartera De Cuero Clemont Cafe",
+  "precio": 38990,
   "avisado": null
  }
 }
