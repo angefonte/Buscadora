@@ -24582,7 +24582,7 @@
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
   "precio": 17990,
-  "avisado": 17990
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 24990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -37265,7 +37265,7 @@
   "avisado": null
  },
  "falabella-152143068": {
-  "nombre": "Blazer Dos Botones Blanco\t Mujer",
+  "nombre": "Blazer Mujer",
   "precio": 32990,
   "avisado": null
  },
@@ -80297,6 +80297,11 @@
  "falabella-143127987": {
   "nombre": "Secador Escurridor de Cubiertos para Cocina",
   "precio": 12990,
+  "avisado": null
+ },
+ "falabella-156506566": {
+  "nombre": "Zapatilla Mujer Voltage Ws Rosado",
+  "precio": 59990,
   "avisado": null
  }
 }
