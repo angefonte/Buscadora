@@ -13646,7 +13646,7 @@
  },
  "falabella-159600153": {
   "nombre": "Zapatillas SL 72 de running",
-  "precio": 116990,
+  "precio": 124990,
   "avisado": null
  },
  "falabella-159596862": {
@@ -17280,7 +17280,7 @@
   "avisado": null
  },
  "falabella-153610053": {
-  "nombre": "Bolso Tote Bag Cartera Buffer Mujer + Estuche Organizador",
+  "nombre": "Bolso Mujer Tote",
   "precio": 29990,
   "avisado": null
  },
@@ -24582,7 +24582,7 @@
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
   "precio": 17990,
-  "avisado": 17990
+  "avisado": null
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -29336,7 +29336,7 @@
  },
  "falabella-149156941": {
   "nombre": "Audífonos Inalámbricos Bluetooth Evo 2Gen",
-  "precio": 23990,
+  "precio": 19990,
   "avisado": 19990
  },
  "falabella-80526941": {
@@ -33675,7 +33675,7 @@
   "avisado": null
  },
  "falabella-140510253": {
-  "nombre": "SECADOR DE CABELLO DIVA SALON PRO",
+  "nombre": "Secador De Cabello Diva Salon Pro",
   "precio": 59990,
   "avisado": null
  },
@@ -33950,7 +33950,7 @@
   "avisado": null
  },
  "falabella-144020922": {
-  "nombre": "Secador De Pelo 1 Unidad SG-3031",
+  "nombre": "Secador De Pelo Sg-3031 Color Púrpura",
   "precio": 29990,
   "avisado": null
  },
@@ -50156,7 +50156,7 @@
  },
  "falabella-142966092": {
   "nombre": "Zapatillas Trail Running Mujer Nitrel V6 Ngr",
-  "precio": 49990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-50277329": {
@@ -51565,7 +51565,7 @@
   "avisado": null
  },
  "falabella-126702712": {
-  "nombre": "Labiales Pep!balm 004 Corner - I´m Meme",
+  "nombre": "Labial Pep Balm Hidratante",
   "precio": 10580,
   "avisado": null
  },
@@ -62095,7 +62095,7 @@
   "avisado": null
  },
  "falabella-156891037": {
-  "nombre": "Funda Tarjetero Wallet Magnético Con Sujetador PU-56 Eco Cuero Beige",
+  "nombre": "Tarjetero Unisex Adulto Ecocuero",
   "precio": 7990,
   "avisado": null
  },
@@ -80207,6 +80207,16 @@
  "falabella-158112150": {
   "nombre": "Combo Secador + Plancha Coco & Almond Oil Technology",
   "precio": 56990,
+  "avisado": null
+ },
+ "falabella-156958635": {
+  "nombre": "Cartera Mujer Textil Cadena",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-156816192": {
+  "nombre": "Cartera Bandolera Urbana",
+  "precio": 29990,
   "avisado": null
  }
 }
