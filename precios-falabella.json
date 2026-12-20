@@ -16085,7 +16085,7 @@
   "avisado": null
  },
  "falabella-156958627": {
-  "nombre": "Cartera Bandolera",
+  "nombre": "Cartera Mujer Bandolera",
   "precio": 18390,
   "avisado": null
  },
@@ -24581,8 +24581,8 @@
  },
  "falabella-159104519": {
   "nombre": "Hot Goss Brillo Labial Voluminizador Hidratante",
-  "precio": 29990,
-  "avisado": null
+  "precio": 17990,
+  "avisado": 17990
  },
  "falabella-50410686": {
   "nombre": "Almost Lipstick Pink Honey",
@@ -43426,7 +43426,7 @@
  },
  "falabella-80579825": {
   "nombre": "YSL Loveshine Plumping Lip Oil Gloss - Brillo Voluminizador e Hidratante 8H",
-  "precio": 49990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-140007883": {
@@ -62095,7 +62095,7 @@
   "avisado": null
  },
  "falabella-156891037": {
-  "nombre": "Tarjetero Unisex Adulto Ecocuero",
+  "nombre": "Funda Tarjetero Wallet Magnético Con Sujetador PU-56 Eco Cuero Beige",
   "precio": 7990,
   "avisado": null
  },
@@ -80177,6 +80177,36 @@
  "falabella-138475228": {
   "nombre": "PALETA DE MAQUILLAJE PARA CEJAS EN POLVO Y CREMA",
   "precio": 5900,
+  "avisado": null
+ },
+ "falabella-883875893": {
+  "nombre": "Zapatilla Urbana Mujer Blanco",
+  "precio": 59990,
+  "avisado": null
+ },
+ "falabella-156958591": {
+  "nombre": "Cartera Mujer Bandolera",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-156822839": {
+  "nombre": "Cartera Mujer Bandolera",
+  "precio": 29490,
+  "avisado": null
+ },
+ "falabella-153809726": {
+  "nombre": "Lámpara De Araña De Jaula De Hierro Tejida A Mano E27",
+  "precio": 27990,
+  "avisado": null
+ },
+ "falabella-153809742": {
+  "nombre": "Lámpara De Araña Con Jaula De Hierro Negro E27",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-158112150": {
+  "nombre": "Combo Secador + Plancha Coco & Almond Oil Technology",
+  "precio": 56990,
   "avisado": null
  }
 }
