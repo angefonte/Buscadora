@@ -13561,7 +13561,7 @@
  },
  "falabella-152636503": {
   "nombre": "Zapatillas Urbano Grand Court Mujer",
-  "precio": 50990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-152598340": {
@@ -13646,7 +13646,7 @@
  },
  "falabella-159600153": {
   "nombre": "Zapatillas SL 72 de running",
-  "precio": 116990,
+  "precio": 124990,
   "avisado": null
  },
  "falabella-159596862": {
@@ -29481,7 +29481,7 @@
  },
  "falabella-80763895": {
   "nombre": "Parlante Soundlink Micro (2 Gen)",
-  "precio": 99990,
+  "precio": 142990,
   "avisado": null
  },
  "falabella-110589392": {
@@ -30296,7 +30296,7 @@
  },
  "falabella-80763892": {
   "nombre": "Parlante SoundLink Flex 2 Gen Fog Grey",
-  "precio": 149990,
+  "precio": 184989,
   "avisado": null
  },
  "falabella-145072942": {
@@ -31551,7 +31551,7 @@
  },
  "falabella-prod101202984": {
   "nombre": "Escritorio Esquinero",
-  "precio": 139990,
+  "precio": 129990,
   "avisado": null
  },
  "falabella-151168670": {
@@ -35331,7 +35331,7 @@
  },
  "falabella-154490855": {
   "nombre": "Zapatilla Mujer Runfalcon 6",
-  "precio": 28990,
+  "precio": 43990,
   "avisado": null
  },
  "falabella-80764832": {
@@ -43917,7 +43917,7 @@
  "falabella-156199372": {
   "nombre": "Blazer Un Botón Mujer Beige",
   "precio": 21990,
-  "avisado": 21990
+  "avisado": null
  },
  "falabella-80833272": {
   "nombre": "Carna Base Zapatilla Urbana Mujer Cuero Blanco",
@@ -50976,7 +50976,7 @@
  },
  "falabella-141466573": {
   "nombre": "Zapatilla Mujer Ligra 8 Indoor",
-  "precio": 62990,
+  "precio": 72990,
   "avisado": null
  },
  "falabella-155231090": {
@@ -56012,7 +56012,7 @@
  "falabella-156199833": {
   "nombre": "Blazer Un Botón Mujer Azul",
   "precio": 21990,
-  "avisado": 21990
+  "avisado": null
  },
  "falabella-155893018": {
   "nombre": "Blazer Mujer",
@@ -81087,6 +81087,11 @@
  "falabella-153042360": {
   "nombre": "Collar Letra R",
   "precio": 117800,
+  "avisado": null
+ },
+ "falabella-80848920": {
+  "nombre": "Ventilador Wifi VP35-DC Black",
+  "precio": 129990,
   "avisado": null
  }
 }
