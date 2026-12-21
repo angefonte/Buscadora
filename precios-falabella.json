@@ -11391,7 +11391,7 @@
  },
  "falabella-157906245": {
   "nombre": "Zapatillas Mujer Fashion Fit 2.0 Moonlight Glow",
-  "precio": 40990,
+  "precio": 37990,
   "avisado": null
  },
  "falabella-80063153": {
@@ -17606,7 +17606,7 @@
  },
  "falabella-157350790": {
   "nombre": "Mochila Mujer",
-  "precio": 25890,
+  "precio": 36990,
   "avisado": null
  },
  "falabella-152339311": {
@@ -43351,7 +43351,7 @@
  },
  "falabella-156199926": {
   "nombre": "Blazer Manga 34 Mujer Verde",
-  "precio": 46990,
+  "precio": 26990,
   "avisado": null
  },
  "falabella-883302924": {
@@ -43916,8 +43916,8 @@
  },
  "falabella-156199372": {
   "nombre": "Blazer Un Botón Mujer Beige",
-  "precio": 41990,
-  "avisado": null
+  "precio": 21990,
+  "avisado": 21990
  },
  "falabella-80833272": {
   "nombre": "Carna Base Zapatilla Urbana Mujer Cuero Blanco",
@@ -45421,7 +45421,7 @@
  },
  "falabella-146295502": {
   "nombre": "Zapatilla Mujer Court-Graffik Plataforma - Negro",
-  "precio": 69990,
+  "precio": 55990,
   "avisado": null
  },
  "falabella-80722072": {
@@ -56011,8 +56011,8 @@
  },
  "falabella-156199833": {
   "nombre": "Blazer Un Botón Mujer Azul",
-  "precio": 41990,
-  "avisado": null
+  "precio": 21990,
+  "avisado": 21990
  },
  "falabella-155893018": {
   "nombre": "Blazer Mujer",
@@ -56961,7 +56961,7 @@
  },
  "falabella-139043567": {
   "nombre": "Silla Serena de Tela Acolchada Giratoria Ergonómica Silla de Escritorio Oficina",
-  "precio": 59990,
+  "precio": 66990,
   "avisado": null
  },
  "falabella-142001324": {
@@ -64241,7 +64241,7 @@
  },
  "falabella-161274670": {
   "nombre": "Paleta de sombras Sweet Dreams Babydoll de r.e.m. beauty",
-  "precio": 83674,
+  "precio": 81260,
   "avisado": null
  },
  "falabella-151854321": {
@@ -73401,7 +73401,7 @@
  },
  "falabella-150532261": {
   "nombre": "Escritorio Altura Ajustable Eléctrico 120cm Puerto USB Sistema Anticolisión",
-  "precio": 119990,
+  "precio": 129990,
   "avisado": null
  },
  "falabella-110046646": {
@@ -81077,6 +81077,16 @@
  "falabella-151057184": {
   "nombre": "Ventilador Digital Liviano Mesa Escritorio Gancho Recargable 18.5 Cm 50 Negro Blanco Plástico 7",
   "precio": 9990,
+  "avisado": null
+ },
+ "falabella-153042371": {
+  "nombre": "Collar Letra V",
+  "precio": 117800,
+  "avisado": null
+ },
+ "falabella-153042360": {
+  "nombre": "Collar Letra R",
+  "precio": 117800,
   "avisado": null
  }
 }
