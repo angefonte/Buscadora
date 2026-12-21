@@ -10136,8 +10136,8 @@
  },
  "falabella-155894142": {
   "nombre": "Casaca Mezclilla Manga Larga Lyocell Azul Mujer",
-  "precio": 36990,
-  "avisado": null
+  "precio": 21990,
+  "avisado": 21990
  },
  "falabella-148969997": {
   "nombre": "Chaqueta Mujer Ecocuero Olimpus",
@@ -12111,7 +12111,7 @@
  },
  "falabella-80776416": {
   "nombre": "Club Ii Era Platform Lu Zapatilla Urbana Mujer Cuero Burdeo",
-  "precio": 41990,
+  "precio": 69990,
   "avisado": null
  },
  "falabella-80524367": {
@@ -22855,7 +22855,7 @@
   "avisado": null
  },
  "falabella-147568604": {
-  "nombre": "Espejo Decorativo Forma Redonda 13x38 cm",
+  "nombre": "Espejo Decorativo Forma 13x38 cm",
   "precio": 29990,
   "avisado": null
  },
@@ -27281,7 +27281,7 @@
  },
  "falabella-7315167": {
   "nombre": "Crema de Día Anti-Pigment Facial FPS30 50ml",
-  "precio": 42690,
+  "precio": 26590,
   "avisado": null
  },
  "falabella-80647398": {
@@ -33476,7 +33476,7 @@
  },
  "falabella-158793700": {
   "nombre": "Multiestilizador y secador Airwrap Co-anda2x HS09",
-  "precio": 889990,
+  "precio": 1218990,
   "avisado": null
  },
  "falabella-17225150": {
@@ -33950,7 +33950,7 @@
   "avisado": null
  },
  "falabella-144020922": {
-  "nombre": "Secador De Pelo 1 Unidad SG-3031",
+  "nombre": "Secador De Pelo Sg-3031 Color Púrpura",
   "precio": 29990,
   "avisado": null
  },
@@ -36440,7 +36440,7 @@
   "avisado": null
  },
  "falabella-144020481": {
-  "nombre": "Secador De Pelo Sg-3043 1 Unidad",
+  "nombre": "Secador De Pelo Sg-3043 Color Café",
   "precio": 33990,
   "avisado": null
  },
@@ -50156,7 +50156,7 @@
  },
  "falabella-142966092": {
   "nombre": "Zapatillas Trail Running Mujer Nitrel V6 Ngr",
-  "precio": 49990,
+  "precio": 59990,
   "avisado": null
  },
  "falabella-50277329": {
@@ -59776,7 +59776,7 @@
  },
  "falabella-50182592": {
   "nombre": "Set De Crema Facial Antiedad Día Y Noche Pro Jalea Real + Péptidos 2 Unidades",
-  "precio": 7990,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-50384495": {
@@ -61640,7 +61640,7 @@
   "avisado": null
  },
  "falabella-80792134": {
-  "nombre": "Chaqueta Mujer",
+  "nombre": "Chaqueta Ines Arena Mujer",
   "precio": 64900,
   "avisado": null
  },
@@ -72061,7 +72061,7 @@
  },
  "falabella-16720108": {
   "nombre": "Torre De Sonido Xboom RNC9 1800W",
-  "precio": 289990,
+  "precio": 249990,
   "avisado": null
  },
  "falabella-151423056": {
@@ -75126,7 +75126,7 @@
  },
  "falabella-80048975": {
   "nombre": "Crema Hidratante Minéral 89 Matte Sorbet Hidrante 50 Ml",
-  "precio": 30990,
+  "precio": 28690,
   "avisado": null
  },
  "falabella-4048491": {
@@ -80907,6 +80907,66 @@
  "falabella-145088569": {
   "nombre": "Aros Gato con Perla en Plata 925",
   "precio": 28990,
+  "avisado": null
+ },
+ "falabella-156199167": {
+  "nombre": "Blazer un Botón con Bolsillo Solapa Café Mujer",
+  "precio": 26990,
+  "avisado": null
+ },
+ "falabella-150143690": {
+  "nombre": "Bolso Mujer",
+  "precio": 38990,
+  "avisado": null
+ },
+ "falabella-150143338": {
+  "nombre": "Bolso Mujer",
+  "precio": 36990,
+  "avisado": null
+ },
+ "falabella-155274064": {
+  "nombre": "Bolso Mujer",
+  "precio": 83990,
+  "avisado": null
+ },
+ "falabella-147031494": {
+  "nombre": "Mochila Mujer Mediana Cuero PU",
+  "precio": 30990,
+  "avisado": null
+ },
+ "falabella-113654846": {
+  "nombre": "Aros Unisex Adulto Plata Fina 925",
+  "precio": 19710,
+  "avisado": null
+ },
+ "falabella-153042336": {
+  "nombre": "Collar Letra J",
+  "precio": 117800,
+  "avisado": null
+ },
+ "falabella-153042330": {
+  "nombre": "Collar Letra G",
+  "precio": 117800,
+  "avisado": null
+ },
+ "falabella-153042366": {
+  "nombre": "Collar Letra U",
+  "precio": 117800,
+  "avisado": null
+ },
+ "falabella-153042342": {
+  "nombre": "Collar Letra K",
+  "precio": 117800,
+  "avisado": null
+ },
+ "falabella-15623786": {
+  "nombre": "Crema Líquida Caracol 160 Ml",
+  "precio": 2490,
+  "avisado": null
+ },
+ "falabella-150053840": {
+  "nombre": "Cepillo Secador 1 Multihead Styler - Fw",
+  "precio": 67990,
   "avisado": null
  }
 }
