@@ -34446,7 +34446,7 @@
  },
  "falabella-159054200": {
   "nombre": "Zapatillas urbanas Club 5V5",
-  "precio": 89990,
+  "precio": 94990,
   "avisado": null
  },
  "falabella-17614301": {
@@ -70866,12 +70866,12 @@
  },
  "falabella-160467528": {
   "nombre": "Máscara de pestañas Maneater Marrón",
-  "precio": 81448,
+  "precio": 66693,
   "avisado": null
  },
  "falabella-160467532": {
   "nombre": "Máscara de pestañas Tartelette Tubing Magenta",
-  "precio": 79722,
+  "precio": 64652,
   "avisado": null
  },
  "falabella-160467548": {
@@ -76991,7 +76991,7 @@
  },
  "falabella-156818996": {
   "nombre": "Blazer Manga 3/4 Ajustado con Solapas Negro Mujer",
-  "precio": 42990,
+  "precio": 37790,
   "avisado": null
  },
  "falabella-80904290": {
@@ -80538,5 +80538,25 @@
   "nombre": "Audífonos Antiruido Para Niños Autismo Protector Auditivo",
   "precio": 9590,
   "avisado": 9590
+ },
+ "falabella-116577226": {
+  "nombre": "Cartera Tempo azul",
+  "precio": 29990,
+  "avisado": null
+ },
+ "falabella-883980242": {
+  "nombre": "Cartera Cross Body Mujer",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-17730214": {
+  "nombre": "Cartera Mujer",
+  "precio": 49900,
+  "avisado": null
+ },
+ "falabella-125420338": {
+  "nombre": "Aros Redondos Circon Lunar Plateado",
+  "precio": 14990,
+  "avisado": null
  }
 }
