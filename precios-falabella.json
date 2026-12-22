@@ -9861,7 +9861,7 @@
  },
  "falabella-883853092": {
   "nombre": "Chaqueta Mujer",
-  "precio": 39990,
+  "precio": 27990,
   "avisado": null
  },
  "falabella-883851619": {
@@ -11391,7 +11391,7 @@
  },
  "falabella-157906245": {
   "nombre": "Zapatillas Mujer Fashion Fit 2.0 Moonlight Glow",
-  "precio": 37990,
+  "precio": 40990,
   "avisado": null
  },
  "falabella-80063153": {
@@ -11681,7 +11681,7 @@
  },
  "falabella-80836392": {
   "nombre": "Bobs Squad 4 Zapatilla Urbana Mujer Negro",
-  "precio": 38990,
+  "precio": 44990,
   "avisado": null
  },
  "falabella-80772352": {
@@ -11851,7 +11851,7 @@
  },
  "falabella-157914569": {
   "nombre": "Zapatillas Mujer UNO Stand On Air",
-  "precio": 41990,
+  "precio": 44990,
   "avisado": null
  },
  "falabella-80619189": {
@@ -21120,7 +21120,7 @@
   "avisado": null
  },
  "falabella-158283054": {
-  "nombre": "COLLAR RÍGIDO LÁGRIMAS ORO",
+  "nombre": "COLLAR RÍGIDO LÁGRIMAS DORADO",
   "precio": 19990,
   "avisado": null
  },
@@ -31336,7 +31336,7 @@
  },
  "falabella-150027184": {
   "nombre": "Escritorio Biblioteca Con Estanteria 120x162cm Cajón Gabinete Oficina",
-  "precio": 59990,
+  "precio": 64990,
   "avisado": null
  },
  "falabella-148774119": {
@@ -35246,7 +35246,7 @@
  },
  "falabella-157739993": {
   "nombre": "Zapatillas Mujer D'lites Biggest Fan",
-  "precio": 44990,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-883642611": {
@@ -37691,7 +37691,7 @@
  },
  "falabella-80864540": {
   "nombre": "Parlante ULT Tower Max",
-  "precio": 1299990,
+  "precio": 999990,
   "avisado": null
  },
  "falabella-152718549": {
@@ -41911,7 +41911,7 @@
  },
  "falabella-157796366": {
   "nombre": "Zapatillas Mujer Slip-Ins Billion 2",
-  "precio": 40990,
+  "precio": 43990,
   "avisado": null
  },
  "falabella-157906488": {
@@ -54251,7 +54251,7 @@
  },
  "falabella-80836142": {
   "nombre": "BKW Go Run Now Zapatilla Urbana Mujer Negro",
-  "precio": 32990,
+  "precio": 37990,
   "avisado": null
  },
  "falabella-80812187": {
@@ -63911,7 +63911,7 @@
  },
  "falabella-157905834": {
   "nombre": "Zapatillas Mujer D'lites Splendid Journey",
-  "precio": 44990,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-80791062": {
@@ -77376,7 +77376,7 @@
  },
  "falabella-80836395": {
   "nombre": "Summits Plus Zapatilla Urbana Mujer Rosado",
-  "precio": 32990,
+  "precio": 37990,
   "avisado": null
  },
  "falabella-159223147": {
@@ -81287,6 +81287,31 @@
  "falabella-157056693": {
   "nombre": "COLLAR ALEACIÓN PERLAS 12MM",
   "precio": 25990,
+  "avisado": null
+ },
+ "falabella-153042528": {
+  "nombre": "Collar de cordón Moka",
+  "precio": 82100,
+  "avisado": null
+ },
+ "falabella-133935305": {
+  "nombre": "Collar Irregular Negro y Plateado",
+  "precio": 28990,
+  "avisado": null
+ },
+ "falabella-137090202": {
+  "nombre": "Collar Mujer",
+  "precio": 21000,
+  "avisado": null
+ },
+ "falabella-153042344": {
+  "nombre": "Collar Letra L",
+  "precio": 117800,
+  "avisado": null
+ },
+ "falabella-113029875": {
+  "nombre": "Collar Mujer",
+  "precio": 38500,
   "avisado": null
  }
 }
