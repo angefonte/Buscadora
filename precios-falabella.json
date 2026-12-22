@@ -30791,7 +30791,7 @@
  },
  "falabella-139021808": {
   "nombre": "Velador 2 Cajón(es) Roma 43.5x71x36 cm Freijo",
-  "precio": 59990,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-143995536": {
@@ -30861,7 +30861,7 @@
  },
  "falabella-115696722": {
   "nombre": "Velador España 45x60x31 cm Café",
-  "precio": 27990,
+  "precio": 24790,
   "avisado": null
  },
  "falabella-144405534": {
@@ -31526,7 +31526,7 @@
  },
  "falabella-117733493": {
   "nombre": "Escritorio en L Esquinero Palermo Blanco 151.5x80x115 cm",
-  "precio": 104990,
+  "precio": 91690,
   "avisado": null
  },
  "falabella-146328680": {
@@ -31681,7 +31681,7 @@
  },
  "falabella-117733824": {
   "nombre": "Escritorio Milán 115x80x45 cm Blanco Olmo",
-  "precio": 84990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-149353541": {
@@ -31821,12 +31821,12 @@
  },
  "falabella-144997653": {
   "nombre": "Escritorio en L Esquinero Blanco 115.5x75x120 cm",
-  "precio": 84990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-117733746": {
   "nombre": "Escritorio en L Esquinero Milán Blanco 115x80x45 cm",
-  "precio": 84990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-prod93034503": {
@@ -32356,7 +32356,7 @@
  },
  "falabella-129643161": {
   "nombre": "Ventilador Lámpara LED",
-  "precio": 26990,
+  "precio": 28490,
   "avisado": null
  },
  "falabella-139318824": {
@@ -32396,7 +32396,7 @@
  },
  "falabella-110010098": {
   "nombre": "Ventilador Box 12\" Piso Inox",
-  "precio": 48990,
+  "precio": 40290,
   "avisado": null
  },
  "falabella-110009313": {
@@ -32426,7 +32426,7 @@
  },
  "falabella-147236921": {
   "nombre": "Ventilador Sobremesa Blanco",
-  "precio": 59990,
+  "precio": 54990,
   "avisado": null
  },
  "falabella-123032312": {
@@ -49276,12 +49276,12 @@
  },
  "falabella-110469561": {
   "nombre": "Velador 2 Cajón(es) Charles 31x70x49 cm Café",
-  "precio": 129990,
+  "precio": 109990,
   "avisado": null
  },
  "falabella-113215050": {
   "nombre": "Velador 3 Cajón(es) Dolce 49x64.7x47 cm Café",
-  "precio": 129990,
+  "precio": 109990,
   "avisado": null
  },
  "falabella-146410480": {
@@ -49291,7 +49291,7 @@
  },
  "falabella-110243227": {
   "nombre": "Velador 1 Cajón(es) Ferrara 32x62x41 cm Nogal",
-  "precio": 69990,
+  "precio": 58390,
   "avisado": null
  },
  "falabella-110560685": {
@@ -49396,7 +49396,7 @@
  },
  "falabella-112823694": {
   "nombre": "Velador 2 Cajón(es) Anna 49x70x37 cm Marron",
-  "precio": 129990,
+  "precio": 109990,
   "avisado": null
  },
  "falabella-146416581": {
@@ -53691,7 +53691,7 @@
  },
  "falabella-110270980": {
   "nombre": "Velador 3 Cajón(es) BRERA 52x72x41 cm Café",
-  "precio": 229990,
+  "precio": 219990,
   "avisado": null
  },
  "falabella-145241232": {
@@ -78816,7 +78816,7 @@
  },
  "falabella-156775071": {
   "nombre": "Sérum Facial Intensivo Anti-Oleosidad Chronos 30 ml",
-  "precio": 20890,
+  "precio": 19290,
   "avisado": null
  },
  "falabella-884018814": {
@@ -79866,7 +79866,7 @@
  },
  "falabella-110004672": {
   "nombre": "Secador de Pelo 2200 W SG-3035",
-  "precio": 20990,
+  "precio": 18990,
   "avisado": null
  },
  "falabella-110004705": {
@@ -81393,5 +81393,15 @@
   "nombre": "Secador de Zapatos Seca Calienta y Esteriliza",
   "precio": 23990,
   "avisado": null
+ },
+ "falabella-157054349": {
+  "nombre": "COLLAR ALEACIÓN PERLAS 3MM",
+  "precio": 23990,
+  "avisado": null
+ },
+ "falabella-160728892": {
+  "nombre": "Audífonos Inalámbricos Go",
+  "precio": 14990,
+  "avisado": 14990
  }
 }
