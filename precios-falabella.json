@@ -19581,7 +19581,7 @@
  },
  "falabella-157533602": {
   "nombre": "Aros Mujer",
-  "precio": 6990,
+  "precio": 4890,
   "avisado": null
  },
  "falabella-116868595": {
@@ -19646,7 +19646,7 @@
  },
  "falabella-157533139": {
   "nombre": "Aros Medianos Aero Dorado",
-  "precio": 5990,
+  "precio": 4190,
   "avisado": null
  },
  "falabella-50413824": {
@@ -21191,7 +21191,7 @@
  },
  "falabella-157306001": {
   "nombre": "Collar Mujer",
-  "precio": 8990,
+  "precio": 6290,
   "avisado": null
  },
  "falabella-153042317": {
@@ -22885,7 +22885,7 @@
   "avisado": null
  },
  "falabella-146505442": {
-  "nombre": "Espejo Decorativo Forma Rectangular 55x75 cm Blanco Asti",
+  "nombre": "Espejo Decorativo Forma 55x75 cm Blanco Asti",
   "precio": 14990,
   "avisado": null
  },
@@ -27181,7 +27181,7 @@
  },
  "falabella-159154147": {
   "nombre": "Paleta compacta Make Up Stories - 003 Matt Attitude de - Sombra de ojos de 13 ml",
-  "precio": 44990,
+  "precio": 43990,
   "avisado": null
  },
  "falabella-80738402": {
@@ -27856,7 +27856,7 @@
  },
  "falabella-15695937": {
   "nombre": "Crema Corporal Antiestrías Hidrante 250 Ml",
-  "precio": 16890,
+  "precio": 18190,
   "avisado": null
  },
  "falabella-144033791": {
@@ -34791,7 +34791,7 @@
  },
  "falabella-50205541": {
   "nombre": "Hyaluron Activ B3 Serum 30Ml Fep",
-  "precio": 45990,
+  "precio": 34490,
   "avisado": null
  },
  "falabella-151483158": {
@@ -41796,7 +41796,7 @@
  },
  "falabella-157533270": {
   "nombre": "Aros Mujer",
-  "precio": 16990,
+  "precio": 11890,
   "avisado": null
  },
  "falabella-157533721": {
@@ -45006,7 +45006,7 @@
  },
  "falabella-148446564": {
   "nombre": "Sérum facial Age Bright Clearing Serum",
-  "precio": 89990,
+  "precio": 102990,
   "avisado": null
  },
  "falabella-144267558": {
@@ -52191,7 +52191,7 @@
  },
  "falabella-157305597": {
   "nombre": "Collar Corto Grove Dorado",
-  "precio": 8990,
+  "precio": 6290,
   "avisado": null
  },
  "falabella-125208453": {
@@ -80351,7 +80351,7 @@
  },
  "falabella-157305995": {
   "nombre": "Set De Collar Bore Dorado",
-  "precio": 14990,
+  "precio": 10490,
   "avisado": null
  },
  "falabella-158808944": {
@@ -80526,7 +80526,7 @@
  },
  "falabella-140824254": {
   "nombre": "Audífonos Bluetooth Auriculares Inalambrico Gancho Recargable Gamer Manos Libres Y Cable Negros",
-  "precio": 11990,
+  "precio": 12990,
   "avisado": null
  },
  "falabella-146672952": {
@@ -81403,5 +81403,70 @@
   "nombre": "Audífonos Inalámbricos Go",
   "precio": 14990,
   "avisado": 14990
+ },
+ "falabella-152331525": {
+  "nombre": "Perfume Divine Elixir Mujer EDP 100ml",
+  "precio": 182990,
+  "avisado": null
+ },
+ "falabella-152331474": {
+  "nombre": "Perfume La Belle Paradise Garden Mujer EDP 100ml",
+  "precio": 165990,
+  "avisado": null
+ },
+ "falabella-152331523": {
+  "nombre": "Perfume Scandal Intense Mujer Edp 70ml",
+  "precio": 156990,
+  "avisado": null
+ },
+ "falabella-156376214": {
+  "nombre": "Zapatilla Mujer Hortensia Rosa",
+  "precio": 39990,
+  "avisado": null
+ },
+ "falabella-133418067": {
+  "nombre": "Cartera De Hombro De Playa Paradiso Negro",
+  "precio": 32990,
+  "avisado": null
+ },
+ "falabella-113103283": {
+  "nombre": "Collar Mujer",
+  "precio": 39300,
+  "avisado": null
+ },
+ "falabella-144783645": {
+  "nombre": "Collar Mujer Mostacillas",
+  "precio": 28990,
+  "avisado": null
+ },
+ "falabella-110110330": {
+  "nombre": "Lámpara Mesa Camila Gris 26x47 cm",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-148447133": {
+  "nombre": "Sérum facial Niacinamide 10% + TXA 4% Serum",
+  "precio": 9999998,
+  "avisado": null
+ },
+ "falabella-161169607": {
+  "nombre": "Retinol Boosting Serum Sérum Facial 30 ml",
+  "precio": 30990,
+  "avisado": null
+ },
+ "falabella-113509225": {
+  "nombre": "Audifonos Deportivos Inalambricos Bluetooth Microfono",
+  "precio": 13990,
+  "avisado": null
+ },
+ "falabella-150852665": {
+  "nombre": "Audífonos True Wireless TW16E",
+  "precio": 17900,
+  "avisado": null
+ },
+ "falabella-140890328": {
+  "nombre": "Audífonos Deportivo Inalambrico TWS ENC IPX TS19 Negro",
+  "precio": 29990,
+  "avisado": null
  }
 }
