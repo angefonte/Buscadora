@@ -27441,7 +27441,7 @@
  },
  "falabella-132930188": {
   "nombre": "Crema Facial Antiarrugas 100 GR",
-  "precio": 4690,
+  "precio": 3150,
   "avisado": null
  },
  "falabella-150767470": {
@@ -27746,12 +27746,12 @@
  },
  "falabella-132930508": {
   "nombre": "Porcelana Crema Gel Facial 50Gr",
-  "precio": 17090,
+  "precio": 11540,
   "avisado": null
  },
  "falabella-132930416": {
   "nombre": "Crema Facial Aclaradora 200 GR",
-  "precio": 7390,
+  "precio": 5390,
   "avisado": null
  },
  "falabella-132930434": {
@@ -27761,17 +27761,17 @@
  },
  "falabella-132930186": {
   "nombre": "Crema Facial Aclaradora 100 GR",
-  "precio": 4690,
+  "precio": 3150,
   "avisado": null
  },
  "falabella-132930230": {
   "nombre": "Crema Facial Antiarrugas 200 GR",
-  "precio": 7390,
+  "precio": 5390,
   "avisado": null
  },
  "falabella-132930402": {
   "nombre": "Crema Facial Humectante 100 GR",
-  "precio": 4590,
+  "precio": 3000,
   "avisado": null
  },
  "falabella-113406071": {
@@ -44396,7 +44396,7 @@
  },
  "falabella-142636705": {
   "nombre": "Pack Gold Lift Crema Dia+Noche+Serum",
-  "precio": 50390,
+  "precio": 34650,
   "avisado": null
  },
  "falabella-150934941": {
@@ -49551,7 +49551,7 @@
  },
  "falabella-136086851": {
   "nombre": "Ventilador Purificador Circular Eolia 35 W con Filtro HEPA y Plasma",
-  "precio": 89990,
+  "precio": 74990,
   "avisado": null
  },
  "falabella-148287119": {
@@ -61721,7 +61721,7 @@
  },
  "falabella-132930386": {
   "nombre": "Gold Lift Crema Noche 50 G",
-  "precio": 17990,
+  "precio": 12500,
   "avisado": null
  },
  "falabella-133346967": {
@@ -64241,7 +64241,7 @@
  },
  "falabella-161274670": {
   "nombre": "Paleta de sombras Sweet Dreams Babydoll de r.e.m. beauty",
-  "precio": 81260,
+  "precio": 82064,
   "avisado": null
  },
  "falabella-151854321": {
@@ -74801,7 +74801,7 @@
  },
  "falabella-161402251": {
   "nombre": "Paleta de sombras de ojos Cool Taupe",
-  "precio": 190363,
+  "precio": 186324,
   "avisado": null
  },
  "falabella-144550009": {
@@ -81482,6 +81482,41 @@
  "falabella-153408750": {
   "nombre": "Serum de pestañas tratamiento fortalecedor PULUK Toxtox Lash Treatment",
   "precio": 12990,
+  "avisado": null
+ },
+ "falabella-154731843": {
+  "nombre": "Chaqueta Mujer TR Fucsia",
+  "precio": 31490,
+  "avisado": null
+ },
+ "falabella-151407600": {
+  "nombre": "Collar Autismo Sensorial Diseños Tdah",
+  "precio": 3990,
+  "avisado": null
+ },
+ "falabella-151407678": {
+  "nombre": "Collar Autismo Sensorial Diseño Dona Tdah",
+  "precio": 3990,
+  "avisado": null
+ },
+ "falabella-151407658": {
+  "nombre": "Collar Autismo Sensorial Diseño Dinosaurio Tdah",
+  "precio": 3990,
+  "avisado": null
+ },
+ "falabella-151407733": {
+  "nombre": "Collar Autismo Sensorial Diseño Bloque Verde Tdah",
+  "precio": 3990,
+  "avisado": null
+ },
+ "falabella-151407742": {
+  "nombre": "Collar Autismo Sensorial Diseño Bloque Colores Tdah",
+  "precio": 3990,
+  "avisado": null
+ },
+ "falabella-153042544": {
+  "nombre": "Collar Rodocrosita Stella",
+  "precio": 201300,
   "avisado": null
  }
 }
