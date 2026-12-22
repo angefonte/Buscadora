@@ -16726,7 +16726,7 @@
  },
  "falabella-156644553": {
   "nombre": "Bolso Mujer Belly Bag Café",
-  "precio": 24990,
+  "precio": 20990,
   "avisado": null
  },
  "falabella-124151725": {
@@ -16756,7 +16756,7 @@
  },
  "falabella-156644486": {
   "nombre": "Bolso Mujer Liam Bag Verde",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-147086730": {
@@ -16796,7 +16796,7 @@
  },
  "falabella-147961451": {
   "nombre": "Bolso Mujer Isla Negro",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-154566858": {
@@ -16821,7 +16821,7 @@
  },
  "falabella-156644555": {
   "nombre": "Bolso Mujer Liam Bag Café",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-883921136": {
@@ -16846,7 +16846,7 @@
  },
  "falabella-147961453": {
   "nombre": "Bolso Mujer Isla Crudo",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-153134296": {
@@ -21991,7 +21991,7 @@
  },
  "falabella-153809752": {
   "nombre": "Pieza De Lámpara Colgante De Hierro Forjado Con Jaula Tejida E27",
-  "precio": 26990,
+  "precio": 27990,
   "avisado": null
  },
  "falabella-110106727": {
@@ -27206,7 +27206,7 @@
  },
  "falabella-7115070": {
   "nombre": "Crema Anti-Edad Liftactiv Collagen Specialist 50 ml",
-  "precio": 39690,
+  "precio": 39090,
   "avisado": null
  },
  "falabella-8493553": {
@@ -27221,12 +27221,12 @@
  },
  "falabella-10099204": {
   "nombre": "Crema Antiedad Age Reverse Night Isdinceutics 50 gr",
-  "precio": 39590,
+  "precio": 45690,
   "avisado": null
  },
  "falabella-7390468": {
   "nombre": "Crema Facial Age Reverse Day 50 Ml",
-  "precio": 44990,
+  "precio": 38990,
   "avisado": null
  },
  "falabella-149931325": {
@@ -28186,7 +28186,7 @@
  },
  "falabella-50386965": {
   "nombre": "Sérum Anti Manchas Mela B3 30 Ml",
-  "precio": 38690,
+  "precio": 36390,
   "avisado": null
  },
  "falabella-140444486": {
@@ -28286,7 +28286,7 @@
  },
  "falabella-8751330": {
   "nombre": "Serum Retinol B3 30 Ml",
-  "precio": 35590,
+  "precio": 36090,
   "avisado": null
  },
  "falabella-131019332": {
@@ -30546,7 +30546,7 @@
  },
  "falabella-139403600": {
   "nombre": "Velador Diego Natural Amoblé",
-  "precio": 149900,
+  "precio": 149990,
   "avisado": null
  },
  "falabella-125399682": {
@@ -31811,7 +31811,7 @@
  },
  "falabella-113598061": {
   "nombre": "Escritorio en L Esquinero 116.6x73.6x100 cm",
-  "precio": 83990,
+  "precio": 104990,
   "avisado": null
  },
  "falabella-145833359": {
@@ -33551,7 +33551,7 @@
  },
  "falabella-153861402": {
   "nombre": "Secador de pelo Multistyler T-Care Aero 5 en 1",
-  "precio": 79990,
+  "precio": 89990,
   "avisado": null
  },
  "falabella-14630376": {
@@ -46881,7 +46881,7 @@
  },
  "falabella-156644289": {
   "nombre": "Bolso Mujer Isla Café",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-146442198": {
@@ -50171,7 +50171,7 @@
  },
  "falabella-146470463": {
   "nombre": "Mochila Mujer Mich Negro",
-  "precio": 9990,
+  "precio": 16790,
   "avisado": null
  },
  "falabella-142111853": {
@@ -62041,7 +62041,7 @@
  },
  "falabella-156644488": {
   "nombre": "Bolso Mujer Suede Bag Beige",
-  "precio": 24990,
+  "precio": 20990,
   "avisado": null
  },
  "falabella-110720877": {
@@ -81262,6 +81262,31 @@
  "falabella-153042322": {
   "nombre": "Collar Letra C",
   "precio": 117800,
+  "avisado": null
+ },
+ "falabella-80814741": {
+  "nombre": "Jeans Camo Pinzas Mujer x Paula Fernández",
+  "precio": 42990,
+  "avisado": null
+ },
+ "falabella-119774204": {
+  "nombre": "Collar Raíces bañado en oro",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-153042346": {
+  "nombre": "Collar Letra M",
+  "precio": 117800,
+  "avisado": null
+ },
+ "falabella-129943821": {
+  "nombre": "Collar De Hombre En Acero Jorge",
+  "precio": 10490,
+  "avisado": null
+ },
+ "falabella-157056693": {
+  "nombre": "COLLAR ALEACIÓN PERLAS 12MM",
+  "precio": 25990,
   "avisado": null
  }
 }
