@@ -34621,7 +34621,7 @@
  },
  "falabella-113103454": {
   "nombre": "Collar Mujer",
-  "precio": 29900,
+  "precio": 30900,
   "avisado": null
  },
  "falabella-158283074": {
@@ -45980,7 +45980,7 @@
   "avisado": null
  },
  "falabella-158979464": {
-  "nombre": "Blazer Asimétrico Mujer Negro Corte Sastre Velka",
+  "nombre": "Blazer Asimétrico Velka Corte Sastre Mujer",
   "precio": 73990,
   "avisado": null
  },
@@ -51120,7 +51120,7 @@
   "avisado": null
  },
  "falabella-158879511": {
-  "nombre": "Blazer entallado negro florencia mujer corte sastre elegante",
+  "nombre": "Blazer Entallado Florencia Corte Sastre Elegante Mujer",
   "precio": 84990,
   "avisado": null
  },
@@ -81467,6 +81467,21 @@
  "falabella-140890328": {
   "nombre": "Audífonos Deportivo Inalambrico TWS ENC IPX TS19 Negro",
   "precio": 29990,
+  "avisado": null
+ },
+ "falabella-144872582": {
+  "nombre": "Collar Letra X",
+  "precio": 117800,
+  "avisado": null
+ },
+ "falabella-144783652": {
+  "nombre": "Collar Irregular Rosado y Dorado",
+  "precio": 28990,
+  "avisado": null
+ },
+ "falabella-153408750": {
+  "nombre": "Serum de pestañas tratamiento fortalecedor PULUK Toxtox Lash Treatment",
+  "precio": 12990,
   "avisado": null
  }
 }
