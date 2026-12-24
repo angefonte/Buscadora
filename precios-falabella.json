@@ -33431,7 +33431,7 @@
  },
  "falabella-153783018": {
   "nombre": "Gama Secador Eolic Travel Cx",
-  "precio": 8190,
+  "precio": 14990,
   "avisado": null
  },
  "falabella-140953055": {
@@ -44611,7 +44611,7 @@
  },
  "falabella-159559031": {
   "nombre": "Base de maquillaje y corrector en formato cushion (Skin Caviar Concealer Foundation Cushion)",
-  "precio": 199990,
+  "precio": 249990,
   "avisado": null
  },
  "falabella-15239685": {
@@ -52716,7 +52716,7 @@
  },
  "falabella-80713535": {
   "nombre": "Liftactiv Collagen 16 Serum Ojos 15 ml",
-  "precio": 33590,
+  "precio": 39990,
   "avisado": null
  },
  "falabella-144030453": {
@@ -64781,11 +64781,11 @@
  },
  "falabella-161314937": {
   "nombre": "Paleta de sombras de ojos LAURA GELLER NEW YORK 12 tonos",
-  "precio": 105692,
+  "precio": 120678,
   "avisado": null
  },
  "falabella-157322128": {
-  "nombre": "Escritorio Desk Para Oficina Moderno Minimalista Economico Negro",
+  "nombre": "100*100*40cm-Escritorio Desk Para Oficina Moderno Minimalista Economico Negro",
   "precio": 41390,
   "avisado": null
  },
@@ -73861,8 +73861,8 @@
  },
  "falabella-140891029": {
   "nombre": "Secador Escurridor para 8 mamaderas biberones Bebe Libre BPA",
-  "precio": 8990,
-  "avisado": null
+  "precio": 7990,
+  "avisado": 7990
  },
  "falabella-150101307": {
   "nombre": "Aeroliss™ — Alisador y Secador de pelo 2 en 1: seca y alisa en un solo paso",
@@ -79855,7 +79855,7 @@
   "avisado": null
  },
  "falabella-157328427": {
-  "nombre": "Escritorio Moderno de MDF para Oficina u Hogar Blanco",
+  "nombre": "120*45*107cm-Escritorio en L Gamer para oficina",
   "precio": 47890,
   "avisado": null
  },
@@ -82197,6 +82197,11 @@
  "falabella-6265057": {
   "nombre": "Velador Milán Derecho",
   "precio": 79990,
+  "avisado": null
+ },
+ "falabella-153807506": {
+  "nombre": "Sombra de Ojos Paleta Glam Pack 3 Paletas",
+  "precio": 20000,
   "avisado": null
  }
 }
