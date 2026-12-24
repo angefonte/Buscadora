@@ -13646,7 +13646,7 @@
  },
  "falabella-159600153": {
   "nombre": "Zapatillas SL 72 de running",
-  "precio": 116990,
+  "precio": 124990,
   "avisado": null
  },
  "falabella-159596862": {
@@ -29256,7 +29256,7 @@
  },
  "falabella-80550716": {
   "nombre": "Audífonos Bluetooth Evo 2Gen",
-  "precio": 19990,
+  "precio": 22990,
   "avisado": null
  },
  "falabella-149866808": {
@@ -29336,7 +29336,7 @@
  },
  "falabella-149156941": {
   "nombre": "Audífonos Inalámbricos Bluetooth Evo 2Gen",
-  "precio": 23990,
+  "precio": 19990,
   "avisado": 19990
  },
  "falabella-80526941": {
@@ -43426,7 +43426,7 @@
  },
  "falabella-80579825": {
   "nombre": "YSL Loveshine Plumping Lip Oil Gloss - Brillo Voluminizador e Hidratante 8H",
-  "precio": 49990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-140007883": {
@@ -44611,7 +44611,7 @@
  },
  "falabella-159559031": {
   "nombre": "Base de maquillaje y corrector en formato cushion (Skin Caviar Concealer Foundation Cushion)",
-  "precio": 249990,
+  "precio": 199990,
   "avisado": null
  },
  "falabella-15239685": {
@@ -52246,7 +52246,7 @@
  },
  "falabella-142368316": {
   "nombre": "Lámpara de mesa moderno lámpara cabecera lámpara de escritorio blanco",
-  "precio": 39990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-160326045": {
@@ -82352,6 +82352,11 @@
  "falabella-17387879": {
   "nombre": "Audífonos Inalámbricos con Cancelación de Ruido TAH6509",
   "precio": 49990,
+  "avisado": null
+ },
+ "falabella-130689135": {
+  "nombre": "Parlante Extrem-bass blue , TWS, Bluetooth, FM, Slot USB/TF",
+  "precio": 12990,
   "avisado": null
  }
 }
