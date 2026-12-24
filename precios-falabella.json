@@ -10716,7 +10716,7 @@
  },
  "falabella-156213671": {
   "nombre": "Blazer Mujer",
-  "precio": 52490,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-142282909": {
@@ -10826,7 +10826,7 @@
  },
  "falabella-155090564": {
   "nombre": "Blazer Mujer Cuello Clásico",
-  "precio": 48740,
+  "precio": 38990,
   "avisado": null
  },
  "falabella-155090836": {
@@ -10866,7 +10866,7 @@
  },
  "falabella-156827126": {
   "nombre": "Blazer Mujer Negro",
-  "precio": 52490,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-154944252": {
@@ -13646,7 +13646,7 @@
  },
  "falabella-159600153": {
   "nombre": "Zapatillas SL 72 de running",
-  "precio": 116990,
+  "precio": 124990,
   "avisado": null
  },
  "falabella-159596862": {
@@ -16691,7 +16691,7 @@
  },
  "falabella-153173583": {
   "nombre": "Bolso Mujer Soul Negro",
-  "precio": 24990,
+  "precio": 20990,
   "avisado": null
  },
  "falabella-153134342": {
@@ -16726,7 +16726,7 @@
  },
  "falabella-156644553": {
   "nombre": "Bolso Mujer Belly Bag Café",
-  "precio": 24990,
+  "precio": 20990,
   "avisado": null
  },
  "falabella-124151725": {
@@ -16756,7 +16756,7 @@
  },
  "falabella-156644486": {
   "nombre": "Bolso Mujer Liam Bag Verde",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-147086730": {
@@ -16796,7 +16796,7 @@
  },
  "falabella-147961451": {
   "nombre": "Bolso Mujer Isla Negro",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-154566858": {
@@ -16821,7 +16821,7 @@
  },
  "falabella-156644555": {
   "nombre": "Bolso Mujer Liam Bag Café",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-883921136": {
@@ -16846,7 +16846,7 @@
  },
  "falabella-147961453": {
   "nombre": "Bolso Mujer Isla Crudo",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-153134296": {
@@ -31671,7 +31671,7 @@
  },
  "falabella-159194402": {
   "nombre": "Escritorio 120 x 60 cm Con Estructura Metálica Reforzada",
-  "precio": 59990,
+  "precio": 62990,
   "avisado": null
  },
  "falabella-151169108": {
@@ -46881,7 +46881,7 @@
  },
  "falabella-156644289": {
   "nombre": "Bolso Mujer Isla Café",
-  "precio": 24990,
+  "precio": 17990,
   "avisado": null
  },
  "falabella-146442198": {
@@ -49216,7 +49216,7 @@
  },
  "falabella-121802435": {
   "nombre": "Parlante Portatil Bluetooth Tune Up Azul",
-  "precio": 8990,
+  "precio": 9990,
   "avisado": null
  },
  "falabella-139571344": {
@@ -50171,7 +50171,7 @@
  },
  "falabella-146470463": {
   "nombre": "Mochila Mujer Mich Negro",
-  "precio": 9990,
+  "precio": 16790,
   "avisado": null
  },
  "falabella-142111853": {
@@ -54136,7 +54136,7 @@
  },
  "falabella-156827106": {
   "nombre": "Blazer Mujer Verde",
-  "precio": 52490,
+  "precio": 48990,
   "avisado": null
  },
  "falabella-80878832": {
@@ -66556,7 +66556,7 @@
  },
  "falabella-155091003": {
   "nombre": "Blazer Mujer",
-  "precio": 48740,
+  "precio": 38990,
   "avisado": null
  },
  "falabella-157166871": {
@@ -82217,6 +82217,21 @@
  "falabella-131889669": {
   "nombre": "Parlante portátil bluetooth 2\" x2 10w rms Gboom",
   "precio": 14990,
+  "avisado": null
+ },
+ "falabella-80690727": {
+  "nombre": "Blazer Mujer",
+  "precio": 139900,
+  "avisado": null
+ },
+ "falabella-80805138": {
+  "nombre": "Blazer Mujer",
+  "precio": 119900,
+  "avisado": null
+ },
+ "falabella-121749455": {
+  "nombre": "Set Collar Perlas Aros de Majorca",
+  "precio": 53990,
   "avisado": null
  }
 }
