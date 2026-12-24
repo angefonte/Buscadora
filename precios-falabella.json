@@ -21632,7 +21632,7 @@
  "falabella-153987843": {
   "nombre": "Luz LED magnética recargable 3 temperaturas control remoto sin perforar para escritorio armario",
   "precio": 7990,
-  "avisado": 7490
+  "avisado": null
  },
  "falabella-156588460": {
   "nombre": "Lámpara de pie LAUTERS, fresno/blanco",
@@ -44611,7 +44611,7 @@
  },
  "falabella-159559031": {
   "nombre": "Base de maquillaje y corrector en formato cushion (Skin Caviar Concealer Foundation Cushion)",
-  "precio": 249990,
+  "precio": 199990,
   "avisado": null
  },
  "falabella-15239685": {
@@ -64726,7 +64726,7 @@
  },
  "falabella-161295905": {
   "nombre": "Paleta de sombras para ojos 04 PEONY SKIN tono rosa",
-  "precio": 59895,
+  "precio": 55103,
   "avisado": null
  },
  "falabella-152688611": {
@@ -82127,6 +82127,41 @@
  "falabella-80532092": {
   "nombre": "Combo Parlante y Audífonos Bluetooth",
   "precio": 15990,
+  "avisado": null
+ },
+ "falabella-80860184": {
+  "nombre": "Initiator Zapatilla Urbana Mujer Cuero Negro",
+  "precio": 99990,
+  "avisado": null
+ },
+ "falabella-80680974": {
+  "nombre": "Court Vision Zapatilla Urbana Mujer Burdeo",
+  "precio": 51990,
+  "avisado": null
+ },
+ "falabella-80664647": {
+  "nombre": "Speedcat Cow Zapatilla Urbana Mujer Café Oscuro",
+  "precio": 89990,
+  "avisado": null
+ },
+ "falabella-150322673": {
+  "nombre": "Mochila para escuela y trabaja Backpack Unisex 8803",
+  "precio": 14990,
+  "avisado": null
+ },
+ "falabella-150233261": {
+  "nombre": "Lamparas Inalambricas De Mesa Recargables Lámpara Nocturna",
+  "precio": 11690,
+  "avisado": null
+ },
+ "falabella-80652593": {
+  "nombre": "Lipstick Coffeeshop - Labial Matte Cremoso",
+  "precio": 7990,
+  "avisado": null
+ },
+ "falabella-15491710": {
+  "nombre": "Labial Larga Duración Vice Lipstick Backtalk",
+  "precio": 22990,
   "avisado": null
  }
 }
