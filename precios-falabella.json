@@ -6676,7 +6676,7 @@
  },
  "falabella-142402492": {
   "nombre": "Audifonos Inalámbrico Tune 520BT Y Toumi Audífono Estuche",
-  "precio": 41990,
+  "precio": 40990,
   "avisado": null
  },
  "falabella-126681019": {
@@ -10226,7 +10226,7 @@
  },
  "falabella-155660223": {
   "nombre": "Chaqueta Mujer",
-  "precio": 48740,
+  "precio": 38990,
   "avisado": null
  },
  "falabella-152838275": {
@@ -10911,12 +10911,12 @@
  },
  "falabella-156039944": {
   "nombre": "Blazer Sin Solapa Mujer Amarillo",
-  "precio": 48740,
+  "precio": 38990,
   "avisado": null
  },
  "falabella-155090487": {
   "nombre": "Blazer Con Corte En La Cintura Mujer Azul",
-  "precio": 56240,
+  "precio": 44990,
   "avisado": null
  },
  "falabella-155892563": {
@@ -13646,7 +13646,7 @@
  },
  "falabella-159600153": {
   "nombre": "Zapatillas SL 72 de running",
-  "precio": 116990,
+  "precio": 124990,
   "avisado": null
  },
  "falabella-159596862": {
@@ -36466,7 +36466,7 @@
  },
  "falabella-155887490": {
   "nombre": "Blazer Liso Mujer Fucsia",
-  "precio": 38490,
+  "precio": 32990,
   "avisado": null
  },
  "falabella-156199218": {
@@ -43426,7 +43426,7 @@
  },
  "falabella-80579825": {
   "nombre": "YSL Loveshine Plumping Lip Oil Gloss - Brillo Voluminizador e Hidratante 8H",
-  "precio": 41990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-140007883": {
@@ -77366,7 +77366,7 @@
  },
  "falabella-160563713": {
   "nombre": "Blazer Manga 34 Mujer Arena",
-  "precio": 51990,
+  "precio": 41990,
   "avisado": null
  },
  "falabella-883918441": {
@@ -82247,6 +82247,26 @@
  "falabella-140163753": {
   "nombre": "Serum Antimanchas 30ml",
   "precio": 12790,
+  "avisado": null
+ },
+ "falabella-883740404": {
+  "nombre": "Cartera Tote Mujer",
+  "precio": 24990,
+  "avisado": null
+ },
+ "falabella-161911888": {
+  "nombre": "Paleta de Sombras de Ojos BPerfect 15 Tonos Mate y Brillo",
+  "precio": 85507,
+  "avisado": null
+ },
+ "falabella-161201296": {
+  "nombre": "Sérum Facial Celimax Vita-A Retinal - Cuidado Facial Nocturno",
+  "precio": 19980,
+  "avisado": null
+ },
+ "falabella-144017572": {
+  "nombre": "Pack Cuidado Facial Serums Retinol Hialuronico + UV Defender",
+  "precio": 48790,
   "avisado": null
  }
 }
