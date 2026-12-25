@@ -33955,7 +33955,7 @@
   "avisado": null
  },
  "falabella-144021892": {
-  "nombre": "Secador De Pelo Sg-3049c01 Color Fucsia",
+  "nombre": "Secador 1 Unidad SG-3049C01",
   "precio": 42990,
   "avisado": null
  },
@@ -36346,8 +36346,8 @@
  },
  "falabella-80665707": {
   "nombre": "Set Ojos Impactantes",
-  "precio": 34890,
-  "avisado": null
+  "precio": 17590,
+  "avisado": 17590
  },
  "falabella-148429932": {
   "nombre": "Pack Rimel Maxi Volumen 4 en 1 + Silicon Profesional Prosa",
@@ -44611,7 +44611,7 @@
  },
  "falabella-159559031": {
   "nombre": "Base de maquillaje y corrector en formato cushion (Skin Caviar Concealer Foundation Cushion)",
-  "precio": 199990,
+  "precio": 249990,
   "avisado": null
  },
  "falabella-15239685": {
@@ -50156,7 +50156,7 @@
  },
  "falabella-142966092": {
   "nombre": "Zapatillas Trail Running Mujer Nitrel V6 Ngr",
-  "precio": 59990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-50277329": {
@@ -82462,6 +82462,26 @@
  "falabella-155343433": {
   "nombre": "Sérum Salmon PDRN Peptide 50 ml Antiage",
   "precio": 23990,
+  "avisado": null
+ },
+ "falabella-150435967": {
+  "nombre": "Mochila Infantil Niña Balloon Muñeco Azul Claro",
+  "precio": 17790,
+  "avisado": null
+ },
+ "falabella-158072907": {
+  "nombre": "Mochila Unisex",
+  "precio": 21990,
+  "avisado": null
+ },
+ "falabella-128664043": {
+  "nombre": "Aros Argolla Mujer Plata Fina 925",
+  "precio": 51210,
+  "avisado": null
+ },
+ "falabella-140163757": {
+  "nombre": "Set Crema día 50ml + Mist 140ml",
+  "precio": 11990,
   "avisado": null
  }
 }
