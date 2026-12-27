@@ -23716,7 +23716,7 @@
  },
  "falabella-prod35539179": {
   "nombre": "Base Vegana Stay Naked Hydromaniac",
-  "precio": 33990,
+  "precio": 34490,
   "avisado": null
  },
  "falabella-143878751": {
@@ -25481,7 +25481,7 @@
  },
  "falabella-158594258": {
   "nombre": "All-In-One Máscara de Pestañas Volumen y Largo",
-  "precio": 30990,
+  "precio": 31990,
   "avisado": null
  },
  "falabella-80626702": {
@@ -29256,7 +29256,7 @@
  },
  "falabella-80550716": {
   "nombre": "Audífonos Bluetooth Evo 2Gen",
-  "precio": 19990,
+  "precio": 22990,
   "avisado": null
  },
  "falabella-149866808": {
@@ -34416,7 +34416,7 @@
  },
  "falabella-156320763": {
   "nombre": "Zapatillas Running Mujer Dynasoft Nitrel V6",
-  "precio": 69990,
+  "precio": 49990,
   "avisado": null
  },
  "falabella-157894421": {
@@ -53586,7 +53586,7 @@
  },
  "falabella-130368814": {
   "nombre": "Parlante portatil bluetooth AWSJ215",
-  "precio": 29990,
+  "precio": 18990,
   "avisado": null
  },
  "falabella-139610331": {
@@ -56536,7 +56536,7 @@
  },
  "falabella-139653175": {
   "nombre": "Parlante bluetooth portatil 7W AWSS70BT",
-  "precio": 23990,
+  "precio": 19490,
   "avisado": null
  },
  "falabella-147410433": {
@@ -64161,8 +64161,8 @@
  },
  "falabella-110216429": {
   "nombre": "Parlante portatil bluetooth/aux 3WX2.",
-  "precio": 35990,
-  "avisado": null
+  "precio": 16990,
+  "avisado": 16990
  },
  "falabella-151842582": {
   "nombre": "Parlante Bocina Bluetooth Inalámbrico Portátil Waterproof",
@@ -82607,6 +82607,16 @@
  "falabella-158545800": {
   "nombre": "JEANS MUJER RECTO TIRO ALTO BASICO PRETINA UN BOTON",
   "precio": 45990,
+  "avisado": null
+ },
+ "falabella-157740764": {
+  "nombre": "Zapatillas Mujer Billion 2 Monroe",
+  "precio": 54990,
+  "avisado": null
+ },
+ "falabella-162081240": {
+  "nombre": "Paleta de sombras 5 tonos Full Bloomin Matte",
+  "precio": 31977,
   "avisado": null
  }
 }
